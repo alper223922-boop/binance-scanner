@@ -101,10 +101,15 @@ def get_klines(symbol, interval="Min60", limit=200):
         return None
 
 def get_ticker(symbol):
-    r = requests.get(f"{MEXC_BASE}/api/v1/contract/ticker?symbol={symbol}", headers=HEADERS, timeout=5)
-    if r.status_code != 200:
+    try:
+        r = requests.get(f"{MEXC_BASE}/api/v1/contract/ticker?symbol={symbol}", headers=HEADERS, timeout=5)
+        if r.status_code != 200:
+            return None
+        return r.json().get("data", None)
+    except requests.exceptions.SSLError:
         return None
-    return r.json().get("data", None)
+    except requests.exceptions.RequestException:
+        return None
 
 def calc_rsi(close, p=14):
     d = close.diff()
@@ -367,7 +372,6 @@ def build_header(direction, total):
         return f"🔻━━ TOP {total} SHORT ━━🔻\n🤖 MEXC | {ts} UTC | `{TIMEFRAME}`"
 
 def save_signals(top_longs, top_shorts):
-    """Sinyalleri signals.json'a kaydeder (tracker için)."""
     try:
         existing = []
         if os.path.exists(SIGNALS_FILE):
@@ -376,7 +380,6 @@ def save_signals(top_longs, top_shorts):
 
         now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 
-        # Aynı sembol+yön+TF varsa eskisini kaldır
         existing = [
             s for s in existing
             if not (
@@ -410,7 +413,6 @@ def save_signals(top_longs, top_shorts):
                 "notified": {"tp1": False, "tp2": False, "tp3": False, "sl": False}
             })
 
-        # 7 günden eski sinyalleri temizle
         cutoff = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%d %H:%M:%S")
         existing = [s for s in existing if s["time"] >= cutoff]
 
@@ -455,7 +457,6 @@ async def run_scan():
     log.info(f"En iyi long: {top_longs[0]['symbol']} skor={top_longs[0]['score']}")
     log.info(f"En iyi short: {top_shorts[0]['symbol']} skor={top_shorts[0]['score']}")
 
-    # ===== SİNYALLERİ KAYDET =====
     save_signals(top_longs, top_shorts)
 
     if "YOUR_TOKEN" in TELEGRAM_TOKEN:
@@ -464,6 +465,7 @@ async def run_scan():
     bot = Bot(token=TELEGRAM_TOKEN)
 
     async def send(msg):
+        """Telegram'a mesaj gönder. Flood control olursa bekleyip tekrar dener."""
         try:
             sent = await bot.send_message(
                 chat_id=TELEGRAM_CHAT_ID,
@@ -471,26 +473,61 @@ async def run_scan():
                 parse_mode=ParseMode.MARKDOWN
             )
             log.info(f"Mesaj OK (markdown) id={sent.message_id}")
-            await asyncio.sleep(1)
+            await asyncio.sleep(2)  # Flood control önlemi
             return
         except Exception as e:
+            if "Flood control" in str(e):
+                # Telegram flood control — bekle ve tekrar dene
+                import re
+                match = re.search(r"Retry in (\d+) seconds", str(e))
+                wait = int(match.group(1)) + 2 if match else 40
+                log.warning(f"Flood control, {wait} saniye bekleniyor...")
+                await asyncio.sleep(wait)
+                try:
+                    sent = await bot.send_message(
+                        chat_id=TELEGRAM_CHAT_ID,
+                        text=msg,
+                        parse_mode=ParseMode.MARKDOWN
+                    )
+                    log.info(f"Flood sonrası OK id={sent.message_id}")
+                    await asyncio.sleep(2)
+                    return
+                except Exception as e_retry:
+                    log.error(f"Flood sonrası hata: {e_retry}")
+            
             log.warning(f"Markdown basarisiz, plain denenecek: {e}")
 
+        # Plain fallback
         try:
             plain = msg.replace("*", "").replace("`", "").replace("_", "")
-            sent = await bot.send_message(
-                chat_id=TELEGRAM_CHAT_ID,
-                text=plain
-            )
+            sent = await bot.send_message(chat_id=TELEGRAM_CHAT_ID, text=plain)
             log.info(f"Mesaj OK (plain) id={sent.message_id}")
-            await asyncio.sleep(1)
+            await asyncio.sleep(2)
         except Exception as e2:
-            log.error(f"PLAIN DE BASARISIZ - CHAT_ID/TOKEN KONTROL ET: {e2}")
+            if "Flood control" in str(e2):
+                import re
+                match = re.search(r"Retry in (\d+) seconds", str(e2))
+                wait = int(match.group(1)) + 2 if match else 40
+                log.warning(f"Plain Flood control, {wait} saniye bekleniyor...")
+                await asyncio.sleep(wait)
+                try:
+                    await bot.send_message(chat_id=TELEGRAM_CHAT_ID, text=plain)
+                    log.info("Plain flood sonrası OK")
+                except Exception as e3:
+                    log.error(f"Plain flood tekrar da başarısız: {e3}")
+            else:
+                log.error(f"PLAIN DE BASARISIZ - CHAT_ID/TOKEN KONTROL ET: {e2}")
 
+    # Long mesajları
     await send(build_header("long", len(top_longs)))
     for i, r in enumerate(top_longs):
         await send(fmt_coin_msg(r, "long", i+1, len(top_longs)))
+    
+    # Kısa bir ara (long ve short arasında flood riskini azaltmak için)
+    log.info("Long mesajları bitti, short mesajlarına geçmeden 5 sn bekleniyor...")
+    await asyncio.sleep(5)
 
+    # Short mesajları
     await send(build_header("short", len(top_shorts)))
     for i, r in enumerate(top_shorts):
         await send(fmt_coin_msg(r, "short", i+1, len(top_shorts)))
