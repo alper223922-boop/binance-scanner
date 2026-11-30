@@ -1,4 +1,4 @@
-name: Binance Scanner
+name: Futures Scanner 1H
 
 on:
   schedule:
@@ -8,11 +8,9 @@ on:
 jobs:
   scan:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - name: MEXC ticker debug
-        run: |
-          curl -s "https://contract.mexc.com/api/v1/contract/ticker?symbol=BTC_USDT"
-
       - uses: actions/checkout@v4
 
       - name: Python kur
@@ -23,11 +21,19 @@ jobs:
       - name: Bagimliliklar
         run: pip install -r requirements.txt
 
-      - name: Scanner calistir
+      - name: Scanner 1H calistir
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID_15M }}
           TIMEFRAME: "Min60"
           MIN_VOLUME_USDT: "1000000"
           PYTHONIOENCODING: "utf-8"
         run: python scanner.py
+
+      - name: signals.json commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add signals.json || true
+          git diff --staged --quiet || git commit -m "scanner: yeni sinyaller kaydedildi"
+          git push || true
