@@ -34,6 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
           git add signals.json || true
           git diff --staged --quiet || git commit -m "scanner: yeni sinyaller kaydedildi"
           git push || true
