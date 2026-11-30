@@ -24,7 +24,7 @@ jobs:
       - name: Scanner 1H calistir
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID_15M }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TIMEFRAME: "Min60"
           MIN_VOLUME_USDT: "1000000"
           PYTHONIOENCODING: "utf-8"
