@@ -1,7 +1,8 @@
 """
 Futures Scanner - MEXC API
 İyileştirilmiş Sürüm: Ağırlıklı puanlama, trend filtresi, 
-doğru gösterge eşikleri, TP/SL koruması ve flood kontrol önlemi.
+doğru gösterge eşikleri, TP/SL koruması, flood kontrol önlemi
+ve 4 Saatlik grafikler için özel eşik ayarları.
 """
 
 import asyncio
@@ -32,7 +33,7 @@ MEXC_BASE = "https://contract.mexc.com"
 HEADERS   = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 
 # ============================================================
-# AYARLAR (İyileştirme)
+# AYARLAR
 # ============================================================
 TREND_FILTER = {"enabled": True, "min_aligned": 2}
 MIN_SCORE = 4.0
@@ -210,7 +211,7 @@ def calc_fib_levels(high, low, close, period=50):
     return levels, pct_pos, closest, dist
 
 # ============================================================
-# SİNYAL YORUMLAYICILARI (Trende Göre İyileştirilmiş)
+# SİNYAL YORUMLAYICILARI
 # ============================================================
 def sig_macd(ml, sl, hist, prev_hist, trend):
     macd_above = ml > sl; rising = hist > prev_hist; pos = hist > 0
@@ -360,10 +361,19 @@ def analyze(symbol, df, ticker):
     add("WaveTrend", f"{wt1_v:.0f}", sig_wavetrend(wt1_v, wt2_v, trend))
     add("Squeeze", "Squeezing" if sq_on else ("Mom Up" if sq_mom>0 and sq_mom>sq_prev else ("Mom Dn" if sq_mom<0 and sq_mom<sq_prev else "Idle")), sig_squeeze(sq_on, sq_mom, sq_prev, trend))
 
-    # EŞİK KONTROLLERİ
-    if l_count >= MIN_DIRECTION_SIGNALS and w_score >= MIN_SCORE: direction = "long"
-    elif s_count >= MIN_DIRECTION_SIGNALS and w_score <= -MIN_SCORE: direction = "short"
-    else: return None
+    # ============================================================
+    # EŞİK KONTROLLERİ (4 Saatlik için Özel Ayar Eklendi)
+    # ============================================================
+    if TIMEFRAME == "Hour4":
+        # 4 saatlikte piyasa daha yavaş olduğu için eşikler esnetildi
+        if l_count >= 3 and w_score >= 3.0: direction = "long"
+        elif s_count >= 3 and w_score <= -3.0: direction = "short"
+        else: return None
+    else:
+        # 15m ve 1H için standart katı kurallar
+        if l_count >= MIN_DIRECTION_SIGNALS and w_score >= MIN_SCORE: direction = "long"
+        elif s_count >= MIN_DIRECTION_SIGNALS and w_score <= -MIN_SCORE: direction = "short"
+        else: return None
 
     if direction != trend: return None
 
