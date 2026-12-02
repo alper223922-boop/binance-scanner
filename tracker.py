@@ -36,16 +36,35 @@ def check_signal(signal, current_price):
     notified = signal["notified"]
     updates = []
 
+    # Eğer TP'lerden herhangi biri vurulmuşsa, SL'yi iptal et (False yap ki bir daha bakmasın)
+    # Ancak kullanıcı kademeli çıkış yapıyorsa diye TP'lerin hepsi vurulana kadar bekleyebiliriz.
+    # En güvenlisi: Herhangi bir TP vurulduysa SL'yi iptal et.
+    tp_hit = notified["tp1"] or notified["tp2"] or notified["tp3"]
+
     if direction == "long":
-        if not notified["tp1"] and current_price >= signal["tp1"]: updates.append(("tp1", signal["tp1"])); notified["tp1"] = True
-        if not notified["tp2"] and current_price >= signal["tp2"]: updates.append(("tp2", signal["tp2"])); notified["tp2"] = True
-        if not notified["tp3"] and current_price >= signal["tp3"]: updates.append(("tp3", signal["tp3"])); notified["tp3"] = True
-        if not notified["sl"] and current_price <= signal["sl"]: updates.append(("sl", signal["sl"])); notified["sl"] = True
-    else:
-        if not notified["tp1"] and current_price <= signal["tp1"]: updates.append(("tp1", signal["tp1"])); notified["tp1"] = True
-        if not notified["tp2"] and current_price <= signal["tp2"]: updates.append(("tp2", signal["tp2"])); notified["tp2"] = True
-        if not notified["tp3"] and current_price <= signal["tp3"]: updates.append(("tp3", signal["tp3"])); notified["tp3"] = True
-        if not notified["sl"] and current_price >= signal["sl"]: updates.append(("sl", signal["sl"])); notified["sl"] = True
+        if not notified["tp1"] and current_price >= signal["tp1"]: 
+            updates.append(("tp1", signal["tp1"])); notified["tp1"] = True; tp_hit = True
+        if not notified["tp2"] and current_price >= signal["tp2"]: 
+            updates.append(("tp2", signal["tp2"])); notified["tp2"] = True; tp_hit = True
+        if not notified["tp3"] and current_price >= signal["tp3"]: 
+            updates.append(("tp3", signal["tp3"])); notified["tp3"] = True; tp_hit = True
+        
+        # Eğer TP vurulmadıysa SL kontrolü yap
+        if not notified["sl"] and current_price <= signal["sl"] and not tp_hit: 
+            updates.append(("sl", signal["sl"])); notified["sl"] = True
+            
+    else: # SHORT
+        if not notified["tp1"] and current_price <= signal["tp1"]: 
+            updates.append(("tp1", signal["tp1"])); notified["tp1"] = True; tp_hit = True
+        if not notified["tp2"] and current_price <= signal["tp2"]: 
+            updates.append(("tp2", signal["tp2"])); notified["tp2"] = True; tp_hit = True
+        if not notified["tp3"] and current_price <= signal["tp3"]: 
+            updates.append(("tp3", signal["tp3"])); notified["tp3"] = True; tp_hit = True
+        
+        # Eğer TP vurulmadıysa SL kontrolü yap
+        if not notified["sl"] and current_price >= signal["sl"] and not tp_hit: 
+            updates.append(("sl", signal["sl"])); notified["sl"] = True
+
     return updates
 
 def format_message(signal, update_type, hit_price, current_price):
@@ -56,18 +75,24 @@ def format_message(signal, update_type, hit_price, current_price):
 
     if update_type == "sl":
         emoji = "🛑"; label = "SL (Stop-Loss)"; color = "🔴"
+        # SL durumunda yüzde hesabı (Zarar)
+        pct = ((entry - hit_price) / entry * 100) if direction == "long" else ((hit_price - entry) / entry * 100)
     else:
         emoji = "✅"; label = f"{update_type.upper()} (Take-Profit)"; color = "🟢"
+        # TP durumunda yüzde hesabı (Kâr)
+        pct = ((hit_price - entry) / entry * 100) if direction == "long" else ((entry - hit_price) / entry * 100)
 
     dir_arrow = "🚀 LONG" if direction == "long" else "🔻 SHORT"
-    pct = ((hit_price - entry) / entry * 100) if direction == "long" else ((entry - hit_price) / entry * 100)
+    
+    # Yüzde formatı (SL ise başına eksi koy)
+    pct_str = f"-{abs(pct):.2f}%" if update_type == "sl" else f"+{abs(pct):.2f}%"
 
     return (
         f"{emoji} *{symbol}* sinyali {label} tetiklendi!\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"{color} Yön: `{dir_arrow}` | TF: `{tf}`\n"
         f"📥 Giriş: `${entry:.6f}`\n"
-        f"🎯 Hedef: `${hit_price:.6f}` ({pct:+.2f}%)\n"
+        f"🎯 Hedef: `${hit_price:.6f}` ({pct_str})\n"
         f"💵 Şu anki fiyat: `${current_price:.6f}`\n"
         f"🕐 Sinyal zamanı: `{signal['time']}`"
     )
@@ -100,7 +125,7 @@ async def main():
         elif tf == "Hour4": target_chat_id = CHAT_ID_4H
 
         if not target_chat_id:
-            continue # Eğer o zaman dilimi için chat id tanımlanmamışsa atla
+            continue
 
         updates = check_signal(signal, current_price)
         for update_type, hit_price in updates:
