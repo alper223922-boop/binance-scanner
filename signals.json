@@ -2118,8 +2118,8 @@
     "sl": 0.0559884,
     "time": "2026-12-03 05:12:45",
     "notified": {
-      "tp1": false,
-      "tp2": false,
+      "tp1": true,
+      "tp2": true,
       "tp3": false,
       "sl": true
     }
@@ -2782,7 +2782,7 @@
     "time": "2026-12-03 21:43:26",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3225,7 +3225,7 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
