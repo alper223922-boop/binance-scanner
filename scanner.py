@@ -1,8 +1,8 @@
 """
 Futures Scanner - MEXC API
 İyileştirilmiş Sürüm: Ağırlıklı puanlama, trend filtresi, 
-doğru gösterge eşikleri, TP/SL koruması, flood kontrol önlemi
-ve 4 Saatlik grafikler için özel eşik ayarları.
+doğru gösterge eşikleri, TP/SL koruması, flood kontrol önlemi,
+4 Saatlik grafikler için özel eşik ayarları ve Donchian 20.
 """
 
 import asyncio
@@ -47,34 +47,25 @@ TP_SL = {
 INDICATOR_WEIGHTS = {
     "Supertrend": 2.0, "Ichimoku": 2.0, "EMA": 2.0,
     "MACD": 1.5, "RSI": 1.5, "CMF": 1.5,
-    "WaveTrend": 1.0, "CCI": 1.0, "W%R": 1.0,
+    "WaveTrend": 1.0, "CCI": 1.0, "W%R": 1.0, "Donchian": 1.5,
     "BB%": 0.5, "Fib": 0.5, "Squeeze": 0.5, "ATR%": 0.0,
 }
 
 TF_PARAMS = {
     "Min15": {
-        "min_candles": 40,
-        "rsi_p": 7, "macd_fast": 6, "macd_slow": 13, "macd_sig": 4,
-        "bb_p": 10, "ema_fast": 10, "ema_slow": 25,
-        "atr_p": 7, "cci_p": 10, "wr_p": 7, "fib_p": 20,
-        "st_p": 7, "st_mult": 2.0, "sq_kc_mult": 1.0,
-        "cmf_p": 10, "wt_n1": 6, "wt_n2": 14,
+        "min_candles": 40, "rsi_p": 7, "macd_fast": 6, "macd_slow": 13, "macd_sig": 4,
+        "bb_p": 10, "ema_fast": 10, "ema_slow": 25, "atr_p": 7, "cci_p": 10, "wr_p": 7, "fib_p": 20,
+        "st_p": 7, "st_mult": 2.0, "sq_kc_mult": 1.0, "cmf_p": 10, "wt_n1": 6, "wt_n2": 14,
     },
     "Min60": {
-        "min_candles": 60,
-        "rsi_p": 14, "macd_fast": 12, "macd_slow": 26, "macd_sig": 9,
-        "bb_p": 20, "ema_fast": 20, "ema_slow": 50,
-        "atr_p": 14, "cci_p": 20, "wr_p": 14, "fib_p": 50,
-        "st_p": 10, "st_mult": 3.0, "sq_kc_mult": 1.5,
-        "cmf_p": 20, "wt_n1": 10, "wt_n2": 21,
+        "min_candles": 60, "rsi_p": 14, "macd_fast": 12, "macd_slow": 26, "macd_sig": 9,
+        "bb_p": 20, "ema_fast": 20, "ema_slow": 50, "atr_p": 14, "cci_p": 20, "wr_p": 14, "fib_p": 50,
+        "st_p": 10, "st_mult": 3.0, "sq_kc_mult": 1.5, "cmf_p": 20, "wt_n1": 10, "wt_n2": 21,
     },
     "Hour4": {
-        "min_candles": 60,
-        "rsi_p": 14, "macd_fast": 12, "macd_slow": 26, "macd_sig": 9,
-        "bb_p": 20, "ema_fast": 20, "ema_slow": 50,
-        "atr_p": 14, "cci_p": 20, "wr_p": 14, "fib_p": 100,
-        "st_p": 10, "st_mult": 3.5, "sq_kc_mult": 2.0,
-        "cmf_p": 20, "wt_n1": 10, "wt_n2": 21,
+        "min_candles": 60, "rsi_p": 14, "macd_fast": 12, "macd_slow": 26, "macd_sig": 9,
+        "bb_p": 20, "ema_fast": 20, "ema_slow": 50, "atr_p": 14, "cci_p": 20, "wr_p": 14, "fib_p": 100,
+        "st_p": 10, "st_mult": 3.5, "sq_kc_mult": 2.0, "cmf_p": 20, "wt_n1": 10, "wt_n2": 21,
     },
 }
 
@@ -130,7 +121,7 @@ def get_ticker(symbol):
     except: return None
 
 # ============================================================
-# İNDİKATÖRLER (Ham Değerler)
+# İNDİKATÖRLER
 # ============================================================
 def calc_rsi(close, p=14):
     d = close.diff(); g = d.clip(lower=0).rolling(p).mean(); l = (-d.clip(upper=0)).rolling(p).mean()
@@ -209,6 +200,12 @@ def calc_fib_levels(high, low, close, period=50):
     closest = min(levels, key=lambda k: abs(levels[k] - price) / price)
     dist = abs(price - levels[closest]) / price * 100
     return levels, pct_pos, closest, dist
+
+def calc_donchian(high, low, period=20):
+    upper = high.rolling(period).max().iloc[-1]
+    lower = low.rolling(period).min().iloc[-1]
+    mid = (upper + lower) / 2
+    return upper, lower, mid
 
 # ============================================================
 # SİNYAL YORUMLAYICILARI
@@ -293,7 +290,17 @@ def sig_squeeze(sq_on, mom, prev, trend):
     if mom < 0 and mom < prev and trend == "short": return "short"
     return "neutral"
 
-def dot(s): return "🟢" if s=="long" else ("🔴" if s=="short" else "🟡")
+def sig_donchian(price, upper, lower, mid, trend):
+    # Fiyat üst bandı kırarsa Long, alt bandı kırarsa Short
+    if price >= upper: return "long"
+    if price <= lower: return "short"
+    # Trend yönünde orta bandın üzerindeyse/altındaysa destekle
+    if trend == "long" and price > mid: return "long"
+    if trend == "short" and price < mid: return "short"
+    return "neutral"
+
+def dot(s): 
+    return "🟢" if s=="long" else ("🔴" if s=="short" else "🟡")
 
 # ============================================================
 # ANA ANALİZ
@@ -325,6 +332,7 @@ def analyze(symbol, df, ticker):
     wt1_v, wt2_v = wt1.iloc[-1], wt2.iloc[-1]
     sq_on, sq_mom, sq_prev = calc_squeeze(high, low, close, vol, p["bb_p"], p["sq_kc_mult"])
     fib_levels, fib_pct, fib_closest, fib_dist = calc_fib_levels(high, low, close, p["fib_p"])
+    dc_upper, dc_lower, dc_mid = calc_donchian(high, low, 20)
 
     # TREND BELİRLEME
     st_sig = sig_supertrend(st_dir)
@@ -359,18 +367,15 @@ def analyze(symbol, df, ticker):
     add("Supertrend", "Buy" if st_sig=="long" else ("Sell" if st_sig=="short" else "Idle"), st_sig)
     add("Ichimoku", ich_pos, ich_sig)
     add("WaveTrend", f"{wt1_v:.0f}", sig_wavetrend(wt1_v, wt2_v, trend))
+    add("Donchian", f"U:{dc_upper:.2f}/L:{dc_lower:.2f}", sig_donchian(price, dc_upper, dc_lower, dc_mid, trend))
     add("Squeeze", "Squeezing" if sq_on else ("Mom Up" if sq_mom>0 and sq_mom>sq_prev else ("Mom Dn" if sq_mom<0 and sq_mom<sq_prev else "Idle")), sig_squeeze(sq_on, sq_mom, sq_prev, trend))
 
-    # ============================================================
-    # EŞİK KONTROLLERİ (4 Saatlik için Özel Ayar Eklendi)
-    # ============================================================
+    # EŞİK KONTROLLERİ (4 Saatlik için Özel Ayar)
     if TIMEFRAME == "Hour4":
-        # 4 saatlikte piyasa daha yavaş olduğu için eşikler esnetildi
         if l_count >= 3 and w_score >= 3.0: direction = "long"
         elif s_count >= 3 and w_score <= -3.0: direction = "short"
         else: return None
     else:
-        # 15m ve 1H için standart katı kurallar
         if l_count >= MIN_DIRECTION_SIGNALS and w_score >= MIN_SCORE: direction = "long"
         elif s_count >= MIN_DIRECTION_SIGNALS and w_score <= -MIN_SCORE: direction = "short"
         else: return None
@@ -440,6 +445,8 @@ def fmt_coin_msg(r, direction, rank, total):
     sl_pct = abs(sl - price) / price * 100
     rr3 = abs((tp3 - price) / price * 100 / sl_pct) if sl_pct != 0 else 0
     fire = "🔥" * min(cnt, 5)
+    
+    # Orijinal görünüm korundu (renk değiştirme iptal edildi)
     lines = [f"  {dot(d['signal'])} {n}: {d['value']}" for n, d in ind.items()]
 
     return (
