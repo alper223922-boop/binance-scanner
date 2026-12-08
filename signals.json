@@ -3922,7 +3922,7 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -4755,7 +4755,7 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -5025,9 +5025,9 @@
     "sl": 2.49484,
     "time": "2026-12-07 08:06:47",
     "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
+      "tp1": true,
+      "tp2": true,
+      "tp3": true,
       "sl": true
     }
   },
@@ -5810,7 +5810,7 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
