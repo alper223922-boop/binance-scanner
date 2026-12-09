@@ -1,22 +1,5 @@
 [
   {
-    "symbol": "NEAR",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.105,
-    "tp1": 3.0415714285714284,
-    "tp2": 2.978142857142857,
-    "tp3": 2.8935714285714287,
-    "sl": 3.1684285714285716,
-    "time": "2026-12-02 19:42:11",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": true
-    }
-  },
-  {
     "symbol": "STRK",
     "direction": "short",
     "timeframe": "Min60",
@@ -5508,23 +5491,6 @@
     }
   },
   {
-    "symbol": "CRCLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 48.51,
-    "tp1": 49.347857142857144,
-    "tp2": 50.18571428571428,
-    "tp3": 51.30285714285714,
-    "sl": 47.67214285714285,
-    "time": "2026-12-09 13:38:28",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": false
-    }
-  },
-  {
     "symbol": "SNXX",
     "direction": "short",
     "timeframe": "Min60",
@@ -5635,23 +5601,6 @@
     "tp2": 16.235,
     "tp3": 16.865,
     "sl": 14.831299999999999,
-    "time": "2026-12-09 14:36:51",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
-    "symbol": "HYPE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 63.78,
-    "tp1": 65.27667857142858,
-    "tp2": 66.77335714285714,
-    "tp3": 68.76892857142857,
-    "sl": 62.28332142857143,
     "time": "2026-12-09 14:36:51",
     "notified": {
       "tp1": false,
@@ -5950,23 +5899,6 @@
     }
   },
   {
-    "symbol": "UVXY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 19.77,
-    "tp1": 19.241785714285715,
-    "tp2": 18.713571428571427,
-    "tp3": 18.009285714285717,
-    "sl": 20.298214285714284,
-    "time": "2026-12-09 17:07:14",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
     "symbol": "POWER",
     "direction": "short",
     "timeframe": "Min60",
@@ -5976,23 +5908,6 @@
     "tp3": 0.04989000000000002,
     "sl": 0.0896512,
     "time": "2026-12-09 17:07:14",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
-    "symbol": "SILVER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 45.91,
-    "tp1": 46.44035714285714,
-    "tp2": 46.97071428571428,
-    "tp3": 47.677857142857135,
-    "sl": 45.379642857142855,
-    "time": "2026-12-09 18:07:39",
     "notified": {
       "tp1": false,
       "tp2": false,
@@ -6052,40 +5967,6 @@
     }
   },
   {
-    "symbol": "XPL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02415,
-    "tp1": 0.02322107142857143,
-    "tp2": 0.022292142857142858,
-    "tp3": 0.02105357142857143,
-    "sl": 0.0248745,
-    "time": "2026-12-09 18:43:57",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "TSMSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 338.5,
-    "tp1": 335.115,
-    "tp2": 331.73,
-    "tp3": 327.39642857142854,
-    "sl": 341.8310714285714,
-    "time": "2026-12-09 18:43:57",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "symbol": "SQQQ",
     "direction": "short",
     "timeframe": "Min60",
@@ -6100,23 +5981,6 @@
       "tp2": false,
       "tp3": false,
       "sl": true
-    }
-  },
-  {
-    "symbol": "TESLA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 355.7,
-    "tp1": 352.143,
-    "tp2": 348.586,
-    "tp3": 344.53214285714284,
-    "sl": 359.05035714285714,
-    "time": "2026-12-09 18:43:57",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
     }
   },
   {
@@ -6171,23 +6035,6 @@
     }
   },
   {
-    "symbol": "VVV",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 23.999,
-    "tp1": 24.889464285714286,
-    "tp2": 25.779928571428574,
-    "tp3": 26.967214285714288,
-    "sl": 23.27903,
-    "time": "2026-12-09 19:13:50",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "symbol": "MUBARAK",
     "direction": "long",
     "timeframe": "Min60",
@@ -6196,40 +6043,6 @@
     "tp2": 0.02890857142857143,
     "tp3": 0.030314285714285717,
     "sl": 0.025996000000000002,
-    "time": "2026-12-09 19:13:50",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "OP",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.06099,
-    "tp1": 0.05942571428571429,
-    "tp2": 0.05786142857142858,
-    "tp3": 0.05577571428571429,
-    "sl": 0.06255428571428572,
-    "time": "2026-12-09 19:13:50",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "GOOGLSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 281.86,
-    "tp1": 279.0414,
-    "tp2": 276.2228,
-    "tp3": 273.4042,
-    "sl": 284.2471428571429,
     "time": "2026-12-09 19:13:50",
     "notified": {
       "tp1": false,
@@ -6256,23 +6069,6 @@
     }
   },
   {
-    "symbol": "APT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.3533,
-    "tp1": 0.34583214285714287,
-    "tp2": 0.33836428571428573,
-    "tp3": 0.3284071428571429,
-    "sl": 0.36076785714285714,
-    "time": "2026-12-09 19:13:50",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "symbol": "FARTCOIN",
     "direction": "short",
     "timeframe": "Min60",
@@ -6281,40 +6077,6 @@
     "tp2": 0.05296142857142857,
     "tp3": 0.05071571428571428,
     "sl": 0.05801428571428571,
-    "time": "2026-12-09 19:13:50",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "PENGU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.003278,
-    "tp1": 0.0031863928571428573,
-    "tp2": 0.003094785714285714,
-    "tp3": 0.002972642857142857,
-    "sl": 0.003369607142857143,
-    "time": "2026-12-09 19:13:50",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "ARB",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0999,
-    "tp1": 0.09721392857142858,
-    "tp2": 0.09452785714285714,
-    "tp3": 0.09094642857142857,
-    "sl": 0.10258607142857143,
     "time": "2026-12-09 19:13:50",
     "notified": {
       "tp1": false,
@@ -6358,40 +6120,6 @@
     }
   },
   {
-    "symbol": "ZHIPUSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 49.91,
-    "tp1": 51.08428571428571,
-    "tp2": 52.25857142857143,
-    "tp3": 53.82428571428571,
-    "sl": 48.73571428571428,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "MVLL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 8.701,
-    "tp1": 9.026607142857143,
-    "tp2": 9.352214285714286,
-    "tp3": 9.786357142857145,
-    "sl": 8.43997,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "symbol": "DRAM",
     "direction": "long",
     "timeframe": "Min60",
@@ -6400,74 +6128,6 @@
     "tp2": 42.529999999999994,
     "tp3": 43.46999999999999,
     "sl": 40.415,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 137.38,
-    "tp1": 139.81857142857143,
-    "tp2": 142.25714285714284,
-    "tp3": 145.50857142857143,
-    "sl": 134.94142857142856,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "ORCLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 97.9,
-    "tp1": 99.49107142857144,
-    "tp2": 101.08214285714287,
-    "tp3": 103.20357142857145,
-    "sl": 96.30892857142857,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "APE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0452,
-    "tp1": 0.04738571428571428,
-    "tp2": 0.049571428571428565,
-    "tp3": 0.05248571428571428,
-    "sl": 0.043843999999999994,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "SKHYSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 130.66,
-    "tp1": 133.02035714285714,
-    "tp2": 135.38071428571428,
-    "tp3": 138.52785714285713,
-    "sl": 128.29964285714286,
     "time": "2026-12-09 19:37:45",
     "notified": {
       "tp1": false,
@@ -6553,23 +6213,6 @@
     "tp2": 3.642785714285714,
     "tp3": 3.510642857142857,
     "sl": 3.9401071428571433,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "symbol": "ATOM",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.002,
-    "tp1": 0.9831428571428572,
-    "tp2": 0.9642857142857143,
-    "tp3": 0.9391428571428573,
-    "sl": 1.020857142857143,
     "time": "2026-12-09 19:37:45",
     "notified": {
       "tp1": false,
@@ -6673,6 +6316,346 @@
     "tp3": 294.9257142857143,
     "sl": 315.8092857142857,
     "time": "2026-12-09 19:37:45",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "VVV",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 23.907,
+    "tp1": 24.855642857142858,
+    "tp2": 25.80428571428572,
+    "tp3": 27.06914285714286,
+    "sl": 23.18979,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "HYPE",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 62.264,
+    "tp1": 63.97207142857143,
+    "tp2": 65.68014285714285,
+    "tp3": 67.95757142857143,
+    "sl": 60.55592857142857,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "SILVER",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 46.02,
+    "tp1": 46.68107142857143,
+    "tp2": 47.34214285714286,
+    "tp3": 48.22357142857143,
+    "sl": 45.35892857142858,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "APE",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.0457,
+    "tp1": 0.047735714285714284,
+    "tp2": 0.049771428571428564,
+    "tp3": 0.05248571428571428,
+    "sl": 0.044329,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "CRCLSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 49.08,
+    "tp1": 50.49428571428571,
+    "tp2": 51.90857142857142,
+    "tp3": 53.79428571428571,
+    "sl": 47.66571428571429,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "ORCLSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 98.86,
+    "tp1": 100.4575,
+    "tp2": 102.055,
+    "tp3": 104.185,
+    "sl": 97.2625,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "SKHYSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 131.7,
+    "tp1": 134.10214285714284,
+    "tp2": 136.5042857142857,
+    "tp3": 139.70714285714286,
+    "sl": 129.29785714285714,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "ZHIPUSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 50.12,
+    "tp1": 51.22142857142857,
+    "tp2": 52.32285714285714,
+    "tp3": 53.79142857142857,
+    "sl": 49.01857142857143,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "MVLL",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 8.852,
+    "tp1": 9.19025,
+    "tp2": 9.528500000000001,
+    "tp3": 9.979500000000002,
+    "sl": 8.58644,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "SPCXSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 138.38,
+    "tp1": 140.91821428571427,
+    "tp2": 143.45642857142857,
+    "tp3": 146.84071428571428,
+    "sl": 135.84178571428572,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "XPL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.02379,
+    "tp1": 0.022838571428571427,
+    "tp2": 0.021887142857142855,
+    "tp3": 0.020618571428571427,
+    "sl": 0.0245037,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "OP",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.06035,
+    "tp1": 0.05861107142857143,
+    "tp2": 0.05687214285714286,
+    "tp3": 0.05455357142857143,
+    "sl": 0.06208892857142857,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "PENGU",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.003261,
+    "tp1": 0.0031645714285714285,
+    "tp2": 0.003068142857142857,
+    "tp3": 0.0029395714285714285,
+    "sl": 0.0033574285714285715,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "GOOGLSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 280.96,
+    "tp1": 278.1504,
+    "tp2": 275.3408,
+    "tp3": 272.32071428571425,
+    "sl": 283.5517857142857,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "APT",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.3503,
+    "tp1": 0.3423178571428571,
+    "tp2": 0.3343357142857143,
+    "tp3": 0.3236928571428571,
+    "sl": 0.3582821428571429,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "ATOM",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 1.002,
+    "tp1": 0.9828214285714286,
+    "tp2": 0.9636428571428572,
+    "tp3": 0.9380714285714287,
+    "sl": 1.0211785714285715,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "ARB",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.10016,
+    "tp1": 0.09732285714285714,
+    "tp2": 0.09448571428571428,
+    "tp3": 0.09070285714285714,
+    "sl": 0.10299714285714286,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "TESLA",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 353.48,
+    "tp1": 349.8564285714286,
+    "tp2": 346.23285714285714,
+    "tp3": 341.4014285714286,
+    "sl": 357.10357142857146,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "TSMSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 337.29,
+    "tp1": 333.53357142857146,
+    "tp2": 329.7771428571429,
+    "tp3": 324.7685714285715,
+    "sl": 341.0464285714286,
+    "time": "2026-12-09 20:08:08",
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "symbol": "UVXY",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 19.9,
+    "tp1": 19.174642857142857,
+    "tp2": 18.449285714285715,
+    "tp3": 17.482142857142854,
+    "sl": 20.497,
+    "time": "2026-12-09 20:08:08",
     "notified": {
       "tp1": false,
       "tp2": false,
