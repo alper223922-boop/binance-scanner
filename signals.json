@@ -1491,7 +1491,7 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": true
     }
   },
@@ -1508,7 +1508,7 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": true
     }
   },
@@ -3479,7 +3479,7 @@
     "time": "2026-12-09 10:06:45",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": true
     }
@@ -5912,7 +5912,7 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -6099,7 +6099,7 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -6147,7 +6147,7 @@
     "sl": 0.12987500000000002,
     "time": "2026-12-10 18:09:00",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
