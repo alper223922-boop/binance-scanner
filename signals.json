@@ -3106,7 +3106,7 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -5213,7 +5213,7 @@
     "time": "2026-12-10 20:06:47",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -5572,7 +5572,7 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -5841,7 +5841,7 @@
     "sl": 0.1984107142857143,
     "time": "2026-12-11 01:37:42",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
