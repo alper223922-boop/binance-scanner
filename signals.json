@@ -6553,12 +6553,13 @@
     "sl": 4.74621,
     "time": "2026-12-13 12:44:36",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "ETC|long|Min60|2026-12-13 12:44:36"
+    "id": "ETC|long|Min60|2026-12-13 12:44:36",
+    "status": "tp1"
   },
   {
     "symbol": "PI",
