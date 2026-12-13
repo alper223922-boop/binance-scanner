@@ -5721,9 +5721,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "SPX500|long|Min60|2026-12-13 08:36:37"
+    "id": "SPX500|long|Min60|2026-12-13 08:36:37",
+    "status": "sl",
+    "closed_at": "2026-12-13 23:01:05"
   },
   {
     "symbol": "BTC",
@@ -7789,13 +7791,13 @@
     "tp3": 133.8279,
     "sl": 129.23871377836008,
     "time": "2026-12-13 15:02:08",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:01:05",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -8189,13 +8191,13 @@
     "tp3": 0.07571036713220519,
     "sl": 0.055969,
     "time": "2026-12-13 17:01:48",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:01:05",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -8409,13 +8411,13 @@
     "tp3": 950.1029,
     "sl": 917.4553626722587,
     "time": "2026-12-13 18:02:06",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:01:05",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -8489,13 +8491,13 @@
     "tp3": 664.2264,
     "sl": 643.5652357625331,
     "time": "2026-12-13 18:17:32",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:01:05",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
