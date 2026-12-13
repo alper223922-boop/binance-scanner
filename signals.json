@@ -4667,7 +4667,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "METASTOCK|long|Min60|2026-12-12 18:37:55"
+    "id": "METASTOCK|long|Min60|2026-12-12 18:37:55",
+    "status": "expired",
+    "closed_at": "2026-12-13 18:40:39"
   },
   {
     "symbol": "PUMPFUN",
@@ -4703,7 +4705,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "CRV|short|Min60|2026-12-12 18:37:55"
+    "id": "CRV|short|Min60|2026-12-12 18:37:55",
+    "status": "expired",
+    "closed_at": "2026-12-13 18:40:39"
   },
   {
     "symbol": "WLD",
@@ -6487,12 +6491,12 @@
     "time": "2026-12-13 12:44:36",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "ETC|long|Min60|2026-12-13 12:44:36",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "PI",
