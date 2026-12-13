@@ -6283,12 +6283,12 @@
     "time": "2026-12-13 12:44:36",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "FIGHT|long|Min60|2026-12-13 12:44:36",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "PIEVERSE",
@@ -8357,13 +8357,13 @@
     "tp3": 148.3612,
     "sl": 143.4085067195196,
     "time": "2026-12-13 18:02:06",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:10:43",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
