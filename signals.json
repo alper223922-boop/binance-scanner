@@ -5621,12 +5621,13 @@
     "sl": 0.02507107142857143,
     "time": "2026-12-13 07:37:49",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "XPL|long|Min60|2026-12-13 07:37:49"
+    "id": "XPL|long|Min60|2026-12-13 07:37:49",
+    "status": "tp1"
   },
   {
     "symbol": "ATOM",
@@ -6607,9 +6608,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "FET|short|Min60|2026-12-13 12:44:36"
+    "id": "FET|short|Min60|2026-12-13 12:44:36",
+    "status": "sl",
+    "closed_at": "2026-12-13 20:00:56"
   },
   {
     "symbol": "MSTRSTOCK",
@@ -8030,13 +8033,13 @@
     "tp3": 0.03329267998882101,
     "sl": 0.038934,
     "time": "2026-12-13 15:31:49",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 20:00:56",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
