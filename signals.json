@@ -4741,7 +4741,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "CAP|long|Min60|2026-12-12 20:37:44"
+    "id": "CAP|long|Min60|2026-12-12 20:37:44",
+    "status": "expired",
+    "closed_at": "2026-12-13 20:40:37"
   },
   {
     "symbol": "NAS100",
@@ -4759,7 +4761,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "NAS100|long|Min60|2026-12-12 20:37:44"
+    "id": "NAS100|long|Min60|2026-12-12 20:37:44",
+    "status": "expired",
+    "closed_at": "2026-12-13 20:40:37"
   },
   {
     "symbol": "WIF",
@@ -5584,12 +5588,12 @@
     "time": "2026-12-13 07:37:49",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "XPL|long|Min60|2026-12-13 07:37:49",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "ATOM",
