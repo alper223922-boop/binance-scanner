@@ -4453,7 +4453,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "NTSKSTOCK|short|Min60|2026-12-12 16:13:48"
+    "id": "NTSKSTOCK|short|Min60|2026-12-12 16:13:48",
+    "status": "expired",
+    "closed_at": "2026-12-13 16:20:38"
   },
   {
     "symbol": "BTW",
@@ -6113,9 +6115,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "JUP|long|Min60|2026-12-13 10:42:36"
+    "id": "JUP|long|Min60|2026-12-13 10:42:36",
+    "status": "sl",
+    "closed_at": "2026-12-13 16:20:38"
   },
   {
     "symbol": "FARTCOIN",
