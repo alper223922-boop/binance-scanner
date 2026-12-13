@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "BPSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 44.174,
-    "tp1": 43.73226,
-    "tp2": 43.29052,
-    "tp3": 42.84878,
-    "sl": 44.49992857142857,
-    "time": "2026-12-06 20:07:01",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": true
-    },
-    "id": "BPSTOCK|short|Min60|2026-12-06 20:07:01"
-  },
-  {
-    "symbol": "RIVER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4973,
-    "tp1": 0.4767071428571429,
-    "tp2": 0.4561142857142857,
-    "tp3": 0.4286571428571428,
-    "sl": 0.512219,
-    "time": "2026-12-06 20:07:01",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "RIVER|short|Min60|2026-12-06 20:07:01",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "ESPORTS",
     "direction": "long",
     "timeframe": "Min60",
@@ -8777,6 +8739,26 @@
     "tp3": 131.9018,
     "sl": 127.43069862551852,
     "time": "2026-12-13 20:01:44",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5daacaa632",
+    "symbol": "ASTER",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.3976,
+    "tp1": 0.40254321693695166,
+    "tp2": 0.4074864338739034,
+    "tp3": 0.41407738978983893,
+    "sl": 0.39265678306304835,
+    "time": "2026-12-13 20:31:23",
     "status": "open",
     "closed_at": null,
     "notified": {
