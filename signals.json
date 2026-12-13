@@ -7710,10 +7710,10 @@
     "tp3": 0.16381341029416355,
     "sl": 0.1131214,
     "time": "2026-12-13 15:02:08",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -8730,13 +8730,13 @@
     "tp3": 0.26265957585066724,
     "sl": 0.1869578,
     "time": "2026-12-13 19:31:32",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 19:40:39",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
