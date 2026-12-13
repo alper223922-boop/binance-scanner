@@ -6366,9 +6366,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "INJ|short|Min60|2026-12-13 12:14:33"
+    "id": "INJ|short|Min60|2026-12-13 12:14:33",
+    "status": "sl",
+    "closed_at": "2026-12-13 20:30:51"
   },
   {
     "symbol": "ICNT",
@@ -6736,9 +6738,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "ZEC|short|Min60|2026-12-13 12:44:36"
+    "id": "ZEC|short|Min60|2026-12-13 12:44:36",
+    "status": "sl",
+    "closed_at": "2026-12-13 20:30:51"
   },
   {
     "symbol": "BTW",
@@ -7413,13 +7417,13 @@
     "tp3": 42.5539,
     "sl": 43.96678625776869,
     "time": "2026-12-13 14:02:28",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 20:30:51",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
