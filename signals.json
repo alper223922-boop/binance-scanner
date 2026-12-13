@@ -6528,12 +6528,13 @@
     "sl": 0.20270714285714284,
     "time": "2026-12-13 12:44:36",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "WLD|long|Min60|2026-12-13 12:44:36"
+    "id": "WLD|long|Min60|2026-12-13 12:44:36",
+    "status": "tp1"
   },
   {
     "symbol": "ETC",
@@ -6566,11 +6567,12 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     },
     "id": "PI|long|Min60|2026-12-13 12:44:36",
-    "status": "tp2"
+    "status": "tp3",
+    "closed_at": "2026-12-13 15:00:59"
   },
   {
     "symbol": "SEI",
