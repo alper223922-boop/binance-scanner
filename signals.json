@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "ESPORTS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.00913,
-    "tp1": 0.010519857142857142,
-    "tp2": 0.011909714285714286,
-    "tp3": 0.013762857142857143,
-    "sl": 0.008856099999999999,
-    "time": "2026-12-06 21:41:30",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ESPORTS|long|Min60|2026-12-06 21:41:30"
-  },
-  {
     "symbol": "SKHYNIXSTOCK",
     "direction": "long",
     "timeframe": "Min60",
@@ -8906,6 +8888,26 @@
     "tp3": 0.08697920186628197,
     "sl": 0.0957942394401154,
     "time": "2026-12-13 21:31:48",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "99745be5b9",
+    "symbol": "INIT",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.16021,
+    "tp1": 0.187464382359329,
+    "tp2": 0.21471876471865803,
+    "tp3": 0.25105794119776337,
+    "sl": 0.1521995,
+    "time": "2026-12-13 22:01:20",
     "status": "open",
     "closed_at": null,
     "notified": {
