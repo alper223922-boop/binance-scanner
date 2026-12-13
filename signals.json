@@ -5627,9 +5627,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "XAU|long|Min60|2026-12-13 08:13:57"
+    "id": "XAU|long|Min60|2026-12-13 08:13:57",
+    "status": "sl",
+    "closed_at": "2026-12-13 21:10:38"
   },
   {
     "symbol": "POWER",
@@ -7843,10 +7845,10 @@
     "tp3": 24.78536198089749,
     "sl": 22.46439140573075,
     "time": "2026-12-13 15:02:08",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
