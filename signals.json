@@ -5956,12 +5956,13 @@
     "sl": 0.0005726285714285714,
     "time": "2026-12-13 09:15:48",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "AKE|short|Min60|2026-12-13 09:15:48"
+    "id": "AKE|short|Min60|2026-12-13 09:15:48",
+    "status": "tp1"
   },
   {
     "symbol": "AAVE",
@@ -6444,12 +6445,13 @@
     "sl": 0.033432989999999996,
     "time": "2026-12-13 12:44:36",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "FIGHT|long|Min60|2026-12-13 12:44:36"
+    "id": "FIGHT|long|Min60|2026-12-13 12:44:36",
+    "status": "tp1"
   },
   {
     "symbol": "PIEVERSE",
@@ -6952,9 +6954,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "POWER|long|Hour4|2026-12-13 13:10:46"
+    "id": "POWER|long|Hour4|2026-12-13 13:10:46",
+    "status": "sl",
+    "closed_at": "2026-12-13 14:10:36"
   },
   {
     "symbol": "BLESS",
@@ -7347,10 +7351,10 @@
     "tp3": 0.2112426578820935,
     "sl": 0.1776846,
     "time": "2026-12-13 14:02:07",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
