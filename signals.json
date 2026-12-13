@@ -4215,7 +4215,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "MRVLSTOCK|long|Min60|2026-12-12 14:36:45"
+    "id": "MRVLSTOCK|long|Min60|2026-12-12 14:36:45",
+    "status": "expired",
+    "closed_at": "2026-12-13 14:40:36"
   },
   {
     "symbol": "SYRUP",
@@ -4251,7 +4253,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "US30|short|Min60|2026-12-12 14:36:45"
+    "id": "US30|short|Min60|2026-12-12 14:36:45",
+    "status": "expired",
+    "closed_at": "2026-12-13 14:40:36"
   },
   {
     "symbol": "TESLA",
@@ -6358,12 +6362,13 @@
     "sl": 59.818642857142855,
     "time": "2026-12-13 12:14:33",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "HYPE|long|Min60|2026-12-13 12:14:33"
+    "id": "HYPE|long|Min60|2026-12-13 12:14:33",
+    "status": "tp1"
   },
   {
     "symbol": "ADA",
@@ -7356,12 +7361,12 @@
     "tp3": 0.2112426578820935,
     "sl": 0.1776846,
     "time": "2026-12-13 14:02:07",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-13 14:40:36",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -7516,13 +7521,13 @@
     "tp3": 0.02788827283944401,
     "sl": 0.046442699999999996,
     "time": "2026-12-13 14:02:28",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 14:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
