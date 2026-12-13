@@ -6418,9 +6418,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "PONS|long|Min60|2026-12-13 12:44:36"
+    "id": "PONS|long|Min60|2026-12-13 12:44:36",
+    "status": "sl",
+    "closed_at": "2026-12-13 23:50:36"
   },
   {
     "symbol": "NBISSTOCK",
@@ -7859,13 +7861,13 @@
     "tp3": 149.1234,
     "sl": 144.1565201578369,
     "time": "2026-12-13 15:31:36",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:50:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -9059,13 +9061,13 @@
     "tp3": 141.5323,
     "sl": 136.8383433757125,
     "time": "2026-12-13 23:31:41",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 23:50:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
