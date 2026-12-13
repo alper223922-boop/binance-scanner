@@ -6085,9 +6085,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "STRK|short|Min60|2026-12-13 09:38:11"
+    "id": "STRK|short|Min60|2026-12-13 09:38:11",
+    "status": "sl",
+    "closed_at": "2026-12-13 14:00:59"
   },
   {
     "symbol": "JUP",
@@ -6550,12 +6552,13 @@
     "sl": 0.0552025,
     "time": "2026-12-13 12:44:36",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "PI|long|Min60|2026-12-13 12:44:36"
+    "id": "PI|long|Min60|2026-12-13 12:44:36",
+    "status": "tp1"
   },
   {
     "symbol": "SEI",
