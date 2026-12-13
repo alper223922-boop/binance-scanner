@@ -6117,9 +6117,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "DOT|long|Min60|2026-12-13 10:42:36"
+    "id": "DOT|long|Min60|2026-12-13 10:42:36",
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36"
   },
   {
     "symbol": "ENA",
@@ -6135,9 +6137,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "ENA|long|Min60|2026-12-13 10:42:36"
+    "id": "ENA|long|Min60|2026-12-13 10:42:36",
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36"
   },
   {
     "symbol": "LINK",
@@ -6186,12 +6190,13 @@
     "sl": 0.24096428571428571,
     "time": "2026-12-13 10:42:36",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "TIA|short|Min60|2026-12-13 10:42:36"
+    "id": "TIA|short|Min60|2026-12-13 10:42:36",
+    "status": "tp1"
   },
   {
     "symbol": "AVAX",
@@ -6225,9 +6230,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "ETH|long|Min60|2026-12-13 11:38:14"
+    "id": "ETH|long|Min60|2026-12-13 11:38:14",
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36"
   },
   {
     "symbol": "TAO",
@@ -6243,9 +6250,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "TAO|long|Min60|2026-12-13 11:38:14"
+    "id": "TAO|long|Min60|2026-12-13 11:38:14",
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36"
   },
   {
     "symbol": "SKYAI",
@@ -7314,13 +7323,13 @@
     "tp3": 6.037834422410952,
     "sl": 5.744249673276715,
     "time": "2026-12-13 14:02:07",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7354,13 +7363,13 @@
     "tp3": 0.04936525794414711,
     "sl": 0.04712242261675587,
     "time": "2026-12-13 14:02:07",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7554,13 +7563,13 @@
     "tp3": 952.6676,
     "sl": 919.7919698075383,
     "time": "2026-12-13 14:31:54",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7574,13 +7583,13 @@
     "tp3": 148.7423,
     "sl": 143.78564859682714,
     "time": "2026-12-13 14:31:54",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7594,13 +7603,13 @@
     "tp3": 7.204809849526572,
     "sl": 6.837157045142028,
     "time": "2026-12-13 14:31:54",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7694,13 +7703,13 @@
     "tp3": 0.002593833521573343,
     "sl": 0.002386049943527997,
     "time": "2026-12-13 14:31:54",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7834,13 +7843,13 @@
     "tp3": 664.3706,
     "sl": 643.6830660341695,
     "time": "2026-12-13 15:02:08",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-13 16:40:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -7954,10 +7963,10 @@
     "tp3": 1.4500815496094912,
     "sl": 1.5331755351171528,
     "time": "2026-12-13 15:02:24",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
