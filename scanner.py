@@ -1,8 +1,7 @@
 """
 Futures Scanner - MEXC API
-İyileştirilmiş Sürüm: Ağırlıklı puanlama, trend filtresi, 
-doğru gösterge eşikleri, TP/SL koruması, flood kontrol önlemi,
-4 Saatlik grafikler için özel eşik ayarları ve Donchian 20.
+Gelişmiş Sürüm: ADX, Funding Rate & OI, VWAP, VPVR, SMC (Likidite) entegre edilmiş,
+ağırlıklı puanlama, trend filtresi, TP/SL koruması ve flood kontrolü içerir.
 """
 
 import asyncio
@@ -33,7 +32,7 @@ MEXC_BASE = "https://contract.mexc.com"
 HEADERS   = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 
 # ============================================================
-# AYARLAR
+# AYARLAR (Ağırlıklar ve Eşikler)
 # ============================================================
 TREND_FILTER = {"enabled": True, "min_aligned": 2}
 MIN_SCORE = 4.0
@@ -44,11 +43,12 @@ TP_SL = {
     "min_tp1_percent": 1.0, "min_tp3_percent": 3.0, "max_sl_percent": 3.0,
 }
 
+# Yeni göstergelerin ağırlıkları eklendi
 INDICATOR_WEIGHTS = {
-    "Supertrend": 2.0, "Ichimoku": 2.0, "EMA": 2.0,
-    "MACD": 1.5, "RSI": 1.5, "CMF": 1.5,
-    "WaveTrend": 1.0, "CCI": 1.0, "W%R": 1.0, "Donchian": 1.5,
-    "BB%": 0.5, "Fib": 0.5, "Squeeze": 0.5, "ATR%": 0.0,
+    "Supertrend": 2.0, "Ichimoku": 2.0, "EMA": 2.0, "ADX": 1.5, "SMC": 1.5,
+    "MACD": 1.5, "RSI": 1.5, "CMF": 1.5, "Funding": 1.0, "OI": 1.0,
+    "WaveTrend": 1.0, "CCI": 1.0, "W%R": 1.0, "Donchian": 1.0, "VWAP": 1.0,
+    "BB%": 0.5, "Fib": 0.5, "Squeeze": 0.5, "VPVR": 0.5, "ATR%": 0.0,
 }
 
 TF_PARAMS = {
@@ -56,16 +56,19 @@ TF_PARAMS = {
         "min_candles": 40, "rsi_p": 7, "macd_fast": 6, "macd_slow": 13, "macd_sig": 4,
         "bb_p": 10, "ema_fast": 10, "ema_slow": 25, "atr_p": 7, "cci_p": 10, "wr_p": 7, "fib_p": 20,
         "st_p": 7, "st_mult": 2.0, "sq_kc_mult": 1.0, "cmf_p": 10, "wt_n1": 6, "wt_n2": 14,
+        "adx_p": 14, "vp_lookback": 50, "vp_bins": 20,
     },
     "Min60": {
         "min_candles": 60, "rsi_p": 14, "macd_fast": 12, "macd_slow": 26, "macd_sig": 9,
         "bb_p": 20, "ema_fast": 20, "ema_slow": 50, "atr_p": 14, "cci_p": 20, "wr_p": 14, "fib_p": 50,
         "st_p": 10, "st_mult": 3.0, "sq_kc_mult": 1.5, "cmf_p": 20, "wt_n1": 10, "wt_n2": 21,
+        "adx_p": 14, "vp_lookback": 100, "vp_bins": 20,
     },
     "Hour4": {
         "min_candles": 60, "rsi_p": 14, "macd_fast": 12, "macd_slow": 26, "macd_sig": 9,
         "bb_p": 20, "ema_fast": 20, "ema_slow": 50, "atr_p": 14, "cci_p": 20, "wr_p": 14, "fib_p": 100,
         "st_p": 10, "st_mult": 3.5, "sq_kc_mult": 2.0, "cmf_p": 20, "wt_n1": 10, "wt_n2": 21,
+        "adx_p": 14, "vp_lookback": 100, "vp_bins": 20,
     },
 }
 
@@ -83,7 +86,7 @@ logging.basicConfig(level=logging.INFO, handlers=[file_handler, stream_handler])
 log = logging.getLogger(__name__)
 
 # ============================================================
-# MEXC API
+# MEXC API (Fiyat, Funding, OI)
 # ============================================================
 def get_symbols():
     try:
@@ -120,8 +123,26 @@ def get_ticker(symbol):
         return r.json().get("data", None)
     except: return None
 
+def get_funding_rate(symbol):
+    try:
+        url = f"{MEXC_BASE}/api/v1/contract/funding_rate/{symbol}"
+        r = requests.get(url, headers=HEADERS, timeout=5)
+        if r.status_code != 200: return 0.0
+        data = r.json().get("data", {})
+        return float(data.get("fundingRate", 0.0))
+    except: return 0.0
+
+def get_open_interest(symbol):
+    try:
+        url = f"{MEXC_BASE}/api/v1/contract/open_interest/{symbol}"
+        r = requests.get(url, headers=HEADERS, timeout=5)
+        if r.status_code != 200: return 0.0
+        data = r.json().get("data", {})
+        return float(data.get("openInterest", 0.0))
+    except: return 0.0
+
 # ============================================================
-# İNDİKATÖRLER
+# İNDİKATÖRLER (Mevcut + Yeni)
 # ============================================================
 def calc_rsi(close, p=14):
     d = close.diff(); g = d.clip(lower=0).rolling(p).mean(); l = (-d.clip(upper=0)).rolling(p).mean()
@@ -207,6 +228,63 @@ def calc_donchian(high, low, period=20):
     mid = (upper + lower) / 2
     return upper, lower, mid
 
+# --- YENİ GÖSTERGELER ---
+def calc_adx(high, low, close, p=14):
+    up = high.diff()
+    down = -low.diff()
+    plus_dm = np.where((up > down) & (up > 0), up, 0.0)
+    minus_dm = np.where((down > up) & (down > 0), down, 0.0)
+    tr = pd.concat([high-low, (high-close.shift()).abs(), (low-close.shift()).abs()], axis=1).max(axis=1)
+    atr = tr.rolling(p).mean()
+    plus_di = 100 * (pd.Series(plus_dm, index=high.index).rolling(p).mean() / (atr + 1e-10))
+    minus_di = 100 * (pd.Series(minus_dm, index=high.index).rolling(p).mean() / (atr + 1e-10))
+    dx = 100 * (plus_di - minus_di).abs() / (plus_di + minus_di + 1e-10)
+    adx = dx.rolling(p).mean()
+    return adx.iloc[-1]
+
+def calc_vwap(high, low, close, vol):
+    tp = (high + low + close) / 3
+    return (tp * vol).cumsum() / (vol.cumsum() + 1e-10)
+
+def calc_vpvr(high, low, close, vol, lookback=100, bins=20):
+    df = pd.DataFrame({'high': high, 'low': low, 'close': close, 'vol': vol}).tail(lookback)
+    price_min, price_max = df['low'].min(), df['high'].max()
+    if price_max == price_min: return None, None, None
+    bin_size = (price_max - price_min) / bins
+    profile = np.zeros(bins)
+    for _, row in df.iterrows():
+        idx_low = int((row['low'] - price_min) / bin_size)
+        idx_high = int((row['high'] - price_min) / bin_size)
+        idx_low = max(0, min(idx_low, bins-1))
+        idx_high = max(0, min(idx_high, bins-1))
+        profile[idx_low:idx_high+1] += row['vol'] / (idx_high - idx_low + 1)
+    poc_idx = np.argmax(profile)
+    poc = price_min + (poc_idx + 0.5) * bin_size
+    total_vol = profile.sum()
+    sorted_idx = np.argsort(profile)[::-1]
+    cum_vol = 0; va_indices = []
+    for idx in sorted_idx:
+        cum_vol += profile[idx]
+        va_indices.append(idx)
+        if cum_vol >= total_vol * 0.70:
+            break
+    va_low = price_min + (min(va_indices) + 0.5) * bin_size
+    va_high = price_min + (max(va_indices) + 0.5) * bin_size
+    return poc, va_low, va_high
+
+def detect_smc(high, low, close):
+    # Basit FVG ve Order Block tespiti
+    fvg_bull = False; fvg_bear = False; ob_bull = False; ob_bear = False
+    if len(high) >= 3:
+        if high.iloc[-3] < low.iloc[-1]: fvg_bull = True
+        if low.iloc[-3] > high.iloc[-1]: fvg_bear = True
+    if len(close) >= 10:
+        last_body = abs(close.iloc[-1] - close.iloc[-2])
+        avg_body = abs(close - close.shift()).rolling(10).mean().iloc[-1]
+        if close.iloc[-1] > close.iloc[-2] and last_body > avg_body * 1.5: ob_bull = True
+        if close.iloc[-1] < close.iloc[-2] and last_body > avg_body * 1.5: ob_bear = True
+    return fvg_bull, fvg_bear, ob_bull, ob_bear
+
 # ============================================================
 # SİNYAL YORUMLAYICILARI
 # ============================================================
@@ -291,12 +369,40 @@ def sig_squeeze(sq_on, mom, prev, trend):
     return "neutral"
 
 def sig_donchian(price, upper, lower, mid, trend):
-    # Fiyat üst bandı kırarsa Long, alt bandı kırarsa Short
     if price >= upper: return "long"
     if price <= lower: return "short"
-    # Trend yönünde orta bandın üzerindeyse/altındaysa destekle
     if trend == "long" and price > mid: return "long"
     if trend == "short" and price < mid: return "short"
+    return "neutral"
+
+def sig_adx(adx, trend):
+    if adx > 25:
+        return trend if trend in ("long", "short") else "neutral"
+    return "neutral"
+
+def sig_funding(funding, trend):
+    if funding < -0.0001: return "long"  # Negatif funding long fırsatı
+    if funding > 0.0001: return "short"  # Pozitif funding short fırsatı
+    return "neutral"
+
+def sig_oi(oi, price_change, trend):
+    if oi > 0 and price_change > 0: return "long"
+    if oi > 0 and price_change < 0: return "short"
+    return "neutral"
+
+def sig_vwap(price, vwap_val, trend):
+    if price > vwap_val: return "long"
+    if price < vwap_val: return "short"
+    return "neutral"
+
+def sig_vpvr(price, poc, va_low, va_high, trend):
+    if price > poc: return "long"
+    if price < poc: return "short"
+    return "neutral"
+
+def sig_smc(fvg_bull, fvg_bear, ob_bull, ob_bear):
+    if fvg_bull or ob_bull: return "long"
+    if fvg_bear or ob_bear: return "short"
     return "neutral"
 
 def dot(s): 
@@ -334,6 +440,15 @@ def analyze(symbol, df, ticker):
     fib_levels, fib_pct, fib_closest, fib_dist = calc_fib_levels(high, low, close, p["fib_p"])
     dc_upper, dc_lower, dc_mid = calc_donchian(high, low, 20)
 
+    # Yeni göstergeler
+    adx_v = calc_adx(high, low, close, p["adx_p"])
+    funding = get_funding_rate(symbol)
+    oi_val = get_open_interest(symbol)
+    vwap_series = calc_vwap(high, low, close, vol)
+    vwap_v = vwap_series.iloc[-1]
+    poc, va_low, va_high = calc_vpvr(high, low, close, vol, p["vp_lookback"], p["vp_bins"])
+    fvg_bull, fvg_bear, ob_bull, ob_bear = detect_smc(high, low, close)
+
     # TREND BELİRLEME
     st_sig = sig_supertrend(st_dir)
     ema_sig = "long" if ema_f > ema_s and price > ema_f else ("short" if ema_f < ema_s and price < ema_f else "neutral")
@@ -369,6 +484,14 @@ def analyze(symbol, df, ticker):
     add("WaveTrend", f"{wt1_v:.0f}", sig_wavetrend(wt1_v, wt2_v, trend))
     add("Donchian", f"U:{dc_upper:.2f}/L:{dc_lower:.2f}", sig_donchian(price, dc_upper, dc_lower, dc_mid, trend))
     add("Squeeze", "Squeezing" if sq_on else ("Mom Up" if sq_mom>0 and sq_mom>sq_prev else ("Mom Dn" if sq_mom<0 and sq_mom<sq_prev else "Idle")), sig_squeeze(sq_on, sq_mom, sq_prev, trend))
+
+    # Yeni göstergelerin eklenmesi
+    add("ADX", f"{adx_v:.1f}", sig_adx(adx_v, trend))
+    add("Funding", f"{funding:.5f}", sig_funding(funding, trend))
+    add("OI", f"{oi_val:.0f}", sig_oi(oi_val, (price - close.iloc[-2])/close.iloc[-2]*100 if len(close)>1 else 0, trend))
+    add("VWAP", f"{vwap_v:.4f}", sig_vwap(price, vwap_v, trend))
+    add("VPVR", f"POC:{poc:.4f}" if poc else "N/A", sig_vpvr(price, poc, va_low, va_high, trend))
+    add("SMC", "Bull" if (fvg_bull or ob_bull) else ("Bear" if (fvg_bear or ob_bear) else "Nötr"), sig_smc(fvg_bull, fvg_bear, ob_bull, ob_bear))
 
     # EŞİK KONTROLLERİ (4 Saatlik için Özel Ayar)
     if TIMEFRAME == "Hour4":
@@ -446,7 +569,6 @@ def fmt_coin_msg(r, direction, rank, total):
     rr3 = abs((tp3 - price) / price * 100 / sl_pct) if sl_pct != 0 else 0
     fire = "🔥" * min(cnt, 5)
     
-    # Orijinal görünüm korundu (renk değiştirme iptal edildi)
     lines = [f"  {dot(d['signal'])} {n}: {d['value']}" for n, d in ind.items()]
 
     return (
