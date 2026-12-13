@@ -5290,12 +5290,13 @@
     "sl": 0.2723925,
     "time": "2026-12-13 02:37:54",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "TRX|long|Min60|2026-12-13 02:37:54"
+    "id": "TRX|long|Min60|2026-12-13 02:37:54",
+    "status": "tp1"
   },
   {
     "symbol": "GIGGLE",
@@ -5996,9 +5997,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "ETHFI|long|Min60|2026-12-13 09:38:11"
+    "id": "ETHFI|long|Min60|2026-12-13 09:38:11",
+    "status": "sl",
+    "closed_at": "2026-12-13 14:20:35"
   },
   {
     "symbol": "SUI",
@@ -6555,12 +6558,12 @@
     "time": "2026-12-13 12:44:36",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "PI|long|Min60|2026-12-13 12:44:36",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "SEI",
@@ -7351,11 +7354,11 @@
     "tp3": 0.2112426578820935,
     "sl": 0.1776846,
     "time": "2026-12-13 14:02:07",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
