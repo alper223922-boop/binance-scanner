@@ -6488,9 +6488,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "BTW|long|Hour4|2026-12-13 13:10:46"
+    "id": "BTW|long|Hour4|2026-12-13 13:10:46",
+    "status": "sl",
+    "closed_at": "2026-12-14 02:10:36"
   },
   {
     "symbol": "FIGHT",
@@ -6706,9 +6708,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "SOXS|short|Hour4|2026-12-13 13:10:46"
+    "id": "SOXS|short|Hour4|2026-12-13 13:10:46",
+    "status": "sl",
+    "closed_at": "2026-12-14 02:10:36"
   },
   {
     "symbol": "NVIDIA",
@@ -9447,13 +9451,13 @@
     "tp3": 49.22917484180703,
     "sl": 53.29924754745789,
     "time": "2026-12-14 02:02:16",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 02:10:36",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   }
 ]
