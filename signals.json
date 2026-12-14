@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "UAI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02901,
-    "tp1": 0.027880714285714286,
-    "tp2": 0.026751428571428575,
-    "tp3": 0.02524571428571429,
-    "sl": 0.029880300000000002,
-    "time": "2026-12-07 13:13:49",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "UAI|short|Min60|2026-12-07 13:13:49"
-  },
-  {
     "symbol": "UKOIL",
     "direction": "long",
     "timeframe": "Min60",
@@ -12174,6 +12156,26 @@
     "tp3": 215.6213,
     "sl": 223.6808342971282,
     "time": "2026-12-14 13:02:34",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "3bd1f3c8ea",
+    "symbol": "SKHYSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 127.94,
+    "tp1": 126.42669459842634,
+    "tp2": 124.91338919685268,
+    "tp3": 122.89564866142113,
+    "sl": 129.45330540157366,
+    "time": "2026-12-14 13:31:42",
     "status": "open",
     "closed_at": null,
     "notified": {
