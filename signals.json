@@ -5844,7 +5844,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "MSSTOCK|short|Min60|2026-12-13 11:38:14"
+    "id": "MSSTOCK|short|Min60|2026-12-13 11:38:14",
+    "status": "expired",
+    "closed_at": "2026-12-14 11:40:44"
   },
   {
     "symbol": "IDOL",
@@ -11495,13 +11497,13 @@
     "tp3": 0.055322352878331614,
     "sl": 0.0415354,
     "time": "2026-12-14 10:31:41",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 11:40:44",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
