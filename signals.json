@@ -6594,12 +6594,13 @@
     "sl": 0.10778639999999999,
     "time": "2026-12-13 13:10:46",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "EDEN|long|Hour4|2026-12-13 13:10:46"
+    "id": "EDEN|long|Hour4|2026-12-13 13:10:46",
+    "status": "tp1"
   },
   {
     "symbol": "AAVE",
