@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "USOIL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 83.68,
-    "tp1": 84.5168,
-    "tp2": 85.3536,
-    "tp3": 86.19040000000001,
-    "sl": 82.97607142857144,
-    "time": "2026-12-07 10:35:48",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "USOIL|long|Min60|2026-12-07 10:35:48"
-  },
-  {
     "symbol": "GOOGLSTOCK",
     "direction": "long",
     "timeframe": "Min60",
@@ -11593,6 +11575,146 @@
     "tp3": 0.09028470294793889,
     "sl": 0.1296358,
     "time": "2026-12-14 10:31:57",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "8caa952cfe",
+    "symbol": "TRUMPOFFICIAL",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.845,
+    "tp1": 0.8694953560705659,
+    "tp2": 0.8939907121411319,
+    "tp3": 0.9266511869018865,
+    "sl": 0.820504643929434,
+    "time": "2026-12-14 11:02:00",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d333422f3b",
+    "symbol": "UNI",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 4.0,
+    "tp1": 4.06499786953265,
+    "tp2": 4.129995739065301,
+    "tp3": 4.216659565108834,
+    "sl": 3.9350021304673497,
+    "time": "2026-12-14 11:02:00",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5ed874ce91",
+    "symbol": "TAIKO",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.06298,
+    "tp1": 0.069922932861894,
+    "tp2": 0.07686586572378798,
+    "tp3": 0.08612310953964664,
+    "sl": 0.061090599999999995,
+    "time": "2026-12-14 11:02:00",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "27b91c61c0",
+    "symbol": "FARTCOIN",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.05838,
+    "tp1": 0.05967232320494203,
+    "tp2": 0.060964646409884055,
+    "tp3": 0.06268774401647342,
+    "sl": 0.057087676795057975,
+    "time": "2026-12-14 11:02:00",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "046b34a648",
+    "symbol": "SOXL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 33.51,
+    "tp1": 32.53627743079086,
+    "tp2": 31.562554861581717,
+    "tp3": 30.264258102636198,
+    "sl": 34.483722569209135,
+    "time": "2026-12-14 11:02:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6b7316c850",
+    "symbol": "NVIDIA",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 127.68,
+    "tp1": 126.40320000000001,
+    "tp2": 125.1264,
+    "tp3": 123.67342794530958,
+    "sl": 128.88197161640713,
+    "time": "2026-12-14 11:02:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "34ac6d8d16",
+    "symbol": "MOVR",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.232,
+    "tp1": 0.2082409797890024,
+    "tp2": 0.18448195957800478,
+    "tp3": 0.1528032659633413,
+    "sl": 0.23896,
+    "time": "2026-12-14 11:02:16",
     "status": "open",
     "closed_at": null,
     "notified": {
