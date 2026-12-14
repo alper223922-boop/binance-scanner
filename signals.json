@@ -3308,12 +3308,13 @@
     "sl": 5.06348,
     "time": "2026-12-12 07:08:01",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "INJ|short|Hour4|2026-12-12 07:08:01"
+    "id": "INJ|short|Hour4|2026-12-12 07:08:01",
+    "status": "tp1"
   },
   {
     "symbol": "MSTU",
@@ -11471,12 +11472,12 @@
     "tp3": 0.9057814472497161,
     "sl": 0.7249779999999999,
     "time": "2026-12-14 10:31:41",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-14 17:50:40",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
