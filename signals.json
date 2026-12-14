@@ -6570,9 +6570,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "MUSTOCK|long|Hour4|2026-12-13 13:10:46"
+    "id": "MUSTOCK|long|Hour4|2026-12-13 13:10:46",
+    "status": "sl",
+    "closed_at": "2026-12-14 05:20:40"
   },
   {
     "symbol": "ANTHROPIC",
@@ -8562,13 +8564,13 @@
     "tp3": 1.6059331225282856,
     "sl": 0.9555100000000001,
     "time": "2026-12-13 21:01:26",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 05:20:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
