@@ -5045,12 +5045,13 @@
     "sl": 353.65964285714284,
     "time": "2026-12-13 04:36:54",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "AVGOSTOCK|long|Min60|2026-12-13 04:36:54"
+    "id": "AVGOSTOCK|long|Min60|2026-12-13 04:36:54",
+    "status": "tp1"
   },
   {
     "symbol": "LTC",
@@ -6298,9 +6299,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "NBISSTOCK|short|Min60|2026-12-13 12:44:36"
+    "id": "NBISSTOCK|short|Min60|2026-12-13 12:44:36",
+    "status": "sl",
+    "closed_at": "2026-12-14 01:10:38"
   },
   {
     "symbol": "NEAR",
@@ -7361,10 +7364,10 @@
     "tp3": 36.51421505235857,
     "sl": 34.44173548429243,
     "time": "2026-12-13 14:31:54",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
