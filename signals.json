@@ -5471,7 +5471,8 @@
       "sl": false
     },
     "id": "AKE|short|Min60|2026-12-13 09:15:48",
-    "status": "tp2"
+    "status": "expired",
+    "closed_at": "2026-12-14 09:20:43"
   },
   {
     "symbol": "AAVE",
@@ -10080,13 +10081,13 @@
     "tp3": 0.05968300085713373,
     "sl": 0.0468219,
     "time": "2026-12-14 05:01:59",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 09:20:43",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
