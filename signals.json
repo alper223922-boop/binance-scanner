@@ -6791,9 +6791,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "ALGO|short|Hour4|2026-12-13 13:10:46"
+    "id": "ALGO|short|Hour4|2026-12-13 13:10:46",
+    "status": "sl",
+    "closed_at": "2026-12-14 05:01:04"
   },
   {
     "symbol": "ADA",
@@ -7880,11 +7882,11 @@
     "tp3": 0.0688283965721602,
     "sl": 0.059887800000000005,
     "time": "2026-12-13 16:31:39",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -9200,13 +9202,13 @@
     "tp3": 193.1464,
     "sl": 200.5735238194374,
     "time": "2026-12-14 01:02:29",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 05:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
