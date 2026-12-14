@@ -1,25 +1,5 @@
 [
   {
-    "symbol": "GOOGLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 288.25,
-    "tp1": 291.1325,
-    "tp2": 294.015,
-    "tp3": 296.8975,
-    "sl": 286.00964285714286,
-    "time": "2026-12-07 11:12:43",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "GOOGLSTOCK|long|Min60|2026-12-07 11:12:43",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "UAI",
     "direction": "short",
     "timeframe": "Min60",
@@ -11717,6 +11697,26 @@
     "tp3": 0.1528032659633413,
     "sl": 0.23896,
     "time": "2026-12-14 11:02:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "129d2a2d39",
+    "symbol": "FILECOIN",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.4014,
+    "tp1": 0.38715455067643156,
+    "tp2": 0.3729091013528631,
+    "tp3": 0.35391516892143854,
+    "sl": 0.4156454493235684,
+    "time": "2026-12-14 12:01:33",
     "status": "open",
     "closed_at": null,
     "notified": {
