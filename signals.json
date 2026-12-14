@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "MEME",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0004149,
-    "tp1": 0.00042912857142857143,
-    "tp2": 0.00044335714285714285,
-    "tp3": 0.0004623285714285714,
-    "sl": 0.000402453,
-    "time": "2026-12-07 06:07:33",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "MEME|long|Min60|2026-12-07 06:07:33"
-  },
-  {
     "symbol": "SNDKSTOCK",
     "direction": "long",
     "timeframe": "Hour4",
@@ -10551,6 +10533,26 @@
     "tp3": 405.0235,
     "sl": 421.23144855895356,
     "time": "2026-12-14 06:02:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ccd30adc8d",
+    "symbol": "ORDI",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 2.137,
+    "tp1": 2.1668309150478042,
+    "tp2": 2.196661830095609,
+    "tp3": 2.236436383492681,
+    "sl": 2.107169084952196,
+    "time": "2026-12-14 06:31:34",
     "status": "open",
     "closed_at": null,
     "notified": {
