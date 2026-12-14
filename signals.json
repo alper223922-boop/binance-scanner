@@ -5040,7 +5040,8 @@
       "sl": false
     },
     "id": "AVGOSTOCK|long|Min60|2026-12-13 04:36:54",
-    "status": "tp1"
+    "status": "expired",
+    "closed_at": "2026-12-14 04:40:38"
   },
   {
     "symbol": "LTC",
@@ -5058,7 +5059,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "LTC|long|Min60|2026-12-13 04:36:54"
+    "id": "LTC|long|Min60|2026-12-13 04:36:54",
+    "status": "expired",
+    "closed_at": "2026-12-14 04:40:38"
   },
   {
     "symbol": "DOGE",
@@ -5076,7 +5079,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "DOGE|long|Min60|2026-12-13 04:36:54"
+    "id": "DOGE|long|Min60|2026-12-13 04:36:54",
+    "status": "expired",
+    "closed_at": "2026-12-14 04:40:38"
   },
   {
     "symbol": "BNB",
@@ -5170,7 +5175,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "VLOSTOCK|short|Min60|2026-12-13 04:36:54"
+    "id": "VLOSTOCK|short|Min60|2026-12-13 04:36:54",
+    "status": "expired",
+    "closed_at": "2026-12-14 04:40:38"
   },
   {
     "symbol": "PEPE",
@@ -5206,7 +5213,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "KITE|short|Min60|2026-12-13 04:36:54"
+    "id": "KITE|short|Min60|2026-12-13 04:36:54",
+    "status": "expired",
+    "closed_at": "2026-12-14 04:40:38"
   },
   {
     "symbol": "MONAD",
@@ -7851,13 +7860,13 @@
     "tp3": 0.0046874274737707215,
     "sl": 0.007003499999999999,
     "time": "2026-12-13 16:01:43",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 04:40:38",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
