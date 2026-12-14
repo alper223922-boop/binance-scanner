@@ -5111,9 +5111,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "LTC|long|Hour4|2026-12-13 07:07:57"
+    "id": "LTC|long|Hour4|2026-12-13 07:07:57",
+    "status": "sl",
+    "closed_at": "2026-12-14 11:01:05"
   },
   {
     "symbol": "SPCXSTOCK",
@@ -10771,11 +10773,11 @@
     "tp3": 0.0071298910577297665,
     "sl": 0.00637603268268107,
     "time": "2026-12-14 08:01:58",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
