@@ -5299,7 +5299,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "KMBSTOCK|long|Min60|2026-12-13 08:36:37"
+    "id": "KMBSTOCK|long|Min60|2026-12-13 08:36:37",
+    "status": "expired",
+    "closed_at": "2026-12-14 08:40:38"
   },
   {
     "symbol": "NVIDIA",
@@ -5353,7 +5355,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "OP|long|Min60|2026-12-13 08:36:37"
+    "id": "OP|long|Min60|2026-12-13 08:36:37",
+    "status": "expired",
+    "closed_at": "2026-12-14 08:40:38"
   },
   {
     "symbol": "SPX500",
@@ -7330,13 +7334,13 @@
     "tp3": 0.8081379999999999,
     "sl": 0.7779147693353312,
     "time": "2026-12-13 15:02:08",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 08:40:38",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -10590,13 +10594,13 @@
     "tp3": 6.019394925205036,
     "sl": 5.719881522438489,
     "time": "2026-12-14 07:02:07",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 08:40:38",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
