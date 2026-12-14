@@ -2747,7 +2747,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "SAMSUNGSTOCK|short|Hour4|2026-12-11 13:07:24"
+    "id": "SAMSUNGSTOCK|short|Hour4|2026-12-11 13:07:24",
+    "status": "expired",
+    "closed_at": "2026-12-14 13:10:38"
   },
   {
     "symbol": "NAS100",
@@ -2765,7 +2767,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "NAS100|short|Hour4|2026-12-11 13:07:24"
+    "id": "NAS100|short|Hour4|2026-12-11 13:07:24",
+    "status": "expired",
+    "closed_at": "2026-12-14 13:10:38"
   },
   {
     "symbol": "NBISSTOCK",
@@ -2783,7 +2787,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "NBISSTOCK|short|Hour4|2026-12-11 13:07:24"
+    "id": "NBISSTOCK|short|Hour4|2026-12-11 13:07:24",
+    "status": "expired",
+    "closed_at": "2026-12-14 13:10:38"
   },
   {
     "symbol": "NGAS",
@@ -3728,12 +3734,13 @@
     "sl": 64.9312,
     "time": "2026-12-12 15:31:21",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "MSTRSTOCK|short|Hour4|2026-12-12 15:31:21"
+    "id": "MSTRSTOCK|short|Hour4|2026-12-12 15:31:21",
+    "status": "tp1"
   },
   {
     "symbol": "USOIL",
@@ -10307,11 +10314,11 @@
     "tp3": 0.06880071442011601,
     "sl": 0.05335,
     "time": "2026-12-14 06:01:44",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
