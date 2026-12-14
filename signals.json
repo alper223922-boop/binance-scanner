@@ -6541,12 +6541,13 @@
     "sl": 130.49642857142857,
     "time": "2026-12-13 13:10:46",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "NVIDIA|short|Hour4|2026-12-13 13:10:46"
+    "id": "NVIDIA|short|Hour4|2026-12-13 13:10:46",
+    "status": "tp1"
   },
   {
     "symbol": "SOL",
@@ -12390,10 +12391,10 @@
     "tp3": 0.010167278627756491,
     "sl": 0.01249596,
     "time": "2026-12-14 14:32:02",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -13290,10 +13291,10 @@
     "tp3": 4.445308146565947,
     "sl": 5.20768,
     "time": "2026-12-14 16:02:49",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
