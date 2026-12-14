@@ -3364,12 +3364,13 @@
     "sl": 2771.832857142857,
     "time": "2026-12-12 09:08:28",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "ALUMINUM|short|Hour4|2026-12-12 09:08:28"
+    "id": "ALUMINUM|short|Hour4|2026-12-12 09:08:28",
+    "status": "tp1"
   },
   {
     "symbol": "TQQQ",
@@ -7829,8 +7830,8 @@
     "tp3": 0.061340516129532646,
     "sl": 0.0687628451611402,
     "time": "2026-12-13 17:01:59",
-    "status": "open",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-14 17:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
@@ -12969,13 +12970,13 @@
     "tp3": 0.2246733387358354,
     "sl": 0.1620094,
     "time": "2026-12-14 16:02:15",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 17:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -13009,13 +13010,13 @@
     "tp3": 165.72986311943004,
     "sl": 153.198041064171,
     "time": "2026-12-14 16:02:15",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 17:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -13309,13 +13310,13 @@
     "tp3": 0.2650061336340401,
     "sl": 0.1787322,
     "time": "2026-12-14 16:31:48",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 17:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -13389,13 +13390,13 @@
     "tp3": 0.30043401204610404,
     "sl": 0.170563,
     "time": "2026-12-14 17:01:52",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 17:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
