@@ -6383,9 +6383,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "SOL|short|Min60|2026-12-13 12:44:36"
+    "id": "SOL|short|Min60|2026-12-13 12:44:36",
+    "status": "sl",
+    "closed_at": "2026-12-14 06:01:00"
   },
   {
     "symbol": "BLESS",
@@ -7028,10 +7030,10 @@
     "tp3": 3.35471e-06,
     "sl": 3.228970104210563e-06,
     "time": "2026-12-13 14:02:07",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -9908,13 +9910,13 @@
     "tp3": 49.40494810255071,
     "sl": 54.50751556923478,
     "time": "2026-12-14 03:32:17",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 06:01:00",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
