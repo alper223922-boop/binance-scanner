@@ -5490,7 +5490,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "AAVE|long|Min60|2026-12-13 09:38:11"
+    "id": "AAVE|long|Min60|2026-12-13 09:38:11",
+    "status": "expired",
+    "closed_at": "2026-12-14 09:40:42"
   },
   {
     "symbol": "ETHFI",
@@ -9641,11 +9643,11 @@
     "tp3": 0.8052933565004063,
     "sl": 0.7425119930498781,
     "time": "2026-12-14 03:32:01",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -10101,13 +10103,13 @@
     "tp3": 0.09040790014094664,
     "sl": 0.0652325,
     "time": "2026-12-14 05:01:59",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 09:40:42",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
