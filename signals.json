@@ -6512,12 +6512,13 @@
     "sl": 58.917857142857144,
     "time": "2026-12-13 13:10:46",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "SOL|short|Hour4|2026-12-13 13:10:46"
+    "id": "SOL|short|Hour4|2026-12-13 13:10:46",
+    "status": "tp1"
   },
   {
     "symbol": "NEAR",
@@ -11105,11 +11106,11 @@
     "tp3": 0.045630539388519645,
     "sl": 0.04796983818344411,
     "time": "2026-12-14 10:02:17",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
