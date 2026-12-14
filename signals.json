@@ -1,41 +1,5 @@
 [
   {
-    "symbol": "RAY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.2467,
-    "tp1": 1.271192857142857,
-    "tp2": 1.2956857142857143,
-    "tp3": 1.328342857142857,
-    "sl": 1.2222071428571428,
-    "time": "2026-12-07 08:37:05",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "RAY|long|Min60|2026-12-07 08:37:05"
-  },
-  {
-    "symbol": "XPD",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 979.88,
-    "tp1": 991.2596428571428,
-    "tp2": 1002.6392857142857,
-    "tp3": 1017.8121428571428,
-    "sl": 968.5003571428572,
-    "time": "2026-12-07 08:37:05",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "XPD|long|Min60|2026-12-07 08:37:05"
-  },
-  {
     "symbol": "USOIL",
     "direction": "long",
     "timeframe": "Min60",
@@ -10936,6 +10900,86 @@
     "tp3": 0.11921589375134788,
     "sl": 0.12595523187459565,
     "time": "2026-12-14 08:31:56",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ac4bd397dd",
+    "symbol": "SAPIEN",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.04748,
+    "tp1": 0.05086729856498141,
+    "tp2": 0.05425459712996281,
+    "tp3": 0.058770995216604685,
+    "sl": 0.0460556,
+    "time": "2026-12-14 09:01:45",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "269c9c219b",
+    "symbol": "TSMSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 331.16,
+    "tp1": 327.8484,
+    "tp2": 324.5368,
+    "tp3": 321.22520000000003,
+    "sl": 333.2399821548374,
+    "time": "2026-12-14 09:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "59828659aa",
+    "symbol": "PENGU",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.00319,
+    "tp1": 0.0031392831947658316,
+    "tp2": 0.003088566389531663,
+    "tp3": 0.0030209439825527712,
+    "sl": 0.0032407168052341687,
+    "time": "2026-12-14 09:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d51671f400",
+    "symbol": "POWER",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.11983,
+    "tp1": 0.1090541321460367,
+    "tp2": 0.0982782642920734,
+    "tp3": 0.08391044048678897,
+    "sl": 0.1234249,
+    "time": "2026-12-14 09:02:01",
     "status": "open",
     "closed_at": null,
     "notified": {
