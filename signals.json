@@ -4414,12 +4414,13 @@
     "sl": 3749.785,
     "time": "2026-12-12 21:06:55",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "XAUT|short|Hour4|2026-12-12 21:06:55"
+    "id": "XAUT|short|Hour4|2026-12-12 21:06:55",
+    "status": "tp1"
   },
   {
     "symbol": "SILVER",
@@ -10854,13 +10855,13 @@
     "tp3": 0.06131337041458057,
     "sl": 0.1303362,
     "time": "2026-12-14 08:31:56",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 08:50:44",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
