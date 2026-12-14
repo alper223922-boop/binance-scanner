@@ -4651,9 +4651,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "PONS|long|Hour4|2026-12-12 22:07:40"
+    "id": "PONS|long|Hour4|2026-12-12 22:07:40",
+    "status": "sl",
+    "closed_at": "2026-12-14 02:01:04"
   },
   {
     "symbol": "HYPE",
@@ -8085,13 +8087,13 @@
     "tp3": 1527.3015608358214,
     "sl": 1460.8695317492536,
     "time": "2026-12-13 18:02:06",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 02:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -8585,13 +8587,13 @@
     "tp3": 59.838235747420775,
     "sl": 57.14952927577377,
     "time": "2026-12-13 21:31:29",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 02:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -9145,13 +9147,13 @@
     "tp3": 732.227,
     "sl": 709.7350114633595,
     "time": "2026-12-14 01:02:15",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 02:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -9245,13 +9247,13 @@
     "tp3": 0.16317117105766896,
     "sl": 0.139874,
     "time": "2026-12-14 01:31:37",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 02:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   }
 ]
