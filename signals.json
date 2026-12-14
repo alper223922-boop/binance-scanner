@@ -8613,8 +8613,8 @@
     "tp3": 0.012575117417975089,
     "sl": 0.0160474,
     "time": "2026-12-13 23:02:02",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-14 23:10:40",
     "notified": {
       "tp1": true,
       "tp2": true,
@@ -9813,12 +9813,12 @@
     "tp3": 138.6906,
     "sl": 144.05518867812975,
     "time": "2026-12-14 04:02:13",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-14 23:10:40",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
