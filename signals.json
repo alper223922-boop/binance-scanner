@@ -3774,9 +3774,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "TESLA|short|Hour4|2026-12-12 15:31:21"
+    "id": "TESLA|short|Hour4|2026-12-12 15:31:21",
+    "status": "sl",
+    "closed_at": "2026-12-14 14:31:02"
   },
   {
     "symbol": "QNT",
@@ -8878,11 +8880,11 @@
     "tp3": 363.3222,
     "sl": 351.5457122778347,
     "time": "2026-12-14 01:02:15",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -11758,10 +11760,10 @@
     "tp3": 158.62643358786875,
     "sl": 149.85606992363938,
     "time": "2026-12-14 12:31:44",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -12138,13 +12140,13 @@
     "tp3": 215.6213,
     "sl": 223.6808342971282,
     "time": "2026-12-14 13:02:34",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 14:31:02",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
