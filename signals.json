@@ -6498,12 +6498,13 @@
     "sl": 0.01339309,
     "time": "2026-12-13 13:10:46",
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
     },
-    "id": "BLESS|short|Hour4|2026-12-13 13:10:46"
+    "id": "BLESS|short|Hour4|2026-12-13 13:10:46",
+    "status": "tp1"
   },
   {
     "symbol": "ZEC",
@@ -11682,13 +11683,13 @@
     "tp3": 0.1528032659633413,
     "sl": 0.23896,
     "time": "2026-12-14 11:02:16",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 15:20:42",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -12662,13 +12663,13 @@
     "tp3": 174.6388,
     "sl": 181.64066527908005,
     "time": "2026-12-14 15:02:59",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 15:20:42",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
