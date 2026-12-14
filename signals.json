@@ -7362,8 +7362,8 @@
     "tp3": 0.02832297876127446,
     "sl": 0.024579800000000002,
     "time": "2026-12-13 15:02:08",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-14 15:10:37",
     "notified": {
       "tp1": true,
       "tp2": true,
@@ -7442,8 +7442,8 @@
     "tp3": 24.78536198089749,
     "sl": 22.46439140573075,
     "time": "2026-12-13 15:02:08",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-14 15:10:37",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -7482,8 +7482,8 @@
     "tp3": 0.05677331691758357,
     "sl": 0.07931,
     "time": "2026-12-13 15:02:24",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-14 15:10:37",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -7502,8 +7502,8 @@
     "tp3": 1.4500815496094912,
     "sl": 1.5331755351171528,
     "time": "2026-12-13 15:02:24",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-14 15:10:37",
     "notified": {
       "tp1": true,
       "tp2": true,
@@ -9822,11 +9822,11 @@
     "tp3": 42.1174,
     "sl": 43.68622904573883,
     "time": "2026-12-14 04:02:13",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -11962,10 +11962,10 @@
     "tp3": 0.21743503736161043,
     "sl": 0.20308948879151686,
     "time": "2026-12-14 13:02:04",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -12282,11 +12282,11 @@
     "tp3": 0.043292952443537994,
     "sl": 0.03631583,
     "time": "2026-12-14 14:02:12",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
