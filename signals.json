@@ -6468,12 +6468,12 @@
     "time": "2026-12-13 13:10:46",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "ZEC|short|Hour4|2026-12-13 13:10:46",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "SOXS",
@@ -10557,11 +10557,11 @@
     "tp3": 4.604786382409034,
     "sl": 4.944364085277289,
     "time": "2026-12-14 07:02:31",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -10777,11 +10777,11 @@
     "tp3": 0.2034754565663528,
     "sl": 0.21780736303009415,
     "time": "2026-12-14 08:31:56",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -13297,11 +13297,11 @@
     "tp3": 0.0029840743062542986,
     "sl": 0.00321537770812371,
     "time": "2026-12-14 16:32:01",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -14017,13 +14017,13 @@
     "tp3": 104.77818878202969,
     "sl": 98.41054336539109,
     "time": "2026-12-14 18:02:17",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 20:30:54",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -14377,13 +14377,13 @@
     "tp3": 0.25278187264636287,
     "sl": 0.167034,
     "time": "2026-12-14 18:32:01",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 20:30:54",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
