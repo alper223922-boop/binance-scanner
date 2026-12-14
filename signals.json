@@ -1,25 +1,5 @@
 [
   {
-    "symbol": "SHIB",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 3.245e-06,
-    "tp1": 3.3032857142857142e-06,
-    "tp2": 3.361571428571428e-06,
-    "tp3": 3.439285714285714e-06,
-    "sl": 3.1867142857142855e-06,
-    "time": "2026-12-07 02:42:46",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "SHIB|long|Min60|2026-12-07 02:42:46",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "MEME",
     "direction": "long",
     "timeframe": "Min60",
@@ -9524,6 +9504,146 @@
     "tp3": 0.17472213068340914,
     "sl": 0.25554299999999996,
     "time": "2026-12-14 02:31:47",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d2c711bd5e",
+    "symbol": "KORU",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 6.65,
+    "tp1": 6.300794353910435,
+    "tp2": 5.95158870782087,
+    "tp3": 5.485981179701448,
+    "sl": 6.9825,
+    "time": "2026-12-14 03:01:49",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "26284348ed",
+    "symbol": "QQQSTOCK",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 643.52,
+    "tp1": 630.6496,
+    "tp2": 617.7792,
+    "tp3": 604.9087999999999,
+    "sl": 649.8652301455629,
+    "time": "2026-12-14 03:01:49",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "99c3ba2642",
+    "symbol": "SNDKSTOCK",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 86.54,
+    "tp1": 83.53922311933518,
+    "tp2": 80.53844623867036,
+    "tp3": 76.53741039778392,
+    "sl": 89.54077688066484,
+    "time": "2026-12-14 03:01:49",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "82f948b505",
+    "symbol": "BTC",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 47640.3,
+    "tp1": 46302.99835928274,
+    "tp2": 44965.69671856549,
+    "tp3": 43182.627864275804,
+    "sl": 48977.601640717265,
+    "time": "2026-12-14 03:01:49",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "fe87f426c9",
+    "symbol": "CRCLSTOCK",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 45.42,
+    "tp1": 44.0534236358864,
+    "tp2": 42.6868472717728,
+    "tp3": 40.864745452954665,
+    "sl": 46.7865763641136,
+    "time": "2026-12-14 03:01:49",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "051c4d3bc4",
+    "symbol": "SKHYSTOCK",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 128.82,
+    "tp1": 125.83642924523237,
+    "tp2": 122.85285849046474,
+    "tp3": 118.87476415077458,
+    "sl": 131.8035707547676,
+    "time": "2026-12-14 03:01:49",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "286058d324",
+    "symbol": "SNXX",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 14.94,
+    "tp1": 13.751613867680335,
+    "tp2": 12.563227735360673,
+    "tp3": 10.978712892267788,
+    "sl": 15.687,
+    "time": "2026-12-14 03:01:49",
     "status": "open",
     "closed_at": null,
     "notified": {
