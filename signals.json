@@ -4269,9 +4269,11 @@
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     },
-    "id": "UKOIL|short|Hour4|2026-12-12 20:11:59"
+    "id": "UKOIL|short|Hour4|2026-12-12 20:11:59",
+    "status": "sl",
+    "closed_at": "2026-12-14 10:01:04"
   },
   {
     "symbol": "PREDICT",
@@ -7823,13 +7825,13 @@
     "tp3": 0.005689780258116728,
     "sl": 0.006592000000000001,
     "time": "2026-12-13 16:31:52",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 10:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -9643,12 +9645,12 @@
     "tp3": 0.8052933565004063,
     "sl": 0.7425119930498781,
     "time": "2026-12-14 03:32:01",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-14 10:01:04",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
