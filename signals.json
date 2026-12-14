@@ -6313,12 +6313,12 @@
     "time": "2026-12-13 12:44:36",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "NEMSTOCK|short|Min60|2026-12-13 12:44:36",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "ZEC",
@@ -10745,13 +10745,13 @@
     "tp3": 66.49731882376226,
     "sl": 63.53680435287132,
     "time": "2026-12-14 08:01:58",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 10:40:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -11565,13 +11565,13 @@
     "tp3": 0.07814025249760972,
     "sl": 0.1492882,
     "time": "2026-12-14 10:31:57",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-14 10:40:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
