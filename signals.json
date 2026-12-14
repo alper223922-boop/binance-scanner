@@ -1,113 +1,5 @@
 [
   {
-    "symbol": "SPY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 731.3,
-    "tp1": 738.6129999999999,
-    "tp2": 745.9259999999999,
-    "tp3": 753.2389999999999,
-    "sl": 728.9717857142857,
-    "time": "2026-12-06 23:40:59",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SPY|long|Min60|2026-12-06 23:40:59"
-  },
-  {
-    "symbol": "QQQSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 658.92,
-    "tp1": 666.0085714285714,
-    "tp2": 673.0971428571429,
-    "tp3": 682.5485714285714,
-    "sl": 651.8314285714285,
-    "time": "2026-12-07 00:07:11",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "QQQSTOCK|long|Hour4|2026-12-07 00:07:11"
-  },
-  {
-    "symbol": "XPT",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1392.81,
-    "tp1": 1406.7381,
-    "tp2": 1420.6662,
-    "tp3": 1434.5943,
-    "sl": 1381.0885714285714,
-    "time": "2026-12-07 00:07:11",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "XPT|long|Hour4|2026-12-07 00:07:11"
-  },
-  {
-    "symbol": "CRCLSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 44.29,
-    "tp1": 42.00035714285714,
-    "tp2": 39.71071428571428,
-    "tp3": 36.65785714285714,
-    "sl": 45.6187,
-    "time": "2026-12-07 00:07:11",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "CRCLSTOCK|short|Hour4|2026-12-07 00:07:11"
-  },
-  {
-    "symbol": "XRP",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.7687,
-    "tp1": 0.7179035714285715,
-    "tp2": 0.6671071428571429,
-    "tp3": 0.5993785714285715,
-    "sl": 0.791761,
-    "time": "2026-12-07 00:07:11",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "XRP|short|Hour4|2026-12-07 00:07:11"
-  },
-  {
-    "symbol": "SUI",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.5858,
-    "tp1": 0.5418714285714286,
-    "tp2": 0.49794285714285713,
-    "tp3": 0.4393714285714286,
-    "sl": 0.603374,
-    "time": "2026-12-07 00:07:11",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SUI|short|Hour4|2026-12-07 00:07:11"
-  },
-  {
     "symbol": "USOIL",
     "direction": "short",
     "timeframe": "Min60",
@@ -9085,6 +8977,26 @@
     "tp3": 0.0807309873763706,
     "sl": 0.08745070378708882,
     "time": "2026-12-13 23:31:52",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "52df9ea7d9",
+    "symbol": "AAPLSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 340.15,
+    "tp1": 336.7485,
+    "tp2": 333.347,
+    "tp3": 329.9455,
+    "sl": 340.6951608644402,
+    "time": "2026-12-14 00:31:41",
     "status": "open",
     "closed_at": null,
     "notified": {
