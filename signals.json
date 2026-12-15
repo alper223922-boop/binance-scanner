@@ -3060,7 +3060,8 @@
       "sl": false
     },
     "id": "SPX500|short|Hour4|2026-12-12 03:08:16",
-    "status": "tp1"
+    "status": "expired",
+    "closed_at": "2026-12-15 03:10:40"
   },
   {
     "symbol": "ZHIPUSTOCK",
@@ -11002,11 +11003,11 @@
     "tp3": 8.88035,
     "sl": 9.21500489095597,
     "time": "2026-12-14 10:02:17",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -14302,12 +14303,12 @@
     "tp3": 60.76329320714332,
     "sl": 54.649012037857005,
     "time": "2026-12-14 18:32:01",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 03:10:40",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -14662,10 +14663,10 @@
     "tp3": 0.4395290175514123,
     "sl": 0.575152,
     "time": "2026-12-14 19:32:04",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -15962,11 +15963,11 @@
     "tp3": 0.008177734257659943,
     "sl": 0.0070228,
     "time": "2026-12-15 00:01:55",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
