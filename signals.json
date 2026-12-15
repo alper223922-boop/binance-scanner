@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "H",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.005924,
-    "tp1": 0.0064829642857142855,
-    "tp2": 0.0070419285714285705,
-    "tp3": 0.0077872142857142845,
-    "sl": 0.0057462799999999994,
-    "time": "2026-12-08 10:59:16",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "H|long|Min60|2026-12-08 10:59:16"
-  },
-  {
     "symbol": "PIEVERSE",
     "direction": "long",
     "timeframe": "Hour4",
@@ -18024,6 +18006,86 @@
     "tp3": 0.02285476818851627,
     "sl": 0.0263371,
     "time": "2026-12-15 10:32:12",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "220e959810",
+    "symbol": "USELESS",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.082,
+    "tp1": 0.08554005202479784,
+    "tp2": 0.08908010404959568,
+    "tp3": 0.0938001734159928,
+    "sl": 0.07954,
+    "time": "2026-12-15 11:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "16cb40b05c",
+    "symbol": "TRX",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.27775,
+    "tp1": 0.2805275,
+    "tp2": 0.283305,
+    "tp3": 0.2860825,
+    "sl": 0.27651704879460326,
+    "time": "2026-12-15 11:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "0416bcbbec",
+    "symbol": "CRV",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.1176,
+    "tp1": 0.11489184985300109,
+    "tp2": 0.11218369970600217,
+    "tp3": 0.10857283284333696,
+    "sl": 0.1203081501469989,
+    "time": "2026-12-15 11:02:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4925c1be53",
+    "symbol": "APT",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.3206,
+    "tp1": 0.31437711652603556,
+    "tp2": 0.3081542330520711,
+    "tp3": 0.2998570550867852,
+    "sl": 0.32682288347396443,
+    "time": "2026-12-15 11:02:15",
     "status": "open",
     "closed_at": null,
     "notified": {
