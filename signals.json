@@ -3394,7 +3394,8 @@
       "sl": false
     },
     "id": "MSTRSTOCK|short|Hour4|2026-12-12 15:31:21",
-    "status": "tp2"
+    "status": "expired",
+    "closed_at": "2026-12-15 15:40:37"
   },
   {
     "symbol": "USOIL",
@@ -3412,7 +3413,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "USOIL|short|Hour4|2026-12-12 15:31:21"
+    "id": "USOIL|short|Hour4|2026-12-12 15:31:21",
+    "status": "expired",
+    "closed_at": "2026-12-15 15:40:37"
   },
   {
     "symbol": "KORU",
@@ -12590,8 +12593,8 @@
     "tp3": 41.97406537240316,
     "sl": 39.173780388279056,
     "time": "2026-12-14 15:32:05",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 15:40:37",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -15030,11 +15033,11 @@
     "tp3": 118.58630515820127,
     "sl": 126.67710845253963,
     "time": "2026-12-14 21:32:20",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -17630,10 +17633,10 @@
     "tp3": 80.4712,
     "sl": 83.55495149751023,
     "time": "2026-12-15 08:31:57",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -17750,10 +17753,10 @@
     "tp3": 74.2923,
     "sl": 77.22468098087957,
     "time": "2026-12-15 10:02:16",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -18170,10 +18173,10 @@
     "tp3": 3.0775546822939663,
     "sl": 3.965706,
     "time": "2026-12-15 12:02:23",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -18910,13 +18913,13 @@
     "tp3": 1.4347195413327078,
     "sl": 1.07088,
     "time": "2026-12-15 15:02:11",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 15:40:37",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
