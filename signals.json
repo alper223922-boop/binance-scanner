@@ -3651,12 +3651,13 @@
     "time": "2026-12-12 15:31:21",
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
+      "tp2": true,
+      "tp3": true,
       "sl": false
     },
     "id": "EWY|short|Hour4|2026-12-12 15:31:21",
-    "status": "tp1"
+    "status": "tp3",
+    "closed_at": "2026-12-15 01:01:11"
   },
   {
     "symbol": "TESLA",
@@ -11295,10 +11296,10 @@
     "tp3": 310.1906,
     "sl": 335.2458838757186,
     "time": "2026-12-14 10:27:37",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -16195,12 +16196,12 @@
     "tp3": 134.34809711003135,
     "sl": 142.60557086699058,
     "time": "2026-12-15 00:31:47",
-    "status": "open",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 01:01:11",
     "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
+      "tp1": true,
+      "tp2": true,
+      "tp3": true,
       "sl": false
     }
   },
