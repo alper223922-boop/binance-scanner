@@ -11990,8 +11990,8 @@
     "tp3": 0.043292952443537994,
     "sl": 0.03631583,
     "time": "2026-12-14 14:02:12",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": true,
       "tp2": true,
@@ -12010,8 +12010,8 @@
     "tp3": 148.9689,
     "sl": 143.572843166455,
     "time": "2026-12-14 14:02:12",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": true,
       "tp2": true,
@@ -12030,8 +12030,8 @@
     "tp3": 0.08677976806593458,
     "sl": 0.09572406958021962,
     "time": "2026-12-14 14:02:26",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -12050,8 +12050,8 @@
     "tp3": 0.002985921467823675,
     "sl": 0.00639218,
     "time": "2026-12-14 14:02:26",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -18130,13 +18130,13 @@
     "tp3": 0.06279323602326244,
     "sl": 0.0503042,
     "time": "2026-12-15 12:02:04",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -18610,13 +18610,13 @@
     "tp3": 0.10159468683176859,
     "sl": 0.151925,
     "time": "2026-12-15 13:32:29",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -18650,13 +18650,13 @@
     "tp3": 0.2515901783660163,
     "sl": 0.209035,
     "time": "2026-12-15 14:02:07",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 14:10:44",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
