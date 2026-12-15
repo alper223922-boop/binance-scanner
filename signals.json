@@ -3019,7 +3019,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "BARD|long|Hour4|2026-12-12 02:11:19"
+    "id": "BARD|long|Hour4|2026-12-12 02:11:19",
+    "status": "expired",
+    "closed_at": "2026-12-15 02:20:40"
   },
   {
     "symbol": "GOOGLSTOCK",
@@ -3037,7 +3039,9 @@
       "tp3": false,
       "sl": false
     },
-    "id": "GOOGLSTOCK|short|Hour4|2026-12-12 02:11:19"
+    "id": "GOOGLSTOCK|short|Hour4|2026-12-12 02:11:19",
+    "status": "expired",
+    "closed_at": "2026-12-15 02:20:40"
   },
   {
     "symbol": "SPX500",
@@ -11778,12 +11782,12 @@
     "tp3": 0.3728211367020428,
     "sl": 0.39671365898938715,
     "time": "2026-12-14 12:32:06",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 02:20:40",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -14378,12 +14382,12 @@
     "tp3": 0.9623285978318576,
     "sl": 1.0360014206504427,
     "time": "2026-12-14 18:32:17",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 02:20:40",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -15918,10 +15922,10 @@
     "tp3": 0.05267886300263009,
     "sl": 0.0378785,
     "time": "2026-12-15 00:01:55",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
