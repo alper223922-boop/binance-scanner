@@ -6605,11 +6605,11 @@
     "tp3": 0.04306500856259647,
     "sl": 0.04948049743122106,
     "time": "2026-12-13 13:45:48",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -9305,11 +9305,11 @@
     "tp3": 43182.627864275804,
     "sl": 48977.601640717265,
     "time": "2026-12-14 03:01:49",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -9785,8 +9785,8 @@
     "tp3": 113.9385471729815,
     "sl": 119.41343584810556,
     "time": "2026-12-14 04:02:13",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 04:10:50",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -9805,8 +9805,8 @@
     "tp3": 3597.2547000000004,
     "sl": 3720.138310682015,
     "time": "2026-12-14 04:02:13",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 04:10:50",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -9825,8 +9825,8 @@
     "tp3": 3576.5161000000003,
     "sl": 3698.2660196445404,
     "time": "2026-12-14 04:02:13",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 04:10:50",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -9845,8 +9845,8 @@
     "tp3": 13.705758964084756,
     "sl": 15.245272310774574,
     "time": "2026-12-14 04:02:13",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-15 04:10:50",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -10105,12 +10105,12 @@
     "tp3": 432.0376295413708,
     "sl": 450.44871113758876,
     "time": "2026-12-14 05:02:20",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 04:10:50",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -11005,12 +11005,12 @@
     "tp3": 54.95835110854432,
     "sl": 58.158494667436706,
     "time": "2026-12-14 10:02:17",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 04:10:50",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -15185,10 +15185,10 @@
     "tp3": 0.6515645602671755,
     "sl": 0.76941,
     "time": "2026-12-14 21:32:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -15985,10 +15985,10 @@
     "tp3": 0.04323588607743123,
     "sl": 0.04649123417677064,
     "time": "2026-12-15 00:02:31",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -16045,10 +16045,10 @@
     "tp3": 43230.95118451012,
     "sl": 46397.94464464696,
     "time": "2026-12-15 00:02:31",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
