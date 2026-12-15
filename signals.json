@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "JCT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.000821,
-    "tp1": 0.0007859642857142857,
-    "tp2": 0.0007509285714285713,
-    "tp3": 0.0007042142857142856,
-    "sl": 0.00084563,
-    "time": "2026-12-08 01:37:01",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "JCT|short|Min60|2026-12-08 01:37:01"
-  },
-  {
     "symbol": "ENA",
     "direction": "short",
     "timeframe": "Min60",
@@ -16336,6 +16318,66 @@
     "tp3": 0.16567088066632382,
     "sl": 0.18546873580010287,
     "time": "2026-12-15 01:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f3f6892ffc",
+    "symbol": "USOIL",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 76.92,
+    "tp1": 77.6892,
+    "tp2": 78.4584,
+    "tp3": 79.2276,
+    "sl": 76.29477217555893,
+    "time": "2026-12-15 02:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9f5aeaf77f",
+    "symbol": "ICP",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 1.372,
+    "tp1": 1.3461592280574994,
+    "tp2": 1.3203184561149988,
+    "tp3": 1.2858640935249979,
+    "sl": 1.3978407719425008,
+    "time": "2026-12-15 02:02:05",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "1a205cbfd6",
+    "symbol": "EWY",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 119.86,
+    "tp1": 115.95185476324814,
+    "tp2": 112.04370952649627,
+    "tp3": 106.83284921082712,
+    "sl": 123.4558,
+    "time": "2026-12-15 02:02:05",
     "status": "open",
     "closed_at": null,
     "notified": {
