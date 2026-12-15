@@ -3164,7 +3164,8 @@
       "sl": false
     },
     "id": "ALUMINUM|short|Hour4|2026-12-12 09:08:28",
-    "status": "tp1"
+    "status": "expired",
+    "closed_at": "2026-12-15 09:10:40"
   },
   {
     "symbol": "TQQQ",
@@ -16519,13 +16520,13 @@
     "tp3": 0.21894148808988825,
     "sl": 0.1580712,
     "time": "2026-12-15 04:02:13",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 09:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -17259,13 +17260,13 @@
     "tp3": 0.02255744293319452,
     "sl": 0.025853,
     "time": "2026-12-15 07:32:08",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 09:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
