@@ -4335,11 +4335,12 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     },
     "id": "SKHYNIXSTOCK|short|Hour4|2026-12-12 22:07:40",
-    "status": "tp2"
+    "status": "tp3",
+    "closed_at": "2026-12-15 04:20:48"
   },
   {
     "symbol": "PIEVERSE",
@@ -9245,12 +9246,12 @@
     "tp3": 5.485981179701448,
     "sl": 6.9825,
     "time": "2026-12-14 03:01:49",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-15 04:20:48",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -16025,13 +16026,13 @@
     "tp3": 4.350194230104658,
     "sl": 4.7321417309686025,
     "time": "2026-12-15 00:02:31",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-15 04:20:48",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -16285,10 +16286,10 @@
     "tp3": 792.826941550373,
     "sl": 880.7499175348881,
     "time": "2026-12-15 01:32:02",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -16545,10 +16546,10 @@
     "tp3": 0.0020578426692755593,
     "sl": 0.00154812,
     "time": "2026-12-15 04:02:13",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
