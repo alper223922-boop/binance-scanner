@@ -1,41 +1,5 @@
 [
   {
-    "symbol": "NMR",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 7.773,
-    "tp1": 8.318142857142856,
-    "tp2": 8.863285714285714,
-    "tp3": 9.590142857142856,
-    "sl": 7.53981,
-    "time": "2026-12-09 01:37:14",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "NMR|long|Min60|2026-12-09 01:37:14"
-  },
-  {
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.7744,
-    "tp1": 1.6167392857142857,
-    "tp2": 1.4590785714285714,
-    "tp3": 1.2488642857142858,
-    "sl": 1.827632,
-    "time": "2026-12-09 01:37:14",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "BTW|short|Min60|2026-12-09 01:37:14"
-  },
-  {
     "symbol": "MRVLSTOCK",
     "direction": "short",
     "timeframe": "Min60",
@@ -21962,6 +21926,66 @@
     "tp3": 0.426315899191884,
     "sl": 0.542089,
     "time": "2026-12-16 01:32:18",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ed28e87929",
+    "symbol": "PONS",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1405,
+    "tp1": 0.14607521095003706,
+    "tp2": 0.1516504219000741,
+    "tp3": 0.1590840365001235,
+    "sl": 0.13628500000000002,
+    "time": "2026-12-16 02:02:05",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ebf3f5991d",
+    "symbol": "SKHYNIXSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 844.35,
+    "tp1": 826.179895723775,
+    "tp2": 808.0097914475499,
+    "tp3": 783.7829857459164,
+    "sl": 862.5201042762251,
+    "time": "2026-12-16 02:02:18",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4bd26f0b19",
+    "symbol": "LYN",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.008,
+    "tp1": 0.0057866324487318216,
+    "tp2": 0.003573264897463643,
+    "tp3": 0.0006221081624394036,
+    "sl": 0.00824,
+    "time": "2026-12-16 02:02:18",
     "status": "open",
     "closed_at": null,
     "notified": {
