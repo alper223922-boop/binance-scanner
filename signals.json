@@ -1,45 +1,5 @@
 [
   {
-    "symbol": "MRVLSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 146.3,
-    "tp1": 143.97928571428574,
-    "tp2": 141.65857142857143,
-    "tp3": 138.56428571428575,
-    "sl": 148.62071428571429,
-    "time": "2026-12-09 02:12:27",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "MRVLSTOCK|short|Min60|2026-12-09 02:12:27",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
-    "symbol": "MUSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 665.68,
-    "tp1": 653.1989285714285,
-    "tp2": 640.717857142857,
-    "tp3": 624.0764285714286,
-    "sl": 678.1610714285714,
-    "time": "2026-12-09 02:12:27",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "MUSTOCK|short|Min60|2026-12-09 02:12:27",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "SAGA",
     "direction": "long",
     "timeframe": "Min60",
@@ -21990,6 +21950,46 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "0ba8d02247",
+    "symbol": "FRAX",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.3269,
+    "tp1": 0.3555301352599958,
+    "tp2": 0.3841602705199917,
+    "tp3": 0.42233378419998613,
+    "sl": 0.317093,
+    "time": "2026-12-16 02:31:46",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f60c8b746c",
+    "symbol": "EWY",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 118.62,
+    "tp1": 116.49524138109665,
+    "tp2": 114.37048276219329,
+    "tp3": 111.53747127032214,
+    "sl": 120.74475861890336,
+    "time": "2026-12-16 02:31:56",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
