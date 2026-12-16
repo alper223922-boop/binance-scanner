@@ -19000,8 +19000,8 @@
     "tp3": 10.752788139068686,
     "sl": 12.390899999999998,
     "time": "2026-12-15 17:02:15",
-    "status": "tp1",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-16 17:10:40",
     "notified": {
       "tp1": true,
       "tp2": false,
@@ -23740,13 +23740,13 @@
     "tp3": 3.8421992151156688,
     "sl": 4.612237,
     "time": "2026-12-16 14:32:20",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 17:10:40",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
