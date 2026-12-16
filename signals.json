@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "SAGA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0134,
-    "tp1": 0.014195000000000001,
-    "tp2": 0.014990000000000002,
-    "tp3": 0.016050000000000002,
-    "sl": 0.012998000000000001,
-    "time": "2026-12-09 03:12:15",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SAGA|long|Min60|2026-12-09 03:12:15"
-  },
-  {
     "symbol": "ZETA",
     "direction": "long",
     "timeframe": "Min60",
@@ -22086,6 +22068,26 @@
     "tp3": 186.80563970810903,
     "sl": 177.20430808756728,
     "time": "2026-12-16 03:02:11",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ed6b6b671b",
+    "symbol": "XPT",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 1301.46,
+    "tp1": 1314.4766571170555,
+    "tp2": 1327.493314234111,
+    "tp3": 1344.8488570568518,
+    "sl": 1288.4433428829445,
+    "time": "2026-12-16 03:31:51",
     "status": "open",
     "closed_at": null,
     "notified": {
