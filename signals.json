@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "AVGOSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 310.99,
-    "tp1": 306.1707142857143,
-    "tp2": 301.3514285714286,
-    "tp3": 294.9257142857143,
-    "sl": 315.8092857142857,
-    "time": "2026-12-09 19:37:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "AVGOSTOCK|short|Min60|2026-12-09 19:37:45",
-    "status": "open"
-  },
-  {
     "symbol": "SILVER",
     "direction": "long",
     "timeframe": "Min60",
@@ -25695,6 +25676,106 @@
     "tp3": 0.0039862598620887865,
     "sl": 0.011433,
     "time": "2026-12-16 19:32:32",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "33583d1cec",
+    "symbol": "LIT",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 2.276,
+    "tp1": 2.420846151979749,
+    "tp2": 2.5656923039594983,
+    "tp3": 2.758820506599164,
+    "sl": 2.1622,
+    "time": "2026-12-16 20:01:35",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "1e209be9fa",
+    "symbol": "SPCXSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 148.1,
+    "tp1": 151.5829320024826,
+    "tp2": 155.06586400496522,
+    "tp3": 159.7097733416087,
+    "sl": 144.61706799751738,
+    "time": "2026-12-16 20:01:35",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9143ed7abb",
+    "symbol": "BTC",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 43738.4,
+    "tp1": 42009.375225392396,
+    "tp2": 40280.3504507848,
+    "tp3": 37974.98408464133,
+    "sl": 45467.42477460761,
+    "time": "2026-12-16 20:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "aca721b357",
+    "symbol": "ETH",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 1350.96,
+    "tp1": 1295.1996000499275,
+    "tp2": 1239.439200099855,
+    "tp3": 1165.092000166425,
+    "sl": 1406.7203999500725,
+    "time": "2026-12-16 20:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "92c40cef9d",
+    "symbol": "SOXS",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 44.01,
+    "tp1": 39.38043580835178,
+    "tp2": 34.750871616703556,
+    "tp3": 28.57811936117259,
+    "sl": 46.210499999999996,
+    "time": "2026-12-16 20:01:51",
     "status": "open",
     "closed_at": null,
     "notified": {
