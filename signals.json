@@ -1,77 +1,5 @@
 [
   {
-    "symbol": "MSTRSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 65.43,
-    "tp1": 66.77892857142858,
-    "tp2": 68.12785714285714,
-    "tp3": 69.92642857142857,
-    "sl": 64.08107142857143,
-    "time": "2026-12-09 12:08:28",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": false
-    },
-    "id": "MSTRSTOCK|long|Min60|2026-12-09 12:08:28"
-  },
-  {
-    "symbol": "PENDLE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.9451,
-    "tp1": 0.9279785714285714,
-    "tp2": 0.9108571428571429,
-    "tp3": 0.8880285714285715,
-    "sl": 0.9622214285714287,
-    "time": "2026-12-09 12:08:28",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "PENDLE|short|Min60|2026-12-09 12:08:28"
-  },
-  {
-    "symbol": "SPX500",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 7213.5,
-    "tp1": 7141.365,
-    "tp2": 7069.23,
-    "tp3": 6997.095,
-    "sl": 7233.696428571428,
-    "time": "2026-12-09 12:08:28",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": true
-    },
-    "id": "SPX500|short|Min60|2026-12-09 12:08:28"
-  },
-  {
-    "symbol": "SKHYSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 126.5,
-    "tp1": 124.68607142857144,
-    "tp2": 122.87214285714288,
-    "tp3": 120.45357142857145,
-    "sl": 128.31392857142856,
-    "time": "2026-12-09 12:08:28",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SKHYSTOCK|short|Min60|2026-12-09 12:08:28"
-  },
-  {
     "symbol": "CBRSSTOCK",
     "direction": "short",
     "timeframe": "Min60",
@@ -23406,6 +23334,46 @@
     "tp3": 80.5488,
     "sl": 83.64427352929037,
     "time": "2026-12-16 12:02:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "7505cd3a7d",
+    "symbol": "POWER",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.17057,
+    "tp1": 0.1903347550945289,
+    "tp2": 0.2100995101890578,
+    "tp3": 0.23645251698176298,
+    "sl": 0.16545289999999999,
+    "time": "2026-12-16 12:31:45",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6276588c0a",
+    "symbol": "MSTRSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 55.94,
+    "tp1": 54.73721947141704,
+    "tp2": 53.53443894283409,
+    "tp3": 51.930731571390154,
+    "sl": 57.14278052858295,
+    "time": "2026-12-16 12:31:56",
     "status": "open",
     "closed_at": null,
     "notified": {
