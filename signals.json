@@ -1,59 +1,5 @@
 [
   {
-    "symbol": "XAU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3765.04,
-    "tp1": 3727.3896,
-    "tp2": 3689.7392,
-    "tp3": 3652.0888,
-    "sl": 3786.840357142857,
-    "time": "2026-12-09 07:43:26",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": true
-    },
-    "id": "XAU|short|Min60|2026-12-09 07:43:26"
-  },
-  {
-    "symbol": "XAUT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3741.58,
-    "tp1": 3704.1641999999997,
-    "tp2": 3666.7484,
-    "tp3": 3629.3325999999997,
-    "sl": 3762.3925,
-    "time": "2026-12-09 07:43:26",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "XAUT|short|Min60|2026-12-09 07:43:26"
-  },
-  {
-    "symbol": "INTCSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 54.47,
-    "tp1": 53.82178571428572,
-    "tp2": 53.17357142857143,
-    "tp3": 52.30928571428572,
-    "sl": 55.11821428571428,
-    "time": "2026-12-09 07:43:26",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": true
-    },
-    "id": "INTCSTOCK|short|Min60|2026-12-09 07:43:26"
-  },
-  {
     "symbol": "STRK",
     "direction": "long",
     "timeframe": "Hour4",
@@ -22820,6 +22766,126 @@
     "tp3": 0.2539657878684618,
     "sl": 0.22749026363946145,
     "time": "2026-12-16 07:31:47",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "dfa2d952bd",
+    "symbol": "MUBARAK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.02769,
+    "tp1": 0.028546221976515736,
+    "tp2": 0.029402443953031474,
+    "tp3": 0.030544073255052456,
+    "sl": 0.0268593,
+    "time": "2026-12-16 08:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "fabbc2e33b",
+    "symbol": "VTHO",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.0003692,
+    "tp1": 0.00039731925912959103,
+    "tp2": 0.0004254385182591821,
+    "tp3": 0.0004629308637653035,
+    "sl": 0.000358124,
+    "time": "2026-12-16 08:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f10a8ca856",
+    "symbol": "ASTER",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.3913,
+    "tp1": 0.3983878949840242,
+    "tp2": 0.4054757899680484,
+    "tp3": 0.41492631661341406,
+    "sl": 0.38421210501597575,
+    "time": "2026-12-16 08:02:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "feb39cdbe9",
+    "symbol": "STX",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.1785,
+    "tp1": 0.17429809753867884,
+    "tp2": 0.17009619507735765,
+    "tp3": 0.16449365846226277,
+    "sl": 0.18270190246132115,
+    "time": "2026-12-16 08:02:17",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4700357938",
+    "symbol": "XAU",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 3683.31,
+    "tp1": 3646.4769,
+    "tp2": 3609.6438,
+    "tp3": 3572.8107,
+    "sl": 3704.636892959008,
+    "time": "2026-12-16 08:02:17",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6f7aee8501",
+    "symbol": "XAUT",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 3663.57,
+    "tp1": 3626.9343000000003,
+    "tp2": 3590.2986,
+    "tp3": 3553.6629000000003,
+    "sl": 3683.694264126268,
+    "time": "2026-12-16 08:02:17",
     "status": "open",
     "closed_at": null,
     "notified": {
