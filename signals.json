@@ -1,59 +1,5 @@
 [
   {
-    "symbol": "ZETA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06709,
-    "tp1": 0.08211035714285714,
-    "tp2": 0.09713071428571428,
-    "tp3": 0.11715785714285713,
-    "sl": 0.06507729999999999,
-    "time": "2026-12-09 05:13:54",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ZETA|long|Min60|2026-12-09 05:13:54"
-  },
-  {
-    "symbol": "DRAM",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 39.35,
-    "tp1": 38.838928571428575,
-    "tp2": 38.32785714285714,
-    "tp3": 37.64642857142857,
-    "sl": 39.86107142857143,
-    "time": "2026-12-09 05:13:54",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "DRAM|short|Min60|2026-12-09 05:13:54"
-  },
-  {
-    "symbol": "ZETA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.06681,
-    "tp1": 0.09432214285714285,
-    "tp2": 0.1218342857142857,
-    "tp3": 0.15851714285714286,
-    "sl": 0.0648057,
-    "time": "2026-12-09 05:13:36",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ZETA|long|Hour4|2026-12-09 05:13:36"
-  },
-  {
     "symbol": "MRNASTOCK",
     "direction": "short",
     "timeframe": "Min60",
@@ -22468,6 +22414,26 @@
     "tp3": 1.8342825079344944,
     "sl": 2.0172152476196517,
     "time": "2026-12-16 05:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "19aede98f8",
+    "symbol": "SNDKSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 84.6,
+    "tp1": 82.5018469627053,
+    "tp2": 80.40369392541061,
+    "tp3": 77.60615654235102,
+    "sl": 86.69815303729469,
+    "time": "2026-12-16 05:31:45",
     "status": "open",
     "closed_at": null,
     "notified": {
