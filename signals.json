@@ -4577,12 +4577,12 @@
     "time": "2026-12-13 07:07:57",
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     },
     "id": "SPCXSTOCK|long|Hour4|2026-12-13 07:07:57",
-    "status": "tp1"
+    "status": "tp2"
   },
   {
     "symbol": "XAU",
@@ -18628,12 +18628,12 @@
     "tp3": 150.93619999999999,
     "sl": 145.22869361780064,
     "time": "2026-12-15 14:31:45",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-16 05:20:37",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
@@ -19288,10 +19288,10 @@
     "tp3": 142.7848342790383,
     "sl": 126.94454971628849,
     "time": "2026-12-15 16:31:52",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -20328,13 +20328,13 @@
     "tp3": 78.17497558407331,
     "sl": 88.32150732477801,
     "time": "2026-12-15 20:31:56",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 05:20:37",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -21828,13 +21828,13 @@
     "tp3": 0.005430185284078267,
     "sl": 0.00618394441477652,
     "time": "2026-12-16 01:32:18",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 05:20:37",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
