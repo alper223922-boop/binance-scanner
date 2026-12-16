@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "AAPLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 353.37,
-    "tp1": 356.9037,
-    "tp2": 360.4374,
-    "tp3": 363.9711,
-    "sl": 352.5364285714286,
-    "time": "2026-12-09 14:08:27",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "AAPLSTOCK|long|Min60|2026-12-09 14:08:27"
-  },
-  {
     "symbol": "BSV",
     "direction": "long",
     "timeframe": "Min60",
@@ -23786,6 +23768,106 @@
     "tp3": 2.7008207084402445,
     "sl": 3.6794689999999997,
     "time": "2026-12-16 14:02:17",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "2aa5b30de1",
+    "symbol": "FRAX",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.3026,
+    "tp1": 0.3474220248157014,
+    "tp2": 0.39224404963140286,
+    "tp3": 0.4520067493856714,
+    "sl": 0.293522,
+    "time": "2026-12-16 14:32:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "dc7069b8cf",
+    "symbol": "SOL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 54.78,
+    "tp1": 53.90830344571123,
+    "tp2": 53.036606891422466,
+    "tp3": 51.87434481903744,
+    "sl": 55.65169655428877,
+    "time": "2026-12-16 14:32:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "bf94b5d781",
+    "symbol": "KAS",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.02122,
+    "tp1": 0.02077177552928832,
+    "tp2": 0.02032355105857664,
+    "tp3": 0.019725918430961067,
+    "sl": 0.021668224470711678,
+    "time": "2026-12-16 14:32:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "a72535f334",
+    "symbol": "BCH",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 178.47,
+    "tp1": 175.69135730684616,
+    "tp2": 172.9127146136923,
+    "tp3": 169.20785768948718,
+    "sl": 181.24864269315384,
+    "time": "2026-12-16 14:32:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5c63b1f34b",
+    "symbol": "PIEVERSE",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 4.4779,
+    "tp1": 4.287189764534701,
+    "tp2": 4.096479529069401,
+    "tp3": 3.8421992151156688,
+    "sl": 4.612237,
+    "time": "2026-12-16 14:32:20",
     "status": "open",
     "closed_at": null,
     "notified": {
