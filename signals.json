@@ -1,25 +1,5 @@
 [
   {
-    "symbol": "SILVER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 46.02,
-    "tp1": 46.68107142857143,
-    "tp2": 47.34214285714286,
-    "tp3": 48.22357142857143,
-    "sl": 45.35892857142858,
-    "time": "2026-12-09 20:08:08",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "SILVER|long|Min60|2026-12-09 20:08:08",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "TAO",
     "direction": "short",
     "timeframe": "Hour4",
@@ -25776,6 +25756,186 @@
     "tp3": 28.57811936117259,
     "sl": 46.210499999999996,
     "time": "2026-12-16 20:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f0619d5e2c",
+    "symbol": "FARTCOIN",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.06229,
+    "tp1": 0.06410810384470583,
+    "tp2": 0.06592620768941165,
+    "tp3": 0.06835034614901943,
+    "sl": 0.06047189615529417,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "dbdce3d257",
+    "symbol": "BR",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.3344,
+    "tp1": 0.36479295749304613,
+    "tp2": 0.39518591498609235,
+    "tp3": 0.4357098583101539,
+    "sl": 0.324368,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5e1c06967d",
+    "symbol": "KORU",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 6.277,
+    "tp1": 6.5121665110226115,
+    "tp2": 6.747333022045224,
+    "tp3": 7.060888370075372,
+    "sl": 6.08869,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "cd0df1aaca",
+    "symbol": "QQQSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 642.03,
+    "tp1": 648.4503,
+    "tp2": 654.8706,
+    "tp3": 661.2909,
+    "sl": 636.5614074096527,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "7f2c028514",
+    "symbol": "ORCLSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 111.63,
+    "tp1": 114.21176202169097,
+    "tp2": 116.79352404338195,
+    "tp3": 120.2358734056366,
+    "sl": 109.04823797830902,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d9a8cb0b0d",
+    "symbol": "VTHO",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.000351,
+    "tp1": 0.0003710032389828975,
+    "tp2": 0.00039100647796579493,
+    "tp3": 0.0004176774632763249,
+    "sl": 0.00034047,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "e5027bdedd",
+    "symbol": "SPCXSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 148.82,
+    "tp1": 151.0614517426751,
+    "tp2": 153.3029034853502,
+    "tp3": 156.291505808917,
+    "sl": 146.57854825732488,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "3f68d8a9ed",
+    "symbol": "EDGE",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1815,
+    "tp1": 0.1908014404472637,
+    "tp2": 0.2001028808945274,
+    "tp3": 0.212504801490879,
+    "sl": 0.176055,
+    "time": "2026-12-16 20:32:04",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "34401ffa55",
+    "symbol": "MUBARAK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.02611,
+    "tp1": 0.025345677342571336,
+    "tp2": 0.024581354685142668,
+    "tp3": 0.023562257808571116,
+    "sl": 0.026874322657428666,
+    "time": "2026-12-16 20:32:15",
     "status": "open",
     "closed_at": null,
     "notified": {
