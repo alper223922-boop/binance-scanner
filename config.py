@@ -1,40 +1,58 @@
 # -*- coding: utf-8 -*-
+# ============================================================
+# CONFIG.PY - Tüm ayarlar + signals.json ortak yardımcıları
+# ============================================================
 import os
-from datetime import datetime, timezone
+import json
+import time
+from datetime import datetime, timezone, timedelta
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 
 # ===== TELEGRAM =====
-TELEGRAM_TOKEN   = os.getenv("TELEGRAM_TOKEN", "")
+TELEGRAM_TOKEN  = os.getenv("TELEGRAM_TOKEN", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
-TIMEFRAME        = os.getenv("TIMEFRAME", "Min60")
-TOP_RESULTS      = int(os.getenv("TOP_RESULTS", "10"))
-MIN_VOLUME_USDT  = float(os.getenv("MIN_VOLUME_USDT", "1000000"))
+TIMEFRAME       = os.getenv("TIMEFRAME", "Min60")
+TOP_RESULTS     = int(os.getenv("TOP_RESULTS", "10"))
+MIN_VOLUME_USDT = float(os.getenv("MIN_VOLUME_USDT", "1000000"))
 
-# ===== DOSYA =====
-SIGNALS_FILE = "signals.json"
+# ===== DOSYALAR =====
+SIGNALS_FILE     = os.getenv("SIGNALS_FILE", "signals.json")
+OI_CACHE_FILE    = os.getenv("OI_CACHE_FILE", "oi_cache.json")
+SIGNAL_KEEP_DAYS = 7
 
-# ===== TEKRAR ENGELLEME =====
-# Bir sinyal TP3 veya SL olana kadar (veya TTL süresi dolana kadar) aynı coin+yön+TF için yeni sinyal gönderilmez.
+# ===== AYNI SİNYALİ TEKRARLAMAMA =====
+# Sinyal şu durumlarda kapanır: SL veya TP3 (veya TTL süresi dolar).
+# Kapanana kadar aynı coin+yön+TF için yeni sinyal GÖNDERİLMEZ.
 SIGNAL_TTL_HOURS = {"Min15": 6, "Min60": 24, "Hour4": 72}
+COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 15, "Min60": 60, "Hour4": 240}
 
-# ===== GENEL AYARLAR =====
+# ===== GENEL TARAMA AYARLARI =====
+CLOSED_CANDLES_ONLY = True
 TREND_FILTER = {"enabled": True, "min_aligned": 2}
 MIN_SCORE = 4.0
 MIN_DIRECTION_SIGNALS = 5
-
-# 4 saatlik için özel esnetilmiş eşikler (3 net sinyal, skor 3.0)
-SCORE_RULES = {
-    "Min15": (5, 4.0),
-    "Min60": (5, 4.0),
-    "Hour4": (3, 3.0),
-}
+SCORE_RULES = {"Min15": (5, 4.0), "Min60": (5, 4.0), "Hour4": (3, 3.0)}
 
 # ===== TP/SL =====
-TP_SL = {
-    "tp1_atr_mult": 1.5, "tp2_atr_mult": 3.0, "tp3_atr_mult": 5.0, "sl_atr_mult": 1.5,
-    "min_tp1_percent": 1.0, "min_tp3_percent": 3.0, "max_sl_percent": 3.0,
+TP_SL = {"tp1_atr_mult": 1.5, "tp2_atr_mult": 3.0, "tp3_atr_mult": 5.0, "sl_atr_mult": 1.5}
+TP_SL_PCT = {
+    "Min15": {"tp1_min": 0.5, "tp3_min": 1.5, "sl_max": 1.5},
+    "Min60": {"tp1_min": 1.0, "tp3_min": 3.0, "sl_max": 3.0},
+    "Hour4": {"tp1_min": 2.0, "tp3_min": 6.0, "sl_max": 5.0},
 }
 
-# ===== İNDİKATÖR AĞIRLIKLARI =====
+# ===== GÖSTERGE EŞİKLERİ =====
+ADX_STRONG        = 25
+FUNDING_EXTREME   = 0.0003
+OI_MIN_CHANGE_PCT = 1.0
+VWAP_NEUTRAL_PCT  = 0.1
+VPVR_NEUTRAL_PCT  = 0.2
+
 INDICATOR_WEIGHTS = {
     "Supertrend": 2.0, "Ichimoku": 2.0, "EMA": 2.0, "ADX": 1.5, "SMC": 1.5,
     "MACD": 1.5, "RSI": 1.5, "CMF": 1.5, "Funding": 1.0, "OI": 1.0,
@@ -42,7 +60,8 @@ INDICATOR_WEIGHTS = {
     "BB%": 0.5, "Fib": 0.5, "Squeeze": 0.5, "VPVR": 0.5, "ATR%": 0.0,
 }
 
-# ===== ZAMAN DİLİMİ PARAMETRELERİ =====
+TF_SECONDS = {"Min15": 900, "Min60": 3600, "Hour4": 14400}
+
 TF_PARAMS = {
     "Min15": {
         "min_candles": 100, "rsi_p": 7, "macd_fast": 6, "macd_slow": 13, "macd_sig": 4,
@@ -64,7 +83,8 @@ TF_PARAMS = {
     },
 }
 
-def get_tf_params(): return TF_PARAMS.get(TIMEFRAME, TF_PARAMS["Min60"])
+def get_tf_params():
+    return TF_PARAMS.get(TIMEFRAME, TF_PARAMS["Min60"])
 
 def format_price(price):
     if price >= 1000: return f"{price:,.2f}"
@@ -73,5 +93,86 @@ def format_price(price):
     if price >= 0.0001: return f"{price:.6f}"
     return f"{price:.8f}"
 
+# ============================================================
+# SİNYAL DEPOSU
+# ============================================================
+TS_FMT = "%Y-%m-%d %H:%M:%S"
+
 def utcnow(): return datetime.now(timezone.utc)
-def ts_str(dt=None): return (dt or utcnow()).strftime("%Y-%m-%d %H:%M:%S")
+def ts_str(dt=None): return (dt or utcnow()).strftime(TS_FMT)
+def parse_ts(s): return datetime.strptime(s, TS_FMT).replace(tzinfo=timezone.utc)
+
+class FileLock:
+    def __init__(self, path, timeout=20):
+        self.path, self.timeout, self.fd = path, timeout, None
+    def __enter__(self):
+        t0 = time.time()
+        while True:
+            try:
+                self.fd = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                return self
+            except FileExistsError:
+                try:
+                    if time.time() - os.path.getmtime(self.path) > 60:
+                        os.remove(self.path); continue
+                except OSError: pass
+                if time.time() - t0 > self.timeout: return self
+                time.sleep(0.2)
+    def __exit__(self, *a):
+        if self.fd is not None:
+            try: os.close(self.fd); os.remove(self.path)
+            except OSError: pass
+
+def load_signals():
+    if not os.path.exists(SIGNALS_FILE): return []
+    try:
+        with open(SIGNALS_FILE, "r", encoding="utf-8") as f: data = json.load(f)
+    except Exception: return []
+    for s in data:
+        s.setdefault("notified", {"tp1": False, "tp2": False, "tp3": False, "sl": False})
+        s.setdefault("status", "open")
+    return data
+
+def write_signals(data):
+    tmp = SIGNALS_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, SIGNALS_FILE)
+
+def is_closed(s):
+    if s.get("status") in ("tp3", "sl", "expired"): return True
+    n = s.get("notified", {})
+    return bool(n.get("sl") or n.get("tp3"))
+
+def blocks_new_signal(s, now=None):
+    now = now or utcnow()
+    tf = s.get("timeframe")
+    if s.get("status") == "expired": return False
+    if is_closed(s):
+        bekle = timedelta(minutes=COOLDOWN_AFTER_CLOSE_MIN.get(tf, 0))
+        kapanis = parse_ts(s.get("closed_at") or s["time"])
+        return now - kapanis < bekle
+    return now - parse_ts(s["time"]) < timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 24))
+
+def is_blocked(signals, symbol, direction, tf, now=None):
+    return any(
+        s.get("symbol") == symbol and s.get("direction") == direction
+        and s.get("timeframe") == tf and blocks_new_signal(s, now)
+        for s in signals
+    )
+
+def append_signals(new_records):
+    with FileLock(SIGNALS_FILE + ".lock"):
+        data = load_signals() + new_records
+        cutoff = ts_str(utcnow() - timedelta(days=SIGNAL_KEEP_DAYS))
+        data = [s for s in data if s.get("time", "") >= cutoff]
+        write_signals(data)
+    return len(data)
+
+def apply_changes(changes):
+    if not changes: return
+    with FileLock(SIGNALS_FILE + ".lock"):
+        data = load_signals()
+        for s in data:
+            if s["id"] in changes: s.update(changes[s["id"]])
+        write_signals(data)
