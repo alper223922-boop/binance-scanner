@@ -12966,10 +12966,10 @@
     "tp3": 141.77459432698066,
     "sl": 122.5676217019058,
     "time": "2026-12-14 17:01:52",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -20406,10 +20406,10 @@
     "tp3": 25.488355855305173,
     "sl": 22.454530000000002,
     "time": "2026-12-15 21:01:58",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -20646,13 +20646,13 @@
     "tp3": 1.5047144663151697,
     "sl": 0.9657699999999999,
     "time": "2026-12-15 22:01:44",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 03:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -21826,13 +21826,13 @@
     "tp3": 59.825250790137,
     "sl": 64.3164247629589,
     "time": "2026-12-16 01:32:18",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 03:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -21926,13 +21926,13 @@
     "tp3": 783.7829857459164,
     "sl": 862.5201042762251,
     "time": "2026-12-16 02:02:18",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 03:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -21966,13 +21966,13 @@
     "tp3": 0.42233378419998613,
     "sl": 0.317093,
     "time": "2026-12-16 02:31:46",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 03:01:04",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
