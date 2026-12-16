@@ -23760,10 +23760,10 @@
     "tp3": 86.5097,
     "sl": 83.29846985735013,
     "time": "2026-12-16 15:02:12",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -23800,10 +23800,10 @@
     "tp3": 79.72200000000001,
     "sl": 76.73745413766777,
     "time": "2026-12-16 15:02:12",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -23920,13 +23920,13 @@
     "tp3": 0.08404966665884162,
     "sl": 0.0633992,
     "time": "2026-12-16 15:31:48",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 17:50:47",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -24160,13 +24160,13 @@
     "tp3": 395.36400000000003,
     "sl": 426.5179343027205,
     "time": "2026-12-16 15:47:19",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 17:50:47",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -24440,13 +24440,13 @@
     "tp3": 314.55159999999995,
     "sl": 326.4031078580402,
     "time": "2026-12-16 16:02:35",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 17:50:47",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -24480,13 +24480,13 @@
     "tp3": 46264.1888,
     "sl": 47905.12865571154,
     "time": "2026-12-16 16:02:35",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 17:50:47",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
