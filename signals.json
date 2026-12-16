@@ -5846,8 +5846,8 @@
     "tp3": 0.04306500856259647,
     "sl": 0.04948049743122106,
     "time": "2026-12-13 13:45:48",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "expired",
+    "closed_at": "2026-12-16 13:50:44",
     "notified": {
       "tp1": true,
       "tp2": true,
@@ -21306,12 +21306,12 @@
     "tp3": 117.67230012542831,
     "sl": 104.96830996237152,
     "time": "2026-12-16 01:31:59",
-    "status": "tp2",
-    "closed_at": null,
+    "status": "tp3",
+    "closed_at": "2026-12-16 13:50:44",
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
+      "tp3": true,
       "sl": false
     }
   },
