@@ -18768,11 +18768,11 @@
     "tp3": 116.29229294170165,
     "sl": 104.6673121174895,
     "time": "2026-12-15 16:01:52",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -22408,13 +22408,13 @@
     "tp3": 7.793896783112098,
     "sl": 8.9404,
     "time": "2026-12-16 07:02:25",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 14:40:52",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -22628,10 +22628,10 @@
     "tp3": 123.33693915008375,
     "sl": 106.20691825497487,
     "time": "2026-12-16 09:01:50",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -22708,13 +22708,13 @@
     "tp3": 5.584409489471122,
     "sl": 3.526305,
     "time": "2026-12-16 09:01:50",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 14:40:52",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
@@ -23108,11 +23108,11 @@
     "tp3": 118.48183651303096,
     "sl": 107.61144904609073,
     "time": "2026-12-16 11:02:09",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -23648,13 +23648,13 @@
     "tp3": 1.601906114178184e-05,
     "sl": 1.4538281657465448e-05,
     "time": "2026-12-16 14:02:04",
-    "status": "open",
-    "closed_at": null,
+    "status": "sl",
+    "closed_at": "2026-12-16 14:40:52",
     "notified": {
       "tp1": false,
       "tp2": false,
       "tp3": false,
-      "sl": false
+      "sl": true
     }
   },
   {
