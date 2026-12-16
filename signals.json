@@ -1,79 +1,5 @@
 [
   {
-    "symbol": "AGT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.04002,
-    "tp1": 0.04523785714285714,
-    "tp2": 0.050455714285714284,
-    "tp3": 0.05741285714285714,
-    "sl": 0.0388194,
-    "time": "2026-12-09 16:08:12",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "AGT|long|Min60|2026-12-09 16:08:12"
-  },
-  {
-    "symbol": "MRNASTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 262.93,
-    "tp1": 267.1557142857143,
-    "tp2": 271.3814285714286,
-    "tp3": 277.0157142857143,
-    "sl": 258.70428571428573,
-    "time": "2026-12-09 16:08:12",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "MRNASTOCK|long|Min60|2026-12-09 16:08:12"
-  },
-  {
-    "symbol": "MOVR",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4406,
-    "tp1": 0.40809285714285715,
-    "tp2": 0.3755857142857143,
-    "tp3": 0.3322428571428572,
-    "sl": 0.453818,
-    "time": "2026-12-09 16:08:12",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": false
-    },
-    "id": "MOVR|short|Min60|2026-12-09 16:08:12"
-  },
-  {
-    "symbol": "EVAA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4434,
-    "tp1": 0.42282857142857144,
-    "tp2": 0.40225714285714287,
-    "tp3": 0.3748285714285714,
-    "sl": 0.456702,
-    "time": "2026-12-09 16:08:12",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "EVAA|short|Min60|2026-12-09 16:08:12",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "AVGOSTOCK",
     "direction": "short",
     "timeframe": "Min60",
@@ -24574,6 +24500,66 @@
     "tp3": 0.06930798871203393,
     "sl": 0.0804533,
     "time": "2026-12-16 16:02:35",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "bd253ac819",
+    "symbol": "CRWVSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 43.53,
+    "tp1": 44.69928616962744,
+    "tp2": 45.86857233925488,
+    "tp3": 47.4276205654248,
+    "sl": 42.36071383037256,
+    "time": "2026-12-16 16:31:38",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9dd1998d26",
+    "symbol": "ETH",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 1310.65,
+    "tp1": 1283.488133488955,
+    "tp2": 1256.32626697791,
+    "tp3": 1220.1104449631835,
+    "sl": 1337.811866511045,
+    "time": "2026-12-16 16:31:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9faad0af86",
+    "symbol": "INJ",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 4.685,
+    "tp1": 4.5920050601954605,
+    "tp2": 4.499010120390921,
+    "tp3": 4.375016867318203,
+    "sl": 4.777994939804539,
+    "time": "2026-12-16 16:31:51",
     "status": "open",
     "closed_at": null,
     "notified": {
