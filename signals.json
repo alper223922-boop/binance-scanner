@@ -1,62 +1,5 @@
 [
   {
-    "symbol": "CRCLSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 48.02,
-    "tp1": 50.385714285714286,
-    "tp2": 52.751428571428576,
-    "tp3": 55.90571428571428,
-    "sl": 46.5794,
-    "time": "2026-12-10 07:07:03",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "CRCLSTOCK|long|Hour4|2026-12-10 07:07:03",
-    "status": "open"
-  },
-  {
-    "symbol": "SKHYNIXSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 962.89,
-    "tp1": 1006.3460714285715,
-    "tp2": 1049.8021428571428,
-    "tp3": 1107.7435714285714,
-    "sl": 934.0033,
-    "time": "2026-12-10 07:07:03",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SKHYNIXSTOCK|long|Hour4|2026-12-10 07:07:03",
-    "status": "open"
-  },
-  {
-    "symbol": "HBAR",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.04922,
-    "tp1": 0.05094714285714286,
-    "tp2": 0.05267428571428571,
-    "tp3": 0.05497714285714285,
-    "sl": 0.0477434,
-    "time": "2026-12-10 07:07:03",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "HBAR|long|Hour4|2026-12-10 07:07:03",
-    "status": "open"
-  },
-  {
     "symbol": "NIL",
     "direction": "long",
     "timeframe": "Min60",
@@ -27409,6 +27352,26 @@
     "tp3": 121.1693915002527,
     "sl": 113.21418254992419,
     "time": "2026-12-17 07:02:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5661d5b026",
+    "symbol": "XPT",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 1320.15,
+    "tp1": 1333.3515,
+    "tp2": 1346.553,
+    "tp3": 1360.5596713809662,
+    "sl": 1308.0270985857103,
+    "time": "2026-12-17 07:31:43",
     "status": "open",
     "closed_at": null,
     "notified": {
