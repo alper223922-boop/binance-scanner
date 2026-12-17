@@ -14,22 +14,22 @@ except ImportError:
     pass
 
 # ===== TELEGRAM =====
-TELEGRAM_TOKEN  = os.getenv("TELEGRAM_TOKEN", "")
+TELEGRAM_TOKEN   = os.getenv("TELEGRAM_TOKEN", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
-TIMEFRAME       = os.getenv("TIMEFRAME", "Min60")
-TOP_RESULTS     = int(os.getenv("TOP_RESULTS", "10"))
-MIN_VOLUME_USDT = float(os.getenv("MIN_VOLUME_USDT", "1000000"))
+TIMEFRAME        = os.getenv("TIMEFRAME", "Min60")
+TOP_RESULTS      = int(os.getenv("TOP_RESULTS", "10"))
+MIN_VOLUME_USDT  = float(os.getenv("MIN_VOLUME_USDT", "1000000"))
 
 # ===== DOSYALAR =====
 SIGNALS_FILE     = os.getenv("SIGNALS_FILE", "signals.json")
 OI_CACHE_FILE    = os.getenv("OI_CACHE_FILE", "oi_cache.json")
 SIGNAL_KEEP_DAYS = 7
 
-# ===== AYNI SİNYALİ TEKRARLAMAMA =====
-# Sinyal şu durumlarda kapanır: SL veya TP3 (veya TTL süresi dolar).
-# Kapanana kadar aynı coin+yön+TF için yeni sinyal GÖNDERİLMEZ.
-SIGNAL_TTL_HOURS = {"Min15": 6, "Min60": 24, "Hour4": 72}
-COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 15, "Min60": 60, "Hour4": 240}
+# ===== AYNI SİNYALİ TEKRARLAMAMA (GEVŞETİLDİ) =====
+# Sinyal sadece TP3 veya SL olana kadar (veya TTL dolana kadar) engeller.
+# Kapanınca bekleme YOK — hemen yeni sinyal gelebilir.
+SIGNAL_TTL_HOURS = {"Min15": 2, "Min60": 6, "Hour4": 24}
+COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 0, "Min60": 0, "Hour4": 0}
 
 # ===== GENEL TARAMA AYARLARI =====
 CLOSED_CANDLES_ONLY = True
@@ -152,7 +152,7 @@ def blocks_new_signal(s, now=None):
         bekle = timedelta(minutes=COOLDOWN_AFTER_CLOSE_MIN.get(tf, 0))
         kapanis = parse_ts(s.get("closed_at") or s["time"])
         return now - kapanis < bekle
-    return now - parse_ts(s["time"]) < timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 24))
+    return now - parse_ts(s["time"]) < timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6))
 
 def is_blocked(signals, symbol, direction, tf, now=None):
     return any(
