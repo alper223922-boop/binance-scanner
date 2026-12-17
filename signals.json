@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "USELESS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.08248,
-    "tp1": 0.08542,
-    "tp2": 0.08836,
-    "tp3": 0.09228,
-    "sl": 0.0800056,
-    "time": "2026-12-10 09:12:45",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "USELESS|long|Min60|2026-12-10 09:12:45",
-    "status": "open"
-  },
-  {
-    "symbol": "ETH",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 1453.43,
-    "tp1": 1392.4914285714287,
-    "tp2": 1331.5528571428572,
-    "tp3": 1250.301428571429,
-    "sl": 1497.0329000000002,
-    "time": "2026-12-10 09:07:42",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "ETH|short|Hour4|2026-12-10 09:07:42",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "EDEN",
     "direction": "long",
     "timeframe": "Min60",
@@ -27514,6 +27475,86 @@
     "tp3": 1.0677969187991074,
     "sl": 0.9978609243602677,
     "time": "2026-12-17 09:02:08",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "513a34a633",
+    "symbol": "EGLD",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 2.117,
+    "tp1": 2.1998524510034403,
+    "tp2": 2.2827049020068806,
+    "tp3": 2.393174836678134,
+    "sl": 2.05349,
+    "time": "2026-12-17 10:02:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "7b3c14c711",
+    "symbol": "WLFI",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.006386,
+    "tp1": 0.006530623420319418,
+    "tp2": 0.0066752468406388364,
+    "tp3": 0.006868078067731393,
+    "sl": 0.006241376579680582,
+    "time": "2026-12-17 10:02:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "85751a1b33",
+    "symbol": "TRX",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.27883,
+    "tp1": 0.2760417,
+    "tp2": 0.27325340000000004,
+    "tp3": 0.2704651,
+    "sl": 0.28031279292463684,
+    "time": "2026-12-17 10:02:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "94180e90bc",
+    "symbol": "O",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.8402,
+    "tp1": 0.7244046251080625,
+    "tp2": 0.608609250216125,
+    "tp3": 0.45421541702687496,
+    "sl": 0.8654059999999999,
+    "time": "2026-12-17 10:02:16",
     "status": "open",
     "closed_at": null,
     "notified": {
