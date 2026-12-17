@@ -1,25 +1,5 @@
 [
   {
-    "symbol": "XPD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 934.28,
-    "tp1": 916.7632142857143,
-    "tp2": 899.2464285714286,
-    "tp3": 875.8907142857142,
-    "sl": 951.7967857142856,
-    "time": "2026-12-10 08:42:34",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "XPD|short|Min60|2026-12-10 08:42:34",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "USELESS",
     "direction": "long",
     "timeframe": "Min60",
@@ -27474,6 +27454,66 @@
     "tp3": 0.1606431156885149,
     "sl": 0.17761706529344554,
     "time": "2026-12-17 08:32:06",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ad7bccac11",
+    "symbol": "JUP",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1921,
+    "tp1": 0.19575972921280735,
+    "tp2": 0.1994194584256147,
+    "tp3": 0.20429909737602453,
+    "sl": 0.18844027078719264,
+    "time": "2026-12-17 09:02:08",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "8e64cdcf35",
+    "symbol": "ONDO",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.2082,
+    "tp1": 0.2114512174045196,
+    "tp2": 0.21470243480903925,
+    "tp3": 0.21903739134839875,
+    "sl": 0.20494878259548038,
+    "time": "2026-12-17 09:02:08",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ddd854c638",
+    "symbol": "RENDER",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 1.014,
+    "tp1": 1.0301390756397322,
+    "tp2": 1.0462781512794646,
+    "tp3": 1.0677969187991074,
+    "sl": 0.9978609243602677,
+    "time": "2026-12-17 09:02:08",
     "status": "open",
     "closed_at": null,
     "notified": {
