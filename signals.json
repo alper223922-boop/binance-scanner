@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "XPT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1390.54,
-    "tp1": 1412.1282142857142,
-    "tp2": 1433.7164285714287,
-    "tp3": 1462.5007142857144,
-    "sl": 1368.9517857142857,
-    "time": "2026-12-09 23:36:32",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "XPT|long|Min60|2026-12-09 23:36:32",
-    "status": "open"
-  },
-  {
     "symbol": "ALLO",
     "direction": "long",
     "timeframe": "Min60",
@@ -26397,6 +26378,66 @@
     "tp3": 19.68126272912294,
     "sl": 22.866,
     "time": "2026-12-16 23:32:23",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d42e40b0e1",
+    "symbol": "PEPE",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 3.6347e-06,
+    "tp1": 3.786723609692422e-06,
+    "tp2": 3.938747219384844e-06,
+    "tp3": 4.1414453656414055e-06,
+    "sl": 3.4826763903075782e-06,
+    "time": "2026-12-17 00:01:50",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "02320536d4",
+    "symbol": "AMDSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 459.36,
+    "tp1": 476.4280487694262,
+    "tp2": 493.4960975388524,
+    "tp3": 516.2534958980873,
+    "sl": 442.29195123057383,
+    "time": "2026-12-17 00:01:50",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "cb1619c7e8",
+    "symbol": "RIVER",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.8814,
+    "tp1": 0.9966660971339063,
+    "tp2": 1.1119321942678129,
+    "tp3": 1.265620323779688,
+    "sl": 0.8373299999999999,
+    "time": "2026-12-17 00:01:50",
     "status": "open",
     "closed_at": null,
     "notified": {
