@@ -558,7 +558,6 @@ def make_record(r, direction, now_str):
         "time": now_str, "status": "open", "closed_at": None,
         "notified": {"tp1": False, "tp2": False, "tp3": False, "sl": False},
     }
-
 # ============================================================
 # ÇALIŞTIRICI
 # ============================================================
@@ -593,17 +592,29 @@ async def run_scan():
     if not results:
         log.warning("Sonuc bulunamadi!"); return
 
-    # ===== AYNI SİNYALİ TEKRARLAMA =====
+    # ===== AYNI SİNYALİ TEKRARLAMA + YERİNE EN İYİYİ SEÇ =====
     signals = load_signals(); now = utcnow()
-    fresh = [r for r in results if not is_blocked(signals, r["symbol"], r["direction"], TIMEFRAME, now)]
-    log.info(f"Tekrar engeli: {len(results) - len(fresh)} sinyal elendi, {len(fresh)} yeni sinyal kaldı")
-    if not fresh:
-        log.info("Gönderilecek yeni sinyal yok."); return
 
-    top_longs = sorted([r for r in fresh if r["direction"] == "long"],
-                       key=lambda x: x["weighted_score"], reverse=True)[:TOP_RESULTS]
-    top_shorts = sorted([r for r in fresh if r["direction"] == "short"],
-                        key=lambda x: x["weighted_score"])[:TOP_RESULTS]
+    # Tüm long'ları skora göre sırala
+    all_longs = sorted([r for r in results if r["direction"] == "long"],
+                       key=lambda x: x["weighted_score"], reverse=True)
+    # Tüm short'ları skora göre sırala (en negatif en iyi)
+    all_shorts = sorted([r for r in results if r["direction"] == "short"],
+                        key=lambda x: x["weighted_score"])
+
+    # Tekrar engeli olanları ELE, ama SADECE EN İYİ 10'u değil, tüm listeden filtrele
+    fresh_longs = [r for r in all_longs if not is_blocked(signals, r["symbol"], "long", TIMEFRAME, now)]
+    fresh_shorts = [r for r in all_shorts if not is_blocked(signals, r["symbol"], "short", TIMEFRAME, now)]
+
+    # Filtreden sonra en iyi 10'u al
+    top_longs = fresh_longs[:TOP_RESULTS]
+    top_shorts = fresh_shorts[:TOP_RESULTS]
+
+    log.info(f"Toplam long: {len(all_longs)} -> engelli: {len(all_longs)-len(fresh_longs)} -> gonderilecek: {len(top_longs)}")
+    log.info(f"Toplam short: {len(all_shorts)} -> engelli: {len(all_shorts)-len(fresh_shorts)} -> gonderilecek: {len(top_shorts)}")
+
+    if not top_longs and not top_shorts:
+        log.info("Gönderilecek yeni sinyal yok."); return
 
     bot = Bot(token=TELEGRAM_TOKEN)
 
