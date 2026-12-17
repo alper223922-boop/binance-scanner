@@ -113,7 +113,7 @@ async def main():
     for s in signals:
         tf = s["timeframe"]
 
-        if now - parse_ts(s["time"]) > timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 24)):
+        if now - parse_ts(s["time"]) > timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6)):
             changes[s["id"]] = {"status": "expired", "closed_at": ts_str(now)}
             log.info(f"⌛ {s['symbol']} {tf} süresi doldu, kapatıldı"); continue
 
