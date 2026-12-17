@@ -10,6 +10,7 @@ import uuid
 import numpy as np
 import pandas as pd
 import requests
+from datetime import timedelta
 from telegram import Bot
 from telegram.constants import ParseMode
 
@@ -18,7 +19,7 @@ from config import (
     CLOSED_CANDLES_ONLY, TREND_FILTER, MIN_SCORE, MIN_DIRECTION_SIGNALS, SCORE_RULES,
     TP_SL, TP_SL_PCT, INDICATOR_WEIGHTS, TF_SECONDS, get_tf_params, format_price,
     ADX_STRONG, FUNDING_EXTREME, OI_MIN_CHANGE_PCT, VWAP_NEUTRAL_PCT, VPVR_NEUTRAL_PCT,
-    load_signals, append_signals, is_blocked, utcnow, ts_str,
+    load_signals, append_signals, utcnow, ts_str, parse_ts, SIGNAL_TTL_HOURS,
 )
 
 MEXC_BASE = "https://contract.mexc.com"
@@ -558,6 +559,7 @@ def make_record(r, direction, now_str):
         "time": now_str, "status": "open", "closed_at": None,
         "notified": {"tp1": False, "tp2": False, "tp3": False, "sl": False},
     }
+
 # ============================================================
 # ÇALIŞTIRICI
 # ============================================================
@@ -592,26 +594,35 @@ async def run_scan():
     if not results:
         log.warning("Sonuc bulunamadi!"); return
 
-    # ===== AYNI SİNYALİ TEKRARLAMA + YERİNE EN İYİYİ SEÇ =====
+    # ===== TEKRAR ENGELİ + YERİNE EN İYİ SEÇİM =====
     signals = load_signals(); now = utcnow()
 
-    # Tüm long'ları skora göre sırala
-    all_longs = sorted([r for r in results if r["direction"] == "long"],
-                       key=lambda x: x["weighted_score"], reverse=True)
-    # Tüm short'ları skora göre sırala (en negatif en iyi)
+    all_longs  = sorted([r for r in results if r["direction"] == "long"],
+                        key=lambda x: x["weighted_score"], reverse=True)
     all_shorts = sorted([r for r in results if r["direction"] == "short"],
                         key=lambda x: x["weighted_score"])
 
-    # Tekrar engeli olanları ELE, ama SADECE EN İYİ 10'u değil, tüm listeden filtrele
-    fresh_longs = [r for r in all_longs if not is_blocked(signals, r["symbol"], "long", TIMEFRAME, now)]
-    fresh_shorts = [r for r in all_shorts if not is_blocked(signals, r["symbol"], "short", TIMEFRAME, now)]
+    # Sadece GERÇEKTEN AÇIK (status=open) + TTL içindeki kayıtları engelle
+    def is_still_open(s):
+        if s.get("status") != "open": return False
+        try:
+            t = parse_ts(s["time"])
+            ttl_h = SIGNAL_TTL_HOURS.get(s.get("timeframe", "Min60"), 6)
+            return (now - t) < timedelta(hours=ttl_h)
+        except Exception:
+            return False
 
-    # Filtreden sonra en iyi 10'u al
-    top_longs = fresh_longs[:TOP_RESULTS]
+    open_longs  = {s["symbol"] for s in signals if s.get("direction") == "long"  and is_still_open(s)}
+    open_shorts = {s["symbol"] for s in signals if s.get("direction") == "short" and is_still_open(s)}
+
+    fresh_longs  = [r for r in all_longs  if r["symbol"] not in open_longs]
+    fresh_shorts = [r for r in all_shorts if r["symbol"] not in open_shorts]
+
+    top_longs  = fresh_longs[:TOP_RESULTS]
     top_shorts = fresh_shorts[:TOP_RESULTS]
 
-    log.info(f"Toplam long: {len(all_longs)} -> engelli: {len(all_longs)-len(fresh_longs)} -> gonderilecek: {len(top_longs)}")
-    log.info(f"Toplam short: {len(all_shorts)} -> engelli: {len(all_shorts)-len(fresh_shorts)} -> gonderilecek: {len(top_shorts)}")
+    log.info(f"Long: toplam {len(all_longs)} -> engelli {len(all_longs)-len(fresh_longs)} -> gonderilecek {len(top_longs)}")
+    log.info(f"Short: toplam {len(all_shorts)} -> engelli {len(all_shorts)-len(fresh_shorts)} -> gonderilecek {len(top_shorts)}")
 
     if not top_longs and not top_shorts:
         log.info("Gönderilecek yeni sinyal yok."); return
