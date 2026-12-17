@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "ZEC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 791.32,
-    "tp1": 817.6717857142858,
-    "tp2": 844.0235714285715,
-    "tp3": 879.1592857142857,
-    "sl": 767.5804,
-    "time": "2026-12-10 12:38:30",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ZEC|long|Min60|2026-12-10 12:38:30",
-    "status": "open"
-  },
-  {
-    "symbol": "COPPER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 5.633,
-    "tp1": 5.691928571428572,
-    "tp2": 5.750857142857143,
-    "tp3": 5.829428571428572,
-    "sl": 5.574071428571428,
-    "time": "2026-12-10 12:38:30",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "COPPER|long|Min60|2026-12-10 12:38:30",
-    "status": "open"
-  },
-  {
     "symbol": "PAXG",
     "direction": "long",
     "timeframe": "Min60",
@@ -27963,6 +27925,26 @@
     "tp3": 0.03643247245622932,
     "sl": 0.031971200000000005,
     "time": "2026-12-17 12:32:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5f8fddbd92",
+    "symbol": "BLESS",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.007528,
+    "tp1": 0.006362976410790382,
+    "tp2": 0.005197952821580764,
+    "tp3": 0.0036445880359679403,
+    "sl": 0.0079044,
+    "time": "2026-12-17 13:01:43",
     "status": "open",
     "closed_at": null,
     "notified": {
