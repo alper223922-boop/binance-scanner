@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "SILVER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 45.64,
-    "tp1": 47.07678571428572,
-    "tp2": 48.51357142857143,
-    "tp3": 50.42928571428572,
-    "sl": 44.2708,
-    "time": "2026-12-10 06:12:26",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SILVER|long|Hour4|2026-12-10 06:12:26",
-    "status": "open"
-  },
-  {
-    "symbol": "DOGE",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.04868,
-    "tp1": 0.046846785714285716,
-    "tp2": 0.04501357142857143,
-    "tp3": 0.04256928571428571,
-    "sl": 0.0501404,
-    "time": "2026-12-10 06:12:26",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "DOGE|short|Hour4|2026-12-10 06:12:26",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "BPSTOCK",
     "direction": "long",
     "timeframe": "Min60",
@@ -27307,6 +27268,46 @@
     "tp3": 0.11525049679485584,
     "sl": 0.10387485096154324,
     "time": "2026-12-17 06:02:19",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "004fec7e59",
+    "symbol": "OP",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.06443,
+    "tp1": 0.06578463695596552,
+    "tp2": 0.06713927391193104,
+    "tp3": 0.06894545651988508,
+    "sl": 0.06307536304403448,
+    "time": "2026-12-17 06:31:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ada19c6203",
+    "symbol": "HBAR",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.04476,
+    "tp1": 0.04410546742628646,
+    "tp2": 0.04345093485257292,
+    "tp3": 0.0425782247542882,
+    "sl": 0.04541453257371354,
+    "time": "2026-12-17 06:32:01",
     "status": "open",
     "closed_at": null,
     "notified": {
