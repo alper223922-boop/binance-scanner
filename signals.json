@@ -1,25 +1,5 @@
 [
   {
-    "symbol": "LEAD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1881.76,
-    "tp1": 1862.9424,
-    "tp2": 1844.1248,
-    "tp3": 1825.3072,
-    "sl": 1888.075,
-    "time": "2026-12-11 16:43:05",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "LEAD|short|Min60|2026-12-11 16:43:05",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "ETH",
     "direction": "short",
     "timeframe": "Min60",
@@ -36188,6 +36168,46 @@
     "tp3": 0.028345826109383715,
     "sl": 0.031627252167184886,
     "time": "2026-12-18 16:40:09",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "7666c058d0",
+    "symbol": "AAVE",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 95.47,
+    "tp1": 98.97478206266898,
+    "tp2": 102.47956412533794,
+    "tp3": 107.15260687556325,
+    "sl": 91.96521793733102,
+    "time": "2026-12-18 17:01:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ff2ff0fe89",
+    "symbol": "EDEN",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.08357,
+    "tp1": 0.06210313382434967,
+    "tp2": 0.040636267648699334,
+    "tp3": 0.012013779414498896,
+    "sl": 0.08774850000000001,
+    "time": "2026-12-18 17:01:50",
     "status": "open",
     "closed_at": null,
     "notified": {
