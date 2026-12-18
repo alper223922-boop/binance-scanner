@@ -1,45 +1,5 @@
 [
   {
-    "symbol": "VET",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.003941,
-    "tp1": 0.003887857142857143,
-    "tp2": 0.003834714285714286,
-    "tp3": 0.0037638571428571434,
-    "sl": 0.003994142857142857,
-    "time": "2026-12-11 06:07:57",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "VET|short|Min60|2026-12-11 06:07:57",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
-    "symbol": "BCH",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 181.6,
-    "tp1": 179.44214285714287,
-    "tp2": 177.28428571428572,
-    "tp3": 174.40714285714287,
-    "sl": 183.75785714285712,
-    "time": "2026-12-11 06:07:57",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "BCH|short|Min60|2026-12-11 06:07:57",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "PYTH",
     "direction": "short",
     "timeframe": "Min60",
@@ -32650,6 +32610,26 @@
     "tp3": 36.81512074358087,
     "sl": 44.41346377692574,
     "time": "2026-12-18 06:01:37",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "11a1f8857d",
+    "symbol": "BTW",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 3.6266,
+    "tp1": 4.11719509092857,
+    "tp2": 4.6077901818571405,
+    "tp3": 5.2619169697619,
+    "sl": 3.44527,
+    "time": "2026-12-18 06:11:02",
     "status": "open",
     "closed_at": null,
     "notified": {
