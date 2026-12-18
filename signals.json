@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "UVXY",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 21.61,
-    "tp1": 23.8375,
-    "tp2": 26.064999999999998,
-    "tp3": 29.035,
-    "sl": 20.9617,
-    "time": "2026-12-11 19:07:19",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "UVXY|long|Hour4|2026-12-11 19:07:19",
-    "status": "sl",
-    "closed_at": "2026-12-14 15:30:57"
-  },
-  {
-    "symbol": "BTC",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 46848.4,
-    "tp1": 45026.52142857143,
-    "tp2": 43204.642857142855,
-    "tp3": 40775.47142857143,
-    "sl": 48253.852,
-    "time": "2026-12-11 19:07:19",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "BTC|short|Hour4|2026-12-11 19:07:19",
-    "status": "open"
-  },
-  {
     "symbol": "UNI",
     "direction": "short",
     "timeframe": "Min60",
@@ -36791,6 +36752,226 @@
     "tp3": 425.37851432248056,
     "sl": 381.41444570325586,
     "time": "2026-12-18 19:01:48",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "65e9e0d454",
+    "symbol": "SBUXSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 104.95,
+    "tp1": 106.17510517257351,
+    "tp2": 107.40021034514702,
+    "tp3": 109.03368390857837,
+    "sl": 103.7248948274265,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "3cf9d12ba3",
+    "symbol": "MSFTSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 452.02,
+    "tp1": 456.54019999999997,
+    "tp2": 461.06039999999996,
+    "tp3": 465.5806,
+    "sl": 448.4959459323158,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "804dd3d088",
+    "symbol": "PUMPFUN",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.002768,
+    "tp1": 0.0028285712419725967,
+    "tp2": 0.0028891424839451937,
+    "tp3": 0.002969904139908656,
+    "sl": 0.0027074287580274034,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "a9fe87580f",
+    "symbol": "AAPLSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 338.3,
+    "tp1": 341.683,
+    "tp2": 345.06600000000003,
+    "tp3": 348.449,
+    "sl": 335.72342763426957,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "a6343d51a1",
+    "symbol": "NEAR",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 2.337,
+    "tp1": 2.385136013762177,
+    "tp2": 2.433272027524354,
+    "tp3": 2.4974533792072564,
+    "sl": 2.2888639862378235,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6b049b6d43",
+    "symbol": "BTC",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 45790.8,
+    "tp1": 46636.01948763481,
+    "tp2": 47481.238975269625,
+    "tp3": 48608.19829211604,
+    "sl": 44945.580512365195,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d16e3f6dd9",
+    "symbol": "LASERTECSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 238.2,
+    "tp1": 241.6309242341685,
+    "tp2": 245.06184846833702,
+    "tp3": 249.63641411389506,
+    "sl": 234.76907576583147,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "77bfeee3b1",
+    "symbol": "EWY",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 125.79,
+    "tp1": 127.2502528891219,
+    "tp2": 128.7105057782438,
+    "tp3": 130.6575096304063,
+    "sl": 124.32974711087812,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b09071c0da",
+    "symbol": "SKUU",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 11.354,
+    "tp1": 11.741734410953173,
+    "tp2": 12.129468821906345,
+    "tp3": 12.646448036510577,
+    "sl": 11.01338,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "96d205770a",
+    "symbol": "GALA",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.001027,
+    "tp1": 0.0010478647653556804,
+    "tp2": 0.001068729530711361,
+    "tp3": 0.0010965492178522684,
+    "sl": 0.0010061352346443194,
+    "time": "2026-12-18 19:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "55320261a3",
+    "symbol": "NOT",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.0002853,
+    "tp1": 0.00026918504734434336,
+    "tp2": 0.00025307009468868673,
+    "tp3": 0.0002315834911478112,
+    "sl": 0.000293859,
+    "time": "2026-12-18 19:32:26",
     "status": "open",
     "closed_at": null,
     "notified": {
