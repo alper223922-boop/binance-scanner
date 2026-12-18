@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "UVXY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 23.32,
-    "tp1": 24.033571428571427,
-    "tp2": 24.747142857142858,
-    "tp3": 25.69857142857143,
-    "sl": 22.6204,
-    "time": "2026-12-11 11:12:00",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "UVXY|long|Min60|2026-12-11 11:12:00",
-    "status": "open"
-  },
-  {
     "symbol": "PHAROS",
     "direction": "long",
     "timeframe": "Min60",
@@ -34257,6 +34238,26 @@
     "tp3": 1524.8221133746054,
     "sl": 1415.8533659876184,
     "time": "2026-12-18 11:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "76dcabcc13",
+    "symbol": "STAR",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.03486,
+    "tp1": 0.03849466883228457,
+    "tp2": 0.04212933766456913,
+    "tp3": 0.04697556277428189,
+    "sl": 0.0338142,
+    "time": "2026-12-18 11:31:45",
     "status": "open",
     "closed_at": null,
     "notified": {
