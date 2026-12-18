@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "SHELL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.03696,
-    "tp1": 0.04175142857142857,
-    "tp2": 0.046542857142857136,
-    "tp3": 0.05293142857142857,
-    "sl": 0.0358512,
-    "time": "2026-12-11 03:40:03",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SHELL|long|Min60|2026-12-11 03:40:03",
-    "status": "open"
-  },
-  {
-    "symbol": "XLM",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.11713,
-    "tp1": 0.11551107142857142,
-    "tp2": 0.11389214285714286,
-    "tp3": 0.11173357142857142,
-    "sl": 0.11874892857142857,
-    "time": "2026-12-11 03:40:03",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "XLM|short|Min60|2026-12-11 03:40:03",
-    "status": "open"
-  },
-  {
     "symbol": "RENDER",
     "direction": "short",
     "timeframe": "Min60",
@@ -32168,6 +32130,26 @@
     "tp3": 4.949509036691826,
     "sl": 4.590047288992452,
     "time": "2026-12-18 03:32:17",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "bb5dc2cf11",
+    "symbol": "UNI",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 3.99,
+    "tp1": 4.157492223905849,
+    "tp2": 4.324984447811698,
+    "tp3": 4.548307413019495,
+    "sl": 3.8225077760941515,
+    "time": "2026-12-18 04:01:40",
     "status": "open",
     "closed_at": null,
     "notified": {
