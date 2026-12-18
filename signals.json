@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "ASTER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.4006,
-    "tp1": 0.4064714285714286,
-    "tp2": 0.4123428571428572,
-    "tp3": 0.42017142857142864,
-    "sl": 0.39472857142857143,
-    "time": "2026-12-11 01:37:42",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ASTER|long|Min60|2026-12-11 01:37:42",
-    "status": "open"
-  },
-  {
     "symbol": "NAS100",
     "direction": "short",
     "timeframe": "Min60",
@@ -31726,6 +31707,126 @@
     "tp3": 0.22315380751492303,
     "sl": 0.20579385774552308,
     "time": "2026-12-18 01:32:36",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "19bb2720c6",
+    "symbol": "CSXSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 47.64,
+    "tp1": 48.19923873278225,
+    "tp2": 48.758477465564496,
+    "tp3": 49.50412910927416,
+    "sl": 47.08076126721775,
+    "time": "2026-12-18 02:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d3abb377fc",
+    "symbol": "XLM",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.11977,
+    "tp1": 0.12233789409343176,
+    "tp2": 0.12490578818686353,
+    "tp3": 0.1283296469781059,
+    "sl": 0.11720210590656824,
+    "time": "2026-12-18 02:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4da7c5a375",
+    "symbol": "TIA",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.2498,
+    "tp1": 0.2560000941314389,
+    "tp2": 0.26220018826287783,
+    "tp3": 0.27046698043812967,
+    "sl": 0.2435999058685611,
+    "time": "2026-12-18 02:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6b9565439f",
+    "symbol": "JUP",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1953,
+    "tp1": 0.19936759882637592,
+    "tp2": 0.20343519765275184,
+    "tp3": 0.2088586627545864,
+    "sl": 0.19123240117362408,
+    "time": "2026-12-18 02:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5e8048ef64",
+    "symbol": "CRV",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1323,
+    "tp1": 0.13500002637412484,
+    "tp2": 0.13770005274824967,
+    "tp3": 0.14130008791374946,
+    "sl": 0.12959997362587516,
+    "time": "2026-12-18 02:02:20",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "15632815d5",
+    "symbol": "TRUMPOFFICIAL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.7726,
+    "tp1": 0.7485273985805254,
+    "tp2": 0.7244547971610508,
+    "tp3": 0.692357995268418,
+    "sl": 0.795778,
+    "time": "2026-12-18 02:02:31",
     "status": "open",
     "closed_at": null,
     "notified": {
