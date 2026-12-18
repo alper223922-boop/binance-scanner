@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "USDC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.00022,
-    "tp1": 1.0102222,
-    "tp2": 1.0202244,
-    "tp3": 1.0302266000000002,
-    "sl": 1.000177142857143,
-    "time": "2026-12-11 09:43:57",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "USDC|long|Min60|2026-12-11 09:43:57",
-    "status": "open"
-  },
-  {
-    "symbol": "ANTHROPIC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 114.37,
-    "tp1": 112.31714285714285,
-    "tp2": 110.26428571428572,
-    "tp3": 107.52714285714286,
-    "sl": 116.42285714285715,
-    "time": "2026-12-11 09:43:57",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ANTHROPIC|short|Min60|2026-12-11 09:43:57",
-    "status": "open"
-  },
-  {
     "symbol": "PORTAL",
     "direction": "long",
     "timeframe": "Min60",
@@ -33813,6 +33775,26 @@
     "tp3": 3524.1846,
     "sl": 3652.003692082468,
     "time": "2026-12-18 09:32:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "92308685a9",
+    "symbol": "XRP",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.7542,
+    "tp1": 0.7296988747685301,
+    "tp2": 0.7051977495370603,
+    "tp3": 0.6725295825617671,
+    "sl": 0.7787011252314698,
+    "time": "2026-12-18 10:01:43",
     "status": "open",
     "closed_at": null,
     "notified": {
