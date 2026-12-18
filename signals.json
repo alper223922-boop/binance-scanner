@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "CKB",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0014566,
-    "tp1": 0.001544092857142857,
-    "tp2": 0.0016315857142857142,
-    "tp3": 0.001748242857142857,
-    "sl": 0.001412902,
-    "time": "2026-12-11 00:42:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "CKB|long|Min60|2026-12-11 00:42:55",
-    "status": "open"
-  },
-  {
-    "symbol": "BTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 46916.7,
-    "tp1": 46143.53571428571,
-    "tp2": 45370.37142857142,
-    "tp3": 44339.485714285714,
-    "sl": 47689.864285714284,
-    "time": "2026-12-11 00:42:55",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "BTC|short|Min60|2026-12-11 00:42:55",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "XRP",
     "direction": "short",
     "timeframe": "Min60",
@@ -31603,6 +31564,26 @@
     "tp3": 0.031185128142264325,
     "sl": 0.03929038,
     "time": "2026-12-18 00:32:34",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "980a19186a",
+    "symbol": "LINK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 7.574,
+    "tp1": 7.854682843469549,
+    "tp2": 8.135365686939098,
+    "tp3": 8.509609478231829,
+    "sl": 7.293317156530451,
+    "time": "2026-12-18 01:01:44",
     "status": "open",
     "closed_at": null,
     "notified": {
