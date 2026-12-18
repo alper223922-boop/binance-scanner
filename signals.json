@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "JELLYJELLY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.05288,
-    "tp1": 0.05471107142857143,
-    "tp2": 0.05654214285714286,
-    "tp3": 0.05898357142857143,
-    "sl": 0.0512936,
-    "time": "2026-12-11 18:43:06",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "JELLYJELLY|long|Min60|2026-12-11 18:43:06",
-    "status": "open"
-  },
-  {
-    "symbol": "COPPER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 5.48,
-    "tp1": 5.4252,
-    "tp2": 5.3704,
-    "tp3": 5.305714285714285,
-    "sl": 5.532285714285715,
-    "time": "2026-12-11 18:43:06",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "COPPER|short|Min60|2026-12-11 18:43:06",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "UVXY",
     "direction": "long",
     "timeframe": "Hour4",
@@ -36810,6 +36771,26 @@
     "tp3": 19.949842190650916,
     "sl": 14.6965,
     "time": "2026-12-18 18:37:22",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "afc8dd5113",
+    "symbol": "AVGOSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 391.56,
+    "tp1": 401.70555429674414,
+    "tp2": 411.85110859348833,
+    "tp3": 425.37851432248056,
+    "sl": 381.41444570325586,
+    "time": "2026-12-18 19:01:48",
     "status": "open",
     "closed_at": null,
     "notified": {
