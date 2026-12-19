@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "ALGO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.10082,
-    "tp1": 0.10507142857142858,
-    "tp2": 0.10932285714285715,
-    "tp3": 0.11499142857142858,
-    "sl": 0.0977954,
-    "time": "2026-12-12 01:37:32",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ALGO|long|Min60|2026-12-12 01:37:32",
-    "status": "open"
-  },
-  {
     "symbol": "BARD",
     "direction": "long",
     "timeframe": "Hour4",
@@ -39075,6 +39056,26 @@
     "tp3": 0.006677736206255088,
     "sl": 0.006119079138123474,
     "time": "2026-12-19 01:32:03",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "15782b41ea",
+    "symbol": "INJ",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 5.051,
+    "tp1": 4.85977474972962,
+    "tp2": 4.668549499459241,
+    "tp3": 4.413582499098734,
+    "sl": 5.24222525027038,
+    "time": "2026-12-19 01:52:27",
     "status": "open",
     "closed_at": null,
     "notified": {
