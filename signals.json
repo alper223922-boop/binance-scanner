@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "AKE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.000611,
-    "tp1": 0.0006588821428571428,
-    "tp2": 0.0007067642857142857,
-    "tp3": 0.0007706071428571429,
-    "sl": 0.00059267,
-    "time": "2026-12-12 04:42:08",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "AKE|long|Min60|2026-12-12 04:42:08",
-    "status": "open"
-  },
-  {
-    "symbol": "FF",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04404,
-    "tp1": 0.042705,
-    "tp2": 0.041370000000000004,
-    "tp3": 0.03959,
-    "sl": 0.045361200000000004,
-    "time": "2026-12-12 04:42:08",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "FF|short|Min60|2026-12-12 04:42:08",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
     "symbol": "CRWVSTOCK",
     "direction": "short",
     "timeframe": "Min60",
@@ -39918,6 +39879,86 @@
     "tp3": 0.0400180582500546,
     "sl": 0.0570002,
     "time": "2026-12-19 04:32:34",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "60f79511b5",
+    "symbol": "NVIDIA",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 141.2,
+    "tp1": 145.5363212314466,
+    "tp2": 149.8726424628932,
+    "tp3": 155.65440410482202,
+    "sl": 136.86367876855337,
+    "time": "2026-12-19 05:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "fedff462a7",
+    "symbol": "AVAX",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 6.131,
+    "tp1": 6.312371624405679,
+    "tp2": 6.493743248811358,
+    "tp3": 6.735572081352262,
+    "sl": 5.949628375594322,
+    "time": "2026-12-19 05:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5f0e418653",
+    "symbol": "TAO",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 171.43,
+    "tp1": 178.66105415487655,
+    "tp2": 185.8921083097531,
+    "tp3": 195.53351384958847,
+    "sl": 164.19894584512346,
+    "time": "2026-12-19 05:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "01adea700b",
+    "symbol": "XRP",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.7901,
+    "tp1": 0.8150843471847247,
+    "tp2": 0.8400686943694494,
+    "tp3": 0.8733811572824157,
+    "sl": 0.7651156528152754,
+    "time": "2026-12-19 05:01:51",
     "status": "open",
     "closed_at": null,
     "notified": {
