@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 145.32,
-    "tp1": 146.7732,
-    "tp2": 148.22639999999998,
-    "tp3": 149.6796,
-    "sl": 144.61499999999998,
-    "time": "2026-12-12 21:42:28",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SPCXSTOCK|long|Min60|2026-12-12 21:42:28",
-    "status": "open"
-  },
-  {
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 137.11,
-    "tp1": 135.7389,
-    "tp2": 134.36780000000002,
-    "tp3": 132.9967,
-    "sl": 137.57928571428573,
-    "time": "2026-12-12 21:42:28",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SAMSUNGSTOCK|short|Min60|2026-12-12 21:42:28",
-    "status": "open"
-  },
-  {
     "symbol": "XLM",
     "direction": "long",
     "timeframe": "Hour4",
@@ -43689,6 +43651,26 @@
     "tp3": 3.40632460726962e-06,
     "sl": 3.2421026178191142e-06,
     "time": "2026-12-19 21:31:45",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6526c0b718",
+    "symbol": "SPCXSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 156.43,
+    "tp1": 159.5586,
+    "tp2": 162.68720000000002,
+    "tp3": 166.72241379964257,
+    "sl": 153.34227586010724,
+    "time": "2026-12-19 21:51:37",
     "status": "open",
     "closed_at": null,
     "notified": {
