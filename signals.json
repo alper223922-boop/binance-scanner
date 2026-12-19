@@ -1,102 +1,5 @@
 [
   {
-    "symbol": "SKHYSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 129.6,
-    "tp1": 130.896,
-    "tp2": 132.192,
-    "tp3": 133.488,
-    "sl": 129.07821428571427,
-    "time": "2026-12-12 18:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SKHYSTOCK|long|Min60|2026-12-12 18:37:55",
-    "status": "open"
-  },
-  {
-    "symbol": "METASTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 691.16,
-    "tp1": 698.0716,
-    "tp2": 704.9832,
-    "tp3": 711.8947999999999,
-    "sl": 689.6717857142856,
-    "time": "2026-12-12 18:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "METASTOCK|long|Min60|2026-12-12 18:37:55",
-    "status": "expired",
-    "closed_at": "2026-12-13 18:40:39"
-  },
-  {
-    "symbol": "PUMPFUN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.002335,
-    "tp1": 0.002298892857142857,
-    "tp2": 0.002262785714285714,
-    "tp3": 0.002214642857142857,
-    "sl": 0.0023711071428571427,
-    "time": "2026-12-12 18:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "PUMPFUN|short|Min60|2026-12-12 18:37:55",
-    "status": "open"
-  },
-  {
-    "symbol": "CRV",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1262,
-    "tp1": 0.12459285714285714,
-    "tp2": 0.1229857142857143,
-    "tp3": 0.12084285714285715,
-    "sl": 0.12780714285714287,
-    "time": "2026-12-12 18:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "CRV|short|Min60|2026-12-12 18:37:55",
-    "status": "expired",
-    "closed_at": "2026-12-13 18:40:39"
-  },
-  {
-    "symbol": "WLD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2004,
-    "tp1": 0.198396,
-    "tp2": 0.19639199999999998,
-    "tp3": 0.19386428571428568,
-    "sl": 0.20236071428571428,
-    "time": "2026-12-12 18:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "WLD|short|Min60|2026-12-12 18:37:55",
-    "status": "open"
-  },
-  {
     "symbol": "UKOIL",
     "direction": "short",
     "timeframe": "Hour4",
@@ -43203,6 +43106,66 @@
     "tp3": 0.04035596730639415,
     "sl": 0.0515824,
     "time": "2026-12-19 18:32:18",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5f463f13a7",
+    "symbol": "SOXL",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 44.42,
+    "tp1": 47.029371470556626,
+    "tp2": 49.63874294111326,
+    "tp3": 53.117904901855425,
+    "sl": 42.199,
+    "time": "2026-12-19 19:01:46",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4c888b37df",
+    "symbol": "TESLA",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 394.07,
+    "tp1": 401.9514,
+    "tp2": 409.8328,
+    "tp3": 419.0756554592046,
+    "sl": 386.5683033622386,
+    "time": "2026-12-19 19:01:46",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "91adc9b3bf",
+    "symbol": "MUU",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 15.22,
+    "tp1": 16.280488995181926,
+    "tp2": 17.34097799036385,
+    "tp3": 18.754963317273084,
+    "sl": 14.459,
+    "time": "2026-12-19 19:01:46",
     "status": "open",
     "closed_at": null,
     "notified": {
