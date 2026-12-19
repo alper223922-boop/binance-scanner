@@ -1,102 +1,5 @@
 [
   {
-    "symbol": "PEPE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 3.651e-06,
-    "tp1": 3.701817857142857e-06,
-    "tp2": 3.752635714285714e-06,
-    "tp3": 3.820392857142857e-06,
-    "sl": 3.600182142857143e-06,
-    "time": "2026-12-12 17:12:15",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "PEPE|long|Min60|2026-12-12 17:12:15",
-    "status": "open"
-  },
-  {
-    "symbol": "MUBARAK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02614,
-    "tp1": 0.02661892857142857,
-    "tp2": 0.027097857142857146,
-    "tp3": 0.02773642857142857,
-    "sl": 0.02566107142857143,
-    "time": "2026-12-12 17:12:15",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": false
-    },
-    "id": "MUBARAK|long|Min60|2026-12-12 17:12:15",
-    "status": "open"
-  },
-  {
-    "symbol": "MSFTSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 442.16,
-    "tp1": 437.7384,
-    "tp2": 433.3168,
-    "tp3": 428.89520000000005,
-    "sl": 442.8457142857143,
-    "time": "2026-12-12 17:12:15",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "MSFTSTOCK|short|Min60|2026-12-12 17:12:15",
-    "status": "open"
-  },
-  {
-    "symbol": "SEI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02934,
-    "tp1": 0.029044285714285717,
-    "tp2": 0.028748571428571432,
-    "tp3": 0.028354285714285717,
-    "sl": 0.029635714285714286,
-    "time": "2026-12-12 17:42:04",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "SEI|short|Min60|2026-12-12 17:42:04",
-    "status": "expired",
-    "closed_at": "2026-12-13 17:50:36"
-  },
-  {
-    "symbol": "SQQQ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 46.9,
-    "tp1": 46.431,
-    "tp2": 45.961999999999996,
-    "tp3": 45.493,
-    "sl": 47.129285714285714,
-    "time": "2026-12-12 17:42:04",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "SQQQ|short|Min60|2026-12-12 17:42:04",
-    "status": "expired",
-    "closed_at": "2026-12-13 17:50:36"
-  },
-  {
     "symbol": "INIT",
     "direction": "long",
     "timeframe": "Min60",
@@ -42937,6 +42840,86 @@
     "tp3": 0.04685435791743714,
     "sl": 0.052685692624768854,
     "time": "2026-12-19 17:02:10",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "23eb9de46b",
+    "symbol": "STRK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.04555,
+    "tp1": 0.04922736154737165,
+    "tp2": 0.0529047230947433,
+    "tp3": 0.057807871824572164,
+    "sl": 0.0432725,
+    "time": "2026-12-19 18:01:44",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "673ec15d21",
+    "symbol": "ONDO",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.2194,
+    "tp1": 0.22740069743532873,
+    "tp2": 0.23540139487065742,
+    "tp3": 0.2460689914510957,
+    "sl": 0.2113993025646713,
+    "time": "2026-12-19 18:01:44",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "af95f1a1d7",
+    "symbol": "BNB",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 450.93,
+    "tp1": 462.29171824623444,
+    "tp2": 473.65343649246887,
+    "tp3": 488.8023941541148,
+    "sl": 439.5682817537656,
+    "time": "2026-12-19 18:01:44",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "07d9fd3763",
+    "symbol": "EDEN",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.0777,
+    "tp1": 0.05910871002906008,
+    "tp2": 0.04051742005812017,
+    "tp3": 0.015729033430200275,
+    "sl": 0.081585,
+    "time": "2026-12-19 18:01:54",
     "status": "open",
     "closed_at": null,
     "notified": {
