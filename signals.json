@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "SNDKSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 86.01,
-    "tp1": 85.1499,
-    "tp2": 84.2898,
-    "tp3": 83.42970000000001,
-    "sl": 86.61535714285715,
-    "time": "2026-12-12 12:38:17",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "SNDKSTOCK|short|Min60|2026-12-12 12:38:17",
-    "status": "open"
-  },
-  {
     "symbol": "JUP",
     "direction": "short",
     "timeframe": "Min60",
@@ -42184,6 +42165,66 @@
     "tp3": 49.64398497499392,
     "sl": 47.71480450750182,
     "time": "2026-12-19 12:31:47",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "c7ec763494",
+    "symbol": "WLD",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.2586,
+    "tp1": 0.2744203751410609,
+    "tp2": 0.2902407502821218,
+    "tp3": 0.31133458380353635,
+    "sl": 0.24567,
+    "time": "2026-12-19 13:01:47",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f625b490e6",
+    "symbol": "RIVER",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 1.144,
+    "tp1": 1.3064969683003809,
+    "tp2": 1.4689939366007618,
+    "tp3": 1.6856565610012697,
+    "sl": 1.0868,
+    "time": "2026-12-19 13:01:47",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "05090017d9",
+    "symbol": "PEPE",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 4.2121e-06,
+    "tp1": 4.418286300044116e-06,
+    "tp2": 4.624472600088233e-06,
+    "tp3": 4.899387666813722e-06,
+    "sl": 4.005913699955883e-06,
+    "time": "2026-12-19 13:01:47",
     "status": "open",
     "closed_at": null,
     "notified": {
