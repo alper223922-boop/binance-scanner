@@ -1,25 +1,5 @@
 [
   {
-    "symbol": "UKOIL",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 83.18,
-    "tp1": 82.00250000000001,
-    "tp2": 80.82500000000002,
-    "tp3": 79.25500000000001,
-    "sl": 84.3575,
-    "time": "2026-12-12 20:11:59",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "UKOIL|short|Hour4|2026-12-12 20:11:59",
-    "status": "sl",
-    "closed_at": "2026-12-14 10:01:04"
-  },
-  {
     "symbol": "PREDICT",
     "direction": "long",
     "timeframe": "Min60",
@@ -43626,6 +43606,26 @@
     "tp3": 0.06017466079265999,
     "sl": 0.064627601762202,
     "time": "2026-12-19 20:06:09",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "c627871386",
+    "symbol": "MOVR",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.1708,
+    "tp1": 0.15756361311511696,
+    "tp2": 0.14432722623023395,
+    "tp3": 0.12667871038372322,
+    "sl": 0.175924,
+    "time": "2026-12-19 20:31:35",
     "status": "open",
     "closed_at": null,
     "notified": {
