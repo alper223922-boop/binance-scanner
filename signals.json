@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "ORCLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 98.59,
-    "tp1": 99.5759,
-    "tp2": 100.5618,
-    "tp3": 101.5477,
-    "sl": 98.26214285714286,
-    "time": "2026-12-12 12:10:29",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "ORCLSTOCK|long|Min60|2026-12-12 12:10:29",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
-    "symbol": "TAO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 146.17,
-    "tp1": 144.44714285714284,
-    "tp2": 142.72428571428568,
-    "tp3": 140.4271428571428,
-    "sl": 147.89285714285714,
-    "time": "2026-12-12 12:10:29",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "TAO|short|Min60|2026-12-12 12:10:29",
-    "status": "open"
-  },
-  {
     "symbol": "SNDKSTOCK",
     "direction": "short",
     "timeframe": "Min60",
@@ -42203,6 +42164,26 @@
     "tp3": 0.579069840999968,
     "sl": 0.502848,
     "time": "2026-12-19 12:02:25",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b127104bc5",
+    "symbol": "CSXSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 48.16,
+    "tp1": 48.6416,
+    "tp2": 49.1232,
+    "tp3": 49.64398497499392,
+    "sl": 47.71480450750182,
+    "time": "2026-12-19 12:31:47",
     "status": "open",
     "closed_at": null,
     "notified": {
