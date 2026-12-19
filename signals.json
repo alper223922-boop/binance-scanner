@@ -1,44 +1,5 @@
 [
   {
-    "symbol": "MVLL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 8.627,
-    "tp1": 8.727178571428572,
-    "tp2": 8.827357142857146,
-    "tp3": 8.960928571428575,
-    "sl": 8.526821428571429,
-    "time": "2026-12-12 10:42:05",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "MVLL|long|Min60|2026-12-12 10:42:05",
-    "status": "expired",
-    "closed_at": "2026-12-13 13:50:45"
-  },
-  {
-    "symbol": "IRENSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 12.33,
-    "tp1": 12.2067,
-    "tp2": 12.0834,
-    "tp3": 11.954999999999998,
-    "sl": 12.4425,
-    "time": "2026-12-12 10:42:05",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "IRENSTOCK|short|Min60|2026-12-12 10:42:05",
-    "status": "open"
-  },
-  {
     "symbol": "MUU",
     "direction": "long",
     "timeframe": "Min60",
@@ -41601,6 +41562,46 @@
     "tp3": 225.2258668124023,
     "sl": 243.63923995627928,
     "time": "2026-12-19 10:32:46",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "c4ac696d2c",
+    "symbol": "CRCLSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 47.07,
+    "tp1": 48.7998557311269,
+    "tp2": 50.52971146225379,
+    "tp3": 52.836185770422986,
+    "sl": 45.340144268873104,
+    "time": "2026-12-19 11:01:36",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "745ca44514",
+    "symbol": "GALA",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.00099,
+    "tp1": 0.0009145186543855061,
+    "tp2": 0.0008390373087710122,
+    "tp3": 0.0007383955146183536,
+    "sl": 0.0010395,
+    "time": "2026-12-19 11:01:46",
     "status": "open",
     "closed_at": null,
     "notified": {
