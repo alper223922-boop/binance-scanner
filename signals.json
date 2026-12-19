@@ -1,45 +1,5 @@
 [
   {
-    "symbol": "BARD",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.07026,
-    "tp1": 0.07722107142857143,
-    "tp2": 0.08418214285714287,
-    "tp3": 0.09346357142857144,
-    "sl": 0.0681522,
-    "time": "2026-12-12 02:11:19",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "BARD|long|Hour4|2026-12-12 02:11:19",
-    "status": "expired",
-    "closed_at": "2026-12-15 02:20:40"
-  },
-  {
-    "symbol": "GOOGLSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 270.8,
-    "tp1": 264.6232142857143,
-    "tp2": 258.44642857142856,
-    "tp3": 250.21071428571426,
-    "sl": 276.9767857142857,
-    "time": "2026-12-12 02:11:19",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "GOOGLSTOCK|short|Hour4|2026-12-12 02:11:19",
-    "status": "expired",
-    "closed_at": "2026-12-15 02:20:40"
-  },
-  {
     "symbol": "SPX500",
     "direction": "short",
     "timeframe": "Hour4",
@@ -39296,6 +39256,26 @@
     "tp3": 0.21537174802468928,
     "sl": 0.307867,
     "time": "2026-12-19 02:02:35",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b85a9611eb",
+    "symbol": "KAS",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.0227,
+    "tp1": 0.023239480777084206,
+    "tp2": 0.023778961554168407,
+    "tp3": 0.024498269256947345,
+    "sl": 0.022160519222915797,
+    "time": "2026-12-19 02:31:46",
     "status": "open",
     "closed_at": null,
     "notified": {
