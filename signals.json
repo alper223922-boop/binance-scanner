@@ -1,145 +1,5 @@
 [
   {
-    "symbol": "JUP",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.205,
-    "tp1": 0.20973571428571428,
-    "tp2": 0.21447142857142856,
-    "tp3": 0.22078571428571428,
-    "sl": 0.2002642857142857,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "JUP|long|Min60|2026-12-13 10:42:36",
-    "status": "sl",
-    "closed_at": "2026-12-13 16:20:38"
-  },
-  {
-    "symbol": "FARTCOIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.05829,
-    "tp1": 0.05988321428571429,
-    "tp2": 0.06147642857142858,
-    "tp3": 0.06360071428571429,
-    "sl": 0.05669678571428571,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "FARTCOIN|long|Min60|2026-12-13 10:42:36",
-    "status": "expired",
-    "closed_at": "2026-12-14 10:50:50"
-  },
-  {
-    "symbol": "DOT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.5551,
-    "tp1": 0.5627607142857143,
-    "tp2": 0.5704214285714286,
-    "tp3": 0.5806357142857143,
-    "sl": 0.5474392857142858,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "DOT|long|Min60|2026-12-13 10:42:36",
-    "status": "sl",
-    "closed_at": "2026-12-13 16:40:36"
-  },
-  {
-    "symbol": "ENA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.10041,
-    "tp1": 0.10206,
-    "tp2": 0.10371,
-    "tp3": 0.10591,
-    "sl": 0.09876,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ENA|long|Min60|2026-12-13 10:42:36",
-    "status": "sl",
-    "closed_at": "2026-12-13 16:40:36"
-  },
-  {
-    "symbol": "LINK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 7.247,
-    "tp1": 7.3295,
-    "tp2": 7.412,
-    "tp3": 7.522,
-    "sl": 7.164499999999999,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "LINK|long|Min60|2026-12-13 10:42:36",
-    "status": "expired",
-    "closed_at": "2026-12-14 10:50:50"
-  },
-  {
-    "symbol": "UNI",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 3.966,
-    "tp1": 4.0515,
-    "tp2": 4.137,
-    "tp3": 4.2509999999999994,
-    "sl": 3.8805000000000005,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "UNI|long|Min60|2026-12-13 10:42:36",
-    "status": "expired",
-    "closed_at": "2026-12-14 10:50:50"
-  },
-  {
-    "symbol": "TIA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2367,
-    "tp1": 0.23243571428571427,
-    "tp2": 0.22817142857142855,
-    "tp3": 0.22248571428571426,
-    "sl": 0.24096428571428571,
-    "time": "2026-12-13 10:42:36",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "TIA|short|Min60|2026-12-13 10:42:36",
-    "status": "expired",
-    "closed_at": "2026-12-14 10:50:50"
-  },
-  {
     "symbol": "AVAX",
     "direction": "long",
     "timeframe": "Min60",
@@ -45204,6 +45064,46 @@
     "tp3": 0.33177629611601367,
     "sl": 0.496563,
     "time": "2026-12-20 10:32:07",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "07a506cad4",
+    "symbol": "QNT",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 122.14,
+    "tp1": 126.42297744242542,
+    "tp2": 130.70595488485083,
+    "tp3": 136.41659147475139,
+    "sl": 117.85702255757458,
+    "time": "2026-12-20 11:01:35",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "791a65d720",
+    "symbol": "UNI",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 4.494,
+    "tp1": 4.659249058081227,
+    "tp2": 4.824498116162453,
+    "tp3": 5.044830193604089,
+    "sl": 4.328750941918773,
+    "time": "2026-12-20 11:01:35",
     "status": "open",
     "closed_at": null,
     "notified": {
