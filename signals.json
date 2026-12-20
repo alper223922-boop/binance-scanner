@@ -1,45 +1,5 @@
 [
   {
-    "id": "c80c37b52d",
-    "symbol": "INIT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.19274,
-    "tp1": 0.21371587275520018,
-    "tp2": 0.23469174551040037,
-    "tp3": 0.26265957585066724,
-    "sl": 0.1869578,
-    "time": "2026-12-13 19:31:32",
-    "status": "sl",
-    "closed_at": "2026-12-13 19:40:39",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
-    "id": "f253d52629",
-    "symbol": "XLM",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.12423,
-    "tp1": 0.12584183134192797,
-    "tp2": 0.12745366268385594,
-    "tp3": 0.1296027711397599,
-    "sl": 0.12261816865807201,
-    "time": "2026-12-13 19:31:32",
-    "status": "sl",
-    "closed_at": "2026-12-14 01:50:37",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
     "id": "8651678194",
     "symbol": "NVIDIA",
     "direction": "long",
@@ -44490,6 +44450,26 @@
     "tp3": 0.06180167466804714,
     "sl": 0.06829949759958585,
     "time": "2026-12-20 19:29:55",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4cc0a4522f",
+    "symbol": "ZEC",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 671.7,
+    "tp1": 687.1838027763976,
+    "tp2": 702.6676055527951,
+    "tp3": 723.312675921325,
+    "sl": 656.2161972236025,
+    "time": "2026-12-20 19:31:44",
     "status": "open",
     "closed_at": null,
     "notified": {
