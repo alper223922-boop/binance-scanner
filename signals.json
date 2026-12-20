@@ -1,82 +1,5 @@
 [
   {
-    "symbol": "QQQSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 646.45,
-    "tp1": 652.9145000000001,
-    "tp2": 659.379,
-    "tp3": 665.8435000000001,
-    "sl": 645.4428571428572,
-    "time": "2026-12-13 09:15:48",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "QQQSTOCK|long|Min60|2026-12-13 09:15:48",
-    "status": "open"
-  },
-  {
-    "symbol": "1000000MOG",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0582,
-    "tp1": 0.06386785714285714,
-    "tp2": 0.06953571428571428,
-    "tp3": 0.07709285714285714,
-    "sl": 0.056454000000000004,
-    "time": "2026-12-13 09:15:48",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "1000000MOG|long|Min60|2026-12-13 09:15:48",
-    "status": "open"
-  },
-  {
-    "symbol": "WLFI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.00622,
-    "tp1": 0.006050714285714286,
-    "tp2": 0.005881428571428571,
-    "tp3": 0.0056557142857142865,
-    "sl": 0.006389285714285714,
-    "time": "2026-12-13 09:15:48",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "WLFI|short|Min60|2026-12-13 09:15:48",
-    "status": "open"
-  },
-  {
-    "symbol": "AKE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0005563,
-    "tp1": 0.0005399714285714287,
-    "tp2": 0.0005236428571428572,
-    "tp3": 0.0005018714285714287,
-    "sl": 0.0005726285714285714,
-    "time": "2026-12-13 09:15:48",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "AKE|short|Min60|2026-12-13 09:15:48",
-    "status": "expired",
-    "closed_at": "2026-12-14 09:20:43"
-  },
-  {
     "symbol": "AAVE",
     "direction": "long",
     "timeframe": "Min60",
@@ -45177,6 +45100,66 @@
     "tp3": 0.020747307697611444,
     "sl": 0.022349807690716567,
     "time": "2026-12-20 09:01:50",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b76fb419b8",
+    "symbol": "TRUMPOFFICIAL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.7563,
+    "tp1": 0.7444398038790117,
+    "tp2": 0.7325796077580233,
+    "tp3": 0.7167660129300389,
+    "sl": 0.7681601961209883,
+    "time": "2026-12-20 09:31:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4f8c6517e4",
+    "symbol": "USDC",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 1.00018,
+    "tp1": 0.9901782000000001,
+    "tp2": 0.9801764000000001,
+    "tp3": 0.9701746000000001,
+    "sl": 1.0002280860461144,
+    "time": "2026-12-20 09:31:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "a6f8cd6f24",
+    "symbol": "SKHYNIXSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 922.41,
+    "tp1": 913.1859,
+    "tp2": 903.9617999999999,
+    "tp3": 894.7377,
+    "sl": 926.5586670305968,
+    "time": "2026-12-20 09:31:40",
     "status": "open",
     "closed_at": null,
     "notified": {
