@@ -1,103 +1,5 @@
 [
   {
-    "symbol": "GIGGLE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 20.4,
-    "tp1": 21.732857142857142,
-    "tp2": 23.065714285714286,
-    "tp3": 24.84285714285714,
-    "sl": 19.788,
-    "time": "2026-12-13 03:16:54",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "GIGGLE|long|Min60|2026-12-13 03:16:54",
-    "status": "open"
-  },
-  {
-    "symbol": "LIT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 2.0636,
-    "tp1": 2.114042857142857,
-    "tp2": 2.1644857142857146,
-    "tp3": 2.2317428571428573,
-    "sl": 2.013157142857143,
-    "time": "2026-12-13 03:16:54",
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "LIT|long|Min60|2026-12-13 03:16:54",
-    "status": "expired",
-    "closed_at": "2026-12-14 03:20:37"
-  },
-  {
-    "symbol": "FILECOIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.3964,
-    "tp1": 0.4022178571428571,
-    "tp2": 0.4080357142857143,
-    "tp3": 0.41579285714285713,
-    "sl": 0.3905821428571428,
-    "time": "2026-12-13 03:16:54",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "FILECOIN|long|Min60|2026-12-13 03:16:54",
-    "status": "expired",
-    "closed_at": "2026-12-14 03:20:37"
-  },
-  {
-    "symbol": "ZETA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0257,
-    "tp1": 0.02474857142857143,
-    "tp2": 0.023797142857142857,
-    "tp3": 0.02252857142857143,
-    "sl": 0.026471,
-    "time": "2026-12-13 03:16:54",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "ZETA|short|Min60|2026-12-13 03:16:54",
-    "status": "open"
-  },
-  {
-    "symbol": "DHRSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 222.44,
-    "tp1": 220.2156,
-    "tp2": 217.9912,
-    "tp3": 215.7668,
-    "sl": 223.3892857142857,
-    "time": "2026-12-13 03:16:54",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "DHRSTOCK|short|Min60|2026-12-13 03:16:54",
-    "status": "expired",
-    "closed_at": "2026-12-14 03:20:37"
-  },
-  {
     "symbol": "AVGOSTOCK",
     "direction": "long",
     "timeframe": "Min60",
@@ -44485,6 +44387,86 @@
     "tp3": 894.8929,
     "sl": 927.1261089186602,
     "time": "2026-12-20 03:01:48",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "2add8d3857",
+    "symbol": "NAS100",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 27834.0,
+    "tp1": 28112.34,
+    "tp2": 28390.68,
+    "tp3": 28669.02,
+    "sl": 27731.779048307853,
+    "time": "2026-12-20 03:31:37",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "e6b87be4c6",
+    "symbol": "POL",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.05939,
+    "tp1": 0.060129221412914914,
+    "tp2": 0.06086844282582983,
+    "tp3": 0.061854071376383046,
+    "sl": 0.05865077858708508,
+    "time": "2026-12-20 03:31:37",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "de97c11915",
+    "symbol": "XAU",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 3660.09,
+    "tp1": 3623.4891000000002,
+    "tp2": 3586.8882000000003,
+    "tp3": 3550.2873,
+    "sl": 3663.7401910799526,
+    "time": "2026-12-20 03:31:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "347ad1f38a",
+    "symbol": "XAUT",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 3636.67,
+    "tp1": 3600.3033,
+    "tp2": 3563.9366,
+    "tp3": 3527.5699,
+    "sl": 3640.574671465028,
+    "time": "2026-12-20 03:31:51",
     "status": "open",
     "closed_at": null,
     "notified": {
