@@ -1,45 +1,5 @@
 [
   {
-    "id": "034a60e5c0",
-    "symbol": "RIVER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1.0058,
-    "tp1": 1.1858399367584858,
-    "tp2": 1.3658798735169713,
-    "tp3": 1.6059331225282856,
-    "sl": 0.9555100000000001,
-    "time": "2026-12-13 21:01:26",
-    "status": "sl",
-    "closed_at": "2026-12-14 05:20:40",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
-    "id": "02d0bb297e",
-    "symbol": "POWER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.1154,
-    "tp1": 0.15030871826225642,
-    "tp2": 0.18521743652451284,
-    "tp3": 0.23176239420752137,
-    "sl": 0.10963,
-    "time": "2026-12-13 21:01:26",
-    "status": "sl",
-    "closed_at": "2026-12-13 23:20:40",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
     "id": "d43a596736",
     "symbol": "SOL",
     "direction": "long",
@@ -44650,6 +44610,26 @@
     "tp3": 232.30530000000002,
     "sl": 240.81890641526877,
     "time": "2026-12-20 20:31:54",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "12c4bf59b9",
+    "symbol": "TSMSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 355.7,
+    "tp1": 362.81399999999996,
+    "tp2": 369.928,
+    "tp3": 377.042,
+    "sl": 351.13114366723494,
+    "time": "2026-12-20 21:01:31",
     "status": "open",
     "closed_at": null,
     "notified": {
