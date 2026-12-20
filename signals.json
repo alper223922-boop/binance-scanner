@@ -1,25 +1,5 @@
 [
   {
-    "id": "e41ed2e737",
-    "symbol": "TRUMPOFFICIAL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.74,
-    "tp1": 0.7265255833419653,
-    "tp2": 0.7130511666839305,
-    "tp3": 0.6950852778065508,
-    "sl": 0.7534744166580347,
-    "time": "2026-12-13 17:31:38",
-    "status": "sl",
-    "closed_at": "2026-12-14 02:30:50",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
     "id": "68997d4f39",
     "symbol": "DOT",
     "direction": "long",
@@ -44350,6 +44330,46 @@
     "tp3": 6.196204319764691,
     "sl": 6.515738704070593,
     "time": "2026-12-20 17:02:08",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5a99dd01e1",
+    "symbol": "CRCLSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 46.74,
+    "tp1": 47.21930891726369,
+    "tp2": 47.69861783452738,
+    "tp3": 48.33769639087897,
+    "sl": 46.260691082736315,
+    "time": "2026-12-20 17:53:33",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9244ecf635",
+    "symbol": "GALA",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.000939,
+    "tp1": 0.0009137975622451755,
+    "tp2": 0.000888595124490351,
+    "tp3": 0.0008549918741505851,
+    "sl": 0.0009642024377548244,
+    "time": "2026-12-20 17:53:43",
     "status": "open",
     "closed_at": null,
     "notified": {
