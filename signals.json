@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "AT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.14999,
-    "tp1": 0.15870607142857143,
-    "tp2": 0.16742214285714288,
-    "tp3": 0.17904357142857144,
-    "sl": 0.14549030000000002,
-    "time": "2026-12-13 00:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "AT|long|Min60|2026-12-13 00:37:55",
-    "status": "open"
-  },
-  {
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 142.94,
-    "tp1": 141.5106,
-    "tp2": 140.0812,
-    "tp3": 138.6518,
-    "sl": 143.38142857142856,
-    "time": "2026-12-13 00:37:55",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "EWY|short|Min60|2026-12-13 00:37:55",
-    "status": "open"
-  },
-  {
     "symbol": "QNT",
     "direction": "long",
     "timeframe": "Min60",
@@ -44078,6 +44040,46 @@
     "tp3": 172.28620438369822,
     "sl": 149.00813868489053,
     "time": "2026-12-20 00:25:08",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "160d6758c0",
+    "symbol": "USELESS",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.11423,
+    "tp1": 0.12229344955067642,
+    "tp2": 0.13035689910135284,
+    "tp3": 0.1411081651689214,
+    "sl": 0.1085185,
+    "time": "2026-12-20 01:01:37",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b8345583cc",
+    "symbol": "INJ",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 5.136,
+    "tp1": 5.317557443680073,
+    "tp2": 5.499114887360146,
+    "tp3": 5.741191478933577,
+    "sl": 4.954442556319927,
+    "time": "2026-12-20 01:01:37",
     "status": "open",
     "closed_at": null,
     "notified": {
