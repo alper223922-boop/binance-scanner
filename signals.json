@@ -1,43 +1,5 @@
 [
   {
-    "symbol": "MONAD",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0071,
-    "tp1": 0.007625,
-    "tp2": 0.00815,
-    "tp3": 0.00885,
-    "sl": 0.006887000000000001,
-    "time": "2026-12-13 05:42:34",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "MONAD|long|Min60|2026-12-13 05:42:34",
-    "status": "open"
-  },
-  {
-    "symbol": "KAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02282,
-    "tp1": 0.022387142857142855,
-    "tp2": 0.021954285714285714,
-    "tp3": 0.021377142857142855,
-    "sl": 0.023252857142857145,
-    "time": "2026-12-13 05:42:34",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    },
-    "id": "KAS|short|Min60|2026-12-13 05:42:34",
-    "status": "open"
-  },
-  {
     "symbol": "LTC",
     "direction": "long",
     "timeframe": "Hour4",
@@ -44730,6 +44692,66 @@
     "tp3": 0.03149309316646243,
     "sl": 0.037266429999999996,
     "time": "2026-12-20 05:32:17",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "02f148558a",
+    "symbol": "AAVE",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 95.38,
+    "tp1": 98.61977525019364,
+    "tp2": 101.85955050038729,
+    "tp3": 106.17925083397881,
+    "sl": 92.14022474980635,
+    "time": "2026-12-20 05:52:22",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "6b14c0b7bb",
+    "symbol": "AVAX",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 5.991,
+    "tp1": 6.153181837902656,
+    "tp2": 6.315363675805312,
+    "tp3": 6.531606126342186,
+    "sl": 5.828818162097344,
+    "time": "2026-12-20 05:52:22",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "0ce51984dd",
+    "symbol": "TAO",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 175.45,
+    "tp1": 183.02574164869915,
+    "tp2": 190.60148329739832,
+    "tp3": 200.70247216233054,
+    "sl": 167.87425835130082,
+    "time": "2026-12-20 05:52:22",
     "status": "open",
     "closed_at": null,
     "notified": {
