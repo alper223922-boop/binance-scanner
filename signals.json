@@ -1,45 +1,5 @@
 [
   {
-    "symbol": "XPL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02564,
-    "tp1": 0.02620892857142857,
-    "tp2": 0.02677785714285714,
-    "tp3": 0.027536428571428573,
-    "sl": 0.02507107142857143,
-    "time": "2026-12-13 07:37:49",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": true,
-      "sl": false
-    },
-    "id": "XPL|long|Min60|2026-12-13 07:37:49",
-    "status": "tp3",
-    "closed_at": "2026-12-13 21:40:36"
-  },
-  {
-    "symbol": "ATOM",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.997,
-    "tp1": 0.9855357142857143,
-    "tp2": 0.9740714285714287,
-    "tp3": 0.9587857142857144,
-    "sl": 1.0084642857142856,
-    "time": "2026-12-13 07:37:49",
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    },
-    "id": "ATOM|short|Min60|2026-12-13 07:37:49",
-    "status": "expired",
-    "closed_at": "2026-12-14 07:40:44"
-  },
-  {
     "symbol": "XAU",
     "direction": "long",
     "timeframe": "Min60",
@@ -44932,6 +44892,46 @@
     "tp3": 8.152687624385562,
     "sl": 7.772193712684332,
     "time": "2026-12-20 07:31:34",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "979d6201e3",
+    "symbol": "VET",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.004464,
+    "tp1": 0.00472168796860903,
+    "tp2": 0.00497937593721806,
+    "tp3": 0.005322959895363435,
+    "sl": 0.0042408,
+    "time": "2026-12-20 08:01:30",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "be96198aca",
+    "symbol": "BTW",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 2.6933,
+    "tp1": 2.2035329025220958,
+    "tp2": 1.7137658050441917,
+    "tp3": 1.0607430084069862,
+    "sl": 2.827965,
+    "time": "2026-12-20 08:01:41",
     "status": "open",
     "closed_at": null,
     "notified": {
