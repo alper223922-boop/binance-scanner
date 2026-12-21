@@ -25,18 +25,16 @@ SIGNALS_FILE     = os.getenv("SIGNALS_FILE", "signals.json")
 OI_CACHE_FILE    = os.getenv("OI_CACHE_FILE", "oi_cache.json")
 SIGNAL_KEEP_DAYS = 7
 
-# ===== AYNI SİNYALİ TEKRARLAMAMA (GEVŞETİLDİ) =====
-# Sinyal sadece TP3 veya SL olana kadar (veya TTL dolana kadar) engeller.
-# Kapanınca bekleme YOK — hemen yeni sinyal gelebilir.
-SIGNAL_TTL_HOURS = {"Min15": 2, "Min60": 6, "Hour4": 24}
+# ===== TEKRAR ENGELLEME (ÇOK GEVŞEK) =====
+SIGNAL_TTL_HOURS = {"Min15": 1, "Min60": 2, "Hour4": 6}
 COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 0, "Min60": 0, "Hour4": 0}
 
-# ===== GENEL TARAMA AYARLARI =====
+# ===== TARAMA EŞİKLERİ (Gevşetildi) =====
 CLOSED_CANDLES_ONLY = True
 TREND_FILTER = {"enabled": True, "min_aligned": 2}
-MIN_SCORE = 4.0
-MIN_DIRECTION_SIGNALS = 5
-SCORE_RULES = {"Min15": (5, 4.0), "Min60": (5, 4.0), "Hour4": (3, 3.0)}
+MIN_SCORE = 3.0
+MIN_DIRECTION_SIGNALS = 4
+SCORE_RULES = {"Min15": (4, 3.0), "Min60": (4, 3.0), "Hour4": (2, 2.0)}
 
 # ===== TP/SL =====
 TP_SL = {"tp1_atr_mult": 1.5, "tp2_atr_mult": 3.0, "tp3_atr_mult": 5.0, "sl_atr_mult": 1.5}
@@ -47,9 +45,9 @@ TP_SL_PCT = {
 }
 
 # ===== GÖSTERGE EŞİKLERİ =====
-ADX_STRONG        = 25
+ADX_STRONG        = 20
 FUNDING_EXTREME   = 0.0003
-OI_MIN_CHANGE_PCT = 1.0
+OI_MIN_CHANGE_PCT = 0.5
 VWAP_NEUTRAL_PCT  = 0.1
 VPVR_NEUTRAL_PCT  = 0.2
 
@@ -143,23 +141,6 @@ def is_closed(s):
     if s.get("status") in ("tp3", "sl", "expired"): return True
     n = s.get("notified", {})
     return bool(n.get("sl") or n.get("tp3"))
-
-def blocks_new_signal(s, now=None):
-    now = now or utcnow()
-    tf = s.get("timeframe")
-    if s.get("status") == "expired": return False
-    if is_closed(s):
-        bekle = timedelta(minutes=COOLDOWN_AFTER_CLOSE_MIN.get(tf, 0))
-        kapanis = parse_ts(s.get("closed_at") or s["time"])
-        return now - kapanis < bekle
-    return now - parse_ts(s["time"]) < timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6))
-
-def is_blocked(signals, symbol, direction, tf, now=None):
-    return any(
-        s.get("symbol") == symbol and s.get("direction") == direction
-        and s.get("timeframe") == tf and blocks_new_signal(s, now)
-        for s in signals
-    )
 
 def append_signals(new_records):
     with FileLock(SIGNALS_FILE + ".lock"):
