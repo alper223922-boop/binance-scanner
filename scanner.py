@@ -30,9 +30,6 @@ log = logging.getLogger(__name__)
 
 OI_CACHE = {}
 
-# ============================================================
-# MEXC API
-# ============================================================
 def get_symbols():
     try:
         r = requests.get(f"{MEXC_BASE}/api/v1/contract/detail", headers=HEADERS, timeout=10)
@@ -78,11 +75,7 @@ def get_klines(symbol, interval="Min60", limit=200):
         return df.dropna().reset_index(drop=True)
     except Exception: return None
 
-# ============================================================
-# İNDİKATÖRLER
-# ============================================================
-def wilder(s, p):
-    return s.ewm(alpha=1 / p, adjust=False, min_periods=p).mean()
+def wilder(s, p): return s.ewm(alpha=1 / p, adjust=False, min_periods=p).mean()
 
 def calc_rsi(close, p=14):
     d = close.diff()
@@ -232,9 +225,6 @@ def detect_smc(open_, high, low, close):
         ob_bear = close.iloc[-1] < open_.iloc[-1]
     return fvg_bull, fvg_bear, ob_bull, ob_bear
 
-# ============================================================
-# OI CACHE
-# ============================================================
 def load_oi_cache():
     global OI_CACHE
     try:
@@ -268,9 +258,6 @@ def oi_signal(symbol, oi, price):
         OI_CACHE[key] = {"oi": oi, "price": price, "ts": now}
     return sig, info
 
-# ============================================================
-# SİNYAL YORUMLAYICILARI
-# ============================================================
 def sig_macd(ml, sl, hist, prev_hist, trend):
     macd_above = ml > sl; rising = hist > prev_hist; pos = hist > 0
     if macd_above and rising and pos: return "long"
@@ -391,9 +378,6 @@ def sig_smc(fvg_bull, fvg_bear, ob_bull, ob_bear):
 
 def dot(s): return "🟢" if s == "long" else ("🔴" if s == "short" else "🟡")
 
-# ============================================================
-# ANA ANALİZ
-# ============================================================
 def analyze(symbol, df, ticker):
     p = get_tf_params()
     if df is None: return None
@@ -505,9 +489,6 @@ def analyze(symbol, df, ticker):
         "price_change_24h": pc, "volume_24h": v24, "vol_change_24h": vol_change,
     }
 
-# ============================================================
-# MESAJ VE KAYIT
-# ============================================================
 def fmt_vol(v):
     if v >= 1e9: return f"${v / 1e9:.2f}B"
     if v >= 1e6: return f"${v / 1e6:.1f}M"
@@ -560,9 +541,6 @@ def make_record(r, direction, now_str):
         "notified": {"tp1": False, "tp2": False, "tp3": False, "sl": False},
     }
 
-# ============================================================
-# ÇALIŞTIRICI
-# ============================================================
 async def run_scan():
     log.info(f"MEXC tarama basliyor... TF={TIMEFRAME}")
     if "YOUR_TOKEN" in TELEGRAM_TOKEN or not TELEGRAM_TOKEN:
@@ -594,7 +572,6 @@ async def run_scan():
     if not results:
         log.warning("Sonuc bulunamadi!"); return
 
-    # ===== TEKRAR ENGELİ + YERİNE EN İYİ SEÇİM =====
     signals = load_signals(); now = utcnow()
 
     all_longs  = sorted([r for r in results if r["direction"] == "long"],
@@ -602,12 +579,11 @@ async def run_scan():
     all_shorts = sorted([r for r in results if r["direction"] == "short"],
                         key=lambda x: x["weighted_score"])
 
-    # Sadece GERÇEKTEN AÇIK (status=open) + TTL içindeki kayıtları engelle
     def is_still_open(s):
         if s.get("status") != "open": return False
         try:
             t = parse_ts(s["time"])
-            ttl_h = SIGNAL_TTL_HOURS.get(s.get("timeframe", "Min60"), 6)
+            ttl_h = SIGNAL_TTL_HOURS.get(s.get("timeframe", "Min60"), 2)
             return (now - t) < timedelta(hours=ttl_h)
         except Exception:
             return False
