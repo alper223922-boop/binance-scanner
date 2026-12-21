@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 # ============================================================
 # CONFIG.PY - Tüm ayarlar + signals.json ortak yardımcıları
+# Otomatik temizlik: TP/SL olanlar hemen silinir, 5 günden eskiler silinir.
 # ============================================================
 import os
 import json
@@ -23,13 +24,14 @@ MIN_VOLUME_USDT  = float(os.getenv("MIN_VOLUME_USDT", "1000000"))
 # ===== DOSYALAR =====
 SIGNALS_FILE     = os.getenv("SIGNALS_FILE", "signals.json")
 OI_CACHE_FILE    = os.getenv("OI_CACHE_FILE", "oi_cache.json")
-SIGNAL_KEEP_DAYS = 7
+SIGNAL_KEEP_DAYS = 5          # 5 günden eski sinyaller otomatik silinir
 
-# ===== TEKRAR ENGELLEME (ÇOK GEVŞEK) =====
+# ===== TEKRAR ENGELLEME =====
+# Sinyal TP3 veya SL olana kadar (veya TTL dolana kadar) aynı coin+yön+TF için yeni sinyal gönderilmez.
 SIGNAL_TTL_HOURS = {"Min15": 1, "Min60": 2, "Hour4": 6}
 COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 0, "Min60": 0, "Hour4": 0}
 
-# ===== TARAMA EŞİKLERİ (Gevşetildi) =====
+# ===== GENEL TARAMA AYARLARI =====
 CLOSED_CANDLES_ONLY = True
 TREND_FILTER = {"enabled": True, "min_aligned": 2}
 MIN_SCORE = 3.0
@@ -121,7 +123,35 @@ class FileLock:
             try: os.close(self.fd); os.remove(self.path)
             except OSError: pass
 
-def load_signals():
+def cleanup_signals(data, now=None):
+    """Otomatik temizlik:
+      - TP/SL olmuş (sl, tp3, expired) sinyalleri HEMEN sil
+      - 5 günden eski olanları (durumu ne olursa olsun) sil
+      - Geriye kalanları (açık ve 5 günden yeni) tut
+    """
+    now = now or utcnow()
+    cleaned = []
+    for s in data:
+        status = s.get("status", "open")
+        try:
+            t = parse_ts(s["time"])
+        except Exception:
+            continue
+        age_days = (now - t).total_seconds() / 86400.0
+
+        # 1) TP/SL olmuş → hemen sil
+        if status in ("sl", "tp3", "expired"):
+            continue
+
+        # 2) 5 günden eski → sil
+        if age_days > SIGNAL_KEEP_DAYS:
+            continue
+
+        # 3) Geriye kalan: açık ve 5 günden yeni → tut
+        cleaned.append(s)
+    return cleaned
+
+def load_signals(clean=True):
     if not os.path.exists(SIGNALS_FILE): return []
     try:
         with open(SIGNALS_FILE, "r", encoding="utf-8") as f: data = json.load(f)
@@ -129,6 +159,11 @@ def load_signals():
     for s in data:
         s.setdefault("notified", {"tp1": False, "tp2": False, "tp3": False, "sl": False})
         s.setdefault("status", "open")
+    if clean:
+        cleaned = cleanup_signals(data)
+        if len(cleaned) != len(data):
+            write_signals(cleaned)
+        data = cleaned
     return data
 
 def write_signals(data):
@@ -142,18 +177,35 @@ def is_closed(s):
     n = s.get("notified", {})
     return bool(n.get("sl") or n.get("tp3"))
 
+def blocks_new_signal(s, now=None):
+    now = now or utcnow()
+    tf = s.get("timeframe")
+    if s.get("status") == "expired": return False
+    if is_closed(s):
+        bekle = timedelta(minutes=COOLDOWN_AFTER_CLOSE_MIN.get(tf, 0))
+        kapanis = parse_ts(s.get("closed_at") or s["time"])
+        return now - kapanis < bekle
+    return now - parse_ts(s["time"]) < timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6))
+
+def is_blocked(signals, symbol, direction, tf, now=None):
+    return any(
+        s.get("symbol") == symbol and s.get("direction") == direction
+        and s.get("timeframe") == tf and blocks_new_signal(s, now)
+        for s in signals
+    )
+
 def append_signals(new_records):
     with FileLock(SIGNALS_FILE + ".lock"):
-        data = load_signals() + new_records
-        cutoff = ts_str(utcnow() - timedelta(days=SIGNAL_KEEP_DAYS))
-        data = [s for s in data if s.get("time", "") >= cutoff]
+        data = load_signals(clean=False) + new_records
+        data = cleanup_signals(data)
         write_signals(data)
     return len(data)
 
 def apply_changes(changes):
     if not changes: return
     with FileLock(SIGNALS_FILE + ".lock"):
-        data = load_signals()
+        data = load_signals(clean=False)
         for s in data:
             if s["id"] in changes: s.update(changes[s["id"]])
+        data = cleanup_signals(data)
         write_signals(data)
