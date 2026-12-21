@@ -1,25 +1,5 @@
 [
   {
-    "id": "129d2a2d39",
-    "symbol": "FILECOIN",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.4014,
-    "tp1": 0.38715455067643156,
-    "tp2": 0.3729091013528631,
-    "tp3": 0.35391516892143854,
-    "sl": 0.4156454493235684,
-    "time": "2026-12-14 12:01:33",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4d485e5497",
     "symbol": "TRUMPOFFICIAL",
     "direction": "long",
@@ -45690,6 +45670,106 @@
     "tp3": 0.41220912101881735,
     "sl": 0.4419672636943548,
     "time": "2026-12-21 11:32:33",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "05c227d233",
+    "symbol": "NVIDIA",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 144.07,
+    "tp1": 147.2046015792459,
+    "tp2": 150.33920315849178,
+    "tp3": 154.51867193081964,
+    "sl": 140.9353984207541,
+    "time": "2026-12-21 12:01:53",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9f01f22ec6",
+    "symbol": "GOOGLSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 294.21,
+    "tp1": 300.0942,
+    "tp2": 305.97839999999997,
+    "tp3": 311.8626,
+    "sl": 290.5021964472063,
+    "time": "2026-12-21 12:01:53",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "e7a49f8126",
+    "symbol": "UNI",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 4.4,
+    "tp1": 4.568657724383205,
+    "tp2": 4.7373154487664095,
+    "tp3": 4.962192414610683,
+    "sl": 4.231342275616796,
+    "time": "2026-12-21 12:01:53",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "82a438fd4c",
+    "symbol": "AVAX",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 5.792,
+    "tp1": 5.956457588798536,
+    "tp2": 6.120915177597071,
+    "tp3": 6.340191962661786,
+    "sl": 5.627542411201464,
+    "time": "2026-12-21 12:01:53",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "a1c5d51e01",
+    "symbol": "FET",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.0785,
+    "tp1": 0.0736013039089775,
+    "tp2": 0.06870260781795498,
+    "tp3": 0.062171013029924976,
+    "sl": 0.082425,
+    "time": "2026-12-21 12:02:04",
     "status": "open",
     "closed_at": null,
     "notified": {
