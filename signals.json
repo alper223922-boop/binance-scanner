@@ -1,45 +1,5 @@
 [
   {
-    "id": "3da19c5b35",
-    "symbol": "SAPIEN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.05054,
-    "tp1": 0.05341038773425042,
-    "tp2": 0.056280775468500834,
-    "tp3": 0.06010795911416806,
-    "sl": 0.0490238,
-    "time": "2026-12-14 07:31:41",
-    "status": "sl",
-    "closed_at": "2026-12-14 08:01:02",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
-    "id": "156fc17a23",
-    "symbol": "ENA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1028,
-    "tp1": 0.10504867092630212,
-    "tp2": 0.10729734185260424,
-    "tp3": 0.1102955697543404,
-    "sl": 0.10055132907369789,
-    "time": "2026-12-14 07:31:41",
-    "status": "sl",
-    "closed_at": "2026-12-14 16:50:51",
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": true
-    }
-  },
-  {
     "id": "8dc3b43eef",
     "symbol": "CCJSTOCK",
     "direction": "long",
@@ -45630,6 +45590,66 @@
     "tp3": 529.4508999999999,
     "sl": 509.4514523645659,
     "time": "2026-12-21 07:31:41",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "c65b296337",
+    "symbol": "FRAX",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.423,
+    "tp1": 0.4754967845307935,
+    "tp2": 0.5279935690615871,
+    "tp3": 0.5979892817693118,
+    "sl": 0.40185,
+    "time": "2026-12-21 08:01:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "15415b7bae",
+    "symbol": "UKOIL",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 87.65,
+    "tp1": 89.403,
+    "tp2": 91.156,
+    "tp3": 92.909,
+    "sl": 86.88977499230602,
+    "time": "2026-12-21 08:01:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "59a601a538",
+    "symbol": "USOIL",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 80.63,
+    "tp1": 82.2426,
+    "tp2": 83.8552,
+    "tp3": 85.4678,
+    "sl": 79.88032566304769,
+    "time": "2026-12-21 08:01:40",
     "status": "open",
     "closed_at": null,
     "notified": {
