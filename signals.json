@@ -1,45 +1,5 @@
 [
   {
-    "id": "f73cb3f245",
-    "symbol": "ENA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.10064,
-    "tp1": 0.10614640079288763,
-    "tp2": 0.11165280158577526,
-    "tp3": 0.11899466930962543,
-    "sl": 0.095608,
-    "time": "2026-12-16 19:01:55",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a60d6ffc03",
-    "symbol": "BTW",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 3.3887,
-    "tp1": 3.96518453906021,
-    "tp2": 4.54166907812042,
-    "tp3": 5.3103151302007,
-    "sl": 3.219265,
-    "time": "2026-12-16 19:01:55",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "65b0aaee83",
     "symbol": "BCH",
     "direction": "short",
@@ -35030,6 +34990,66 @@
     "tp3": 0.049424414989129965,
     "sl": 0.0639115,
     "time": "2026-12-21 18:44:17",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "da5ac5fd7f",
+    "symbol": "NVIDIA",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 141.53,
+    "tp1": 144.9978441995464,
+    "tp2": 148.46568839909278,
+    "tp3": 153.08948066515464,
+    "sl": 138.0621558004536,
+    "time": "2026-12-21 19:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "e1c6bfebf0",
+    "symbol": "UNI",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 4.272,
+    "tp1": 4.441896506199481,
+    "tp2": 4.611793012398962,
+    "tp3": 4.838321687331604,
+    "sl": 4.102103493800519,
+    "time": "2026-12-21 19:01:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "c9102d65b5",
+    "symbol": "FET",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.0787,
+    "tp1": 0.07395835339349989,
+    "tp2": 0.06921670678699977,
+    "tp3": 0.06289451131166629,
+    "sl": 0.082635,
+    "time": "2026-12-21 19:02:01",
     "status": "open",
     "closed_at": null,
     "notified": {
