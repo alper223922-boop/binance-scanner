@@ -94,7 +94,8 @@ async def send_one(bot, chat_id, text):
             log.warning(f"Flood control, {ra} sn bekleniyor")
             await asyncio.sleep(ra + 1)
         except TelegramError as e:
-            log.error(f"Telegram hatası ({chat_id}): {e}"); return False
+            log.error(f"Telegram hatası ({chat_id}): {e}")
+            return False
     return False
 
 async def main():
@@ -102,6 +103,7 @@ async def main():
         log.error("TELEGRAM_TOKEN veya TELEGRAM_CHAT_ID eksik!"); return
 
     signals = [s for s in load_signals() if not is_closed(s)]
+    log.info(f"Takip edilecek açık sinyal sayısı: {len(signals)}")
     if not signals:
         log.info("Takip edilecek açık sinyal yok."); return
 
@@ -112,7 +114,6 @@ async def main():
 
     for s in signals:
         tf = s["timeframe"]
-
         if now - parse_ts(s["time"]) > timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6)):
             changes[s["id"]] = {"status": "expired", "closed_at": ts_str(now)}
             log.info(f"⌛ {s['symbol']} {tf} süresi doldu, kapatıldı"); continue
