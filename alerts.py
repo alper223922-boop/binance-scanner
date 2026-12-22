@@ -1,23 +1,15 @@
 # -*- coding: utf-8 -*-
-"""
-Piyasa Uyarıları: Ani hareket sonrası dönüş (exhaustion) + hacim dengesi (delta proxy).
-15m grubuna (ALERT_CHAT_ID) gönderir. Scanner mantığına dokunmaz.
-"""
 import asyncio
-import json
 import logging
-import os
-import time
+from datetime import timedelta
 import requests
-import pandas as pd
-import numpy as np
 from telegram import Bot
 from telegram.constants import ParseMode
 from telegram.error import RetryAfter, TelegramError
 
 from config import (
-    TELEGRAM_TOKEN, ALERT_CHAT_ID, ALERT_STATE_FILE, ALERT_COOLDOWN_MIN,
-    TIMEFRAME, get_tf_params, EXHAUSTION, DELTA, format_price,
+    TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, SIGNAL_TTL_HOURS,
+    load_signals, apply_changes, is_closed, utcnow, ts_str, parse_ts, format_price,
 )
 
 MEXC_BASE = "https://contract.mexc.com"
@@ -26,124 +18,69 @@ HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger(__name__)
 
-# İzlenecek coinler (istersen genişlet)
-WATCH_SYMBOLS = ["BTC_USDT", "ETH_USDT", "SOL_USDT", "XRP_USDT", "BNB_USDT",
-                 "DOGE_USDT", "ADA_USDT", "AVAX_USDT", "LINK_USDT", "TON_USDT"]
-
-# ===== DURUM (spam önleme) =====
-def load_state():
-    if not os.path.exists(ALERT_STATE_FILE): return {}
+def get_all_prices():
     try:
-        with open(ALERT_STATE_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return {}
-
-def save_state(state):
-    tmp = ALERT_STATE_FILE + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, ALERT_STATE_FILE)
-
-# ===== VERİ =====
-def get_klines(symbol, interval, limit=120):
-    url = f"{MEXC_BASE}/api/v1/contract/kline/{symbol}"
-    try:
-        r = requests.get(url, headers=HEADERS,
-                         params={"interval": interval, "limit": limit}, timeout=10)
-        if r.status_code != 200: return None
-        raw = r.json().get("data", {})
-        if not raw: return None
-        df = pd.DataFrame({
-            "open":  pd.to_numeric(raw.get("open", []),  errors="coerce"),
-            "close": pd.to_numeric(raw.get("close", []), errors="coerce"),
-            "high":  pd.to_numeric(raw.get("high", []), errors="coerce"),
-            "low":   pd.to_numeric(raw.get("low", []),   errors="coerce"),
-            "vol":   pd.to_numeric(raw.get("vol", []),   errors="coerce"),
-        })
-        # MEXC kline'da taker buy alanı varsa delta için kullan
-        tb = raw.get("takerBuyBase") or raw.get("taker_buy_base")
-        if tb is not None:
-            df["taker_buy"] = pd.to_numeric(tb, errors="coerce")
-        return df.dropna().reset_index(drop=True)
+        r = requests.get(f"{MEXC_BASE}/api/v1/contract/ticker", headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        data = r.json().get("data", [])
+        if isinstance(data, dict): data = [data]
+        return {d["symbol"].replace("_USDT", ""): float(d["lastPrice"])
+                for d in data if d.get("symbol") and d.get("lastPrice")}
     except Exception as e:
-        log.debug(f"{symbol} kline hatası: {e}")
-        return None
+        log.warning(f"Toplu fiyat alınamadı: {e}"); return {}
 
-def calc_rsi(close, p=14):
-    d = close.diff()
-    g = d.clip(lower=0).rolling(p).mean()
-    l = (-d.clip(upper=0)).rolling(p).mean()
-    return 100 - (100 / (1 + g / (l + 1e-10)))
+def get_current_price(symbol):
+    try:
+        r = requests.get(f"{MEXC_BASE}/api/v1/contract/ticker?symbol={symbol}_USDT",
+                         headers=HEADERS, timeout=10)
+        if r.status_code != 200: return None
+        p = r.json().get("data", {}).get("lastPrice")
+        return float(p) if p else None
+    except Exception: return None
 
-# ===== EXHAUSTION (Dönüş) TESPİTİ =====
-def detect_exhaustion(df):
-    if len(df) < 30: return None, []
-    p = get_tf_params()
-    close, high, low, vol = df["close"], df["high"], df["low"], df["vol"]
+def check_signal(signal, price):
+    n = signal["notified"]; d = signal["direction"]; ups = []
+    reached = (lambda lvl: price >= lvl) if d == "long" else (lambda lvl: price <= lvl)
+    for k in ("tp1", "tp2", "tp3"):
+        if not n.get(k) and reached(signal[k]): ups.append((k, signal[k]))
+    tp_hit = bool(ups) or any(n.get(k) for k in ("tp1", "tp2", "tp3"))
+    sl_hit = price <= signal["sl"] if d == "long" else price >= signal["sl"]
+    if not n.get("sl") and sl_hit and not tp_hit: ups.append(("sl", signal["sl"]))
+    return ups
 
-    rsi = calc_rsi(close, p["rsi_p"]).iloc[-1]
-    vol_sma = vol.rolling(20).mean().iloc[-1]
-    vol_now = vol.iloc[-1]
-    vol_spike = vol_now > vol_sma * EXHAUSTION["vol_spike_mult"]
+def fmt_duration(td):
+    m = int(td.total_seconds() // 60)
+    if m < 60: return f"{m} dk"
+    h, m = divmod(m, 60)
+    if h < 24: return f"{h} sa {m} dk"
+    d, h = divmod(h, 24)
+    return f"{d} gün {h} sa"
 
-    total = high.iloc[-1] - low.iloc[-1] + 1e-10
-    upper_wick = (high.iloc[-1] - max(close.iloc[-1], df["open"].iloc[-1])) / total
-    lower_wick = (min(close.iloc[-1], df["open"].iloc[-1]) - low.iloc[-1]) / total
-
-    reasons = []
-    direction = None
-
-    # Aşırı alım + hacim zirvesi + uzun üst fitil → dönüş aşağı
-    if rsi >= EXHAUSTION["rsi_overbought"]:
-        reasons.append(f"RSI={rsi:.0f} aşırı alım")
-    if vol_spike:
-        reasons.append(f"Hacim {vol_now/vol_sma:.1f}x ortalama")
-    if upper_wick >= EXHAUSTION["wick_ratio"]:
-        reasons.append(f"Üst fitil %{upper_wick*100:.0f}")
-
-    if (rsi >= EXHAUSTION["rsi_overbought"] or upper_wick >= EXHAUSTION["wick_ratio"]) and vol_spike:
-        direction = "short"
-    # Aşırı satım + hacim zirvesi + uzun alt fitil → dönüş yukarı
-    elif (rsi <= EXHAUSTION["rsi_oversold"] or lower_wick >= EXHAUSTION["wick_ratio"]) and vol_spike:
-        direction = "long"
-        reasons = []
-        if rsi <= EXHAUSTION["rsi_oversold"]:
-            reasons.append(f"RSI={rsi:.0f} aşırı satım")
-        if vol_spike:
-            reasons.append(f"Hacim {vol_now/vol_sma:.1f}x ortalama")
-        if lower_wick >= EXHAUSTION["wick_ratio"]:
-            reasons.append(f"Alt fitil %{lower_wick*100:.0f}")
-
-    if direction and len(reasons) >= EXHAUSTION["min_confirmations"]:
-        return direction, reasons
-    return None, []
-
-# ===== DELTA / HACİM DENGESİ =====
-def detect_delta_divergence(df):
-    if "taker_buy" not in df.columns or len(df) < 10:
-        return None
-    close = df["close"]; tb = df["taker_buy"]; vol = df["vol"]
-    delta = tb - (vol - tb)
-    delta_pct = delta / (vol + 1e-10)
-    look = DELTA["lookback"]
-
-    if close.iloc[-1] > close.iloc[-1 - look] and delta_pct.iloc[-look:].mean() < -DELTA["min_delta_pct"]:
-        return "short", f"Fiyat yükseliyor ama delta negatif ({delta_pct.iloc[-look:].mean():.2f})"
-    if close.iloc[-1] < close.iloc[-1 - look] and delta_pct.iloc[-look:].mean() > DELTA["min_delta_pct"]:
-        return "long", f"Fiyat düşüyor ama delta pozitif ({delta_pct.iloc[-look:].mean():.2f})"
-    return None
-
-# ===== MESAJ =====
-def fmt_alert(symbol, direction, reasons, price, tf):
-    emoji = "⚠️" if direction == "short" else "🔔"
-    yon = "DÖNÜŞ AŞAĞI (SHORT)" if direction == "short" else "DÖNÜŞ YUKARI (LONG)"
+def format_message(signal, update_type, hit_price, current_price, notified_after):
+    symbol, direction, tf, entry = signal["symbol"], signal["direction"], signal["timeframe"], signal["entry"]
+    if update_type == "sl":
+        emoji, label, color = "🛑", "SL (Stop-Loss)", "🔴"
+        pct = ((entry - hit_price) / entry * 100) if direction == "long" else ((hit_price - entry) / entry * 100)
+        pct_str = f"-{abs(pct):.2f}%"
+        durum = "❌ Sinyal kapandı (SL)"
+    else:
+        emoji, label, color = "✅", f"{update_type.upper()} (Take-Profit)", "🟢"
+        pct = ((hit_price - entry) / entry * 100) if direction == "long" else ((entry - hit_price) / entry * 100)
+        pct_str = f"+{abs(pct):.2f}%"
+        prog = " ".join(f"{k.upper()} {'✅' if notified_after.get(k) else '⬜'}" for k in ("tp1", "tp2", "tp3"))
+        durum = "🏁 Sinyal tamamlandı (TP3)" if update_type == "tp3" else f"📊 {prog}"
+    dir_arrow = "🚀 LONG" if direction == "long" else "🔻 SHORT"
+    gecen = fmt_duration(utcnow() - parse_ts(signal["time"]))
     return (
-        f"{emoji} *{symbol.replace('_USDT','')}* — {yon}\n"
+        f"{emoji} *{symbol}* sinyali {label} tetiklendi!\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"⏱ TF: `{tf}` | Fiyat: `${format_price(price)}`\n"
-        f"📋 Sebep: {', '.join(reasons)}\n"
-        f"🔔 Bu bir *uyarıdır*, sinyal değildir. Kendi analizini yap."
+        f"{color} Yön: `{dir_arrow}` | TF: `{tf}`\n"
+        f"📥 Giriş: `${format_price(entry)}`\n"
+        f"🎯 Hedef: `${format_price(hit_price)}` ({pct_str})\n"
+        f"💵 Şu anki fiyat: `${format_price(current_price)}`\n"
+        f"⏱ Geçen süre: `{gecen}`\n"
+        f"{durum}\n"
+        f"🕐 Sinyal zamanı: `{signal['time']} UTC`"
     )
 
 async def send_one(bot, chat_id, text):
@@ -162,43 +99,51 @@ async def send_one(bot, chat_id, text):
     return False
 
 async def main():
-    if not TELEGRAM_TOKEN or not ALERT_CHAT_ID:
-        log.error("TELEGRAM_TOKEN veya ALERT_CHAT_ID eksik!"); return
+    if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
+        log.error("TELEGRAM_TOKEN veya TELEGRAM_CHAT_ID eksik!"); return
 
+    signals = [s for s in load_signals() if not is_closed(s)]
+    log.info(f"Takip edilecek açık sinyal sayısı: {len(signals)}")
+    if not signals:
+        log.info("Takip edilecek açık sinyal yok."); return
+
+    prices = get_all_prices()
     bot = Bot(token=TELEGRAM_TOKEN)
-    state = load_state()
-    now_ts = time.time()
-    changed = False
+    now = utcnow()
+    changes = {}
 
-    for sym in WATCH_SYMBOLS:
-        df = get_klines(sym, TIMEFRAME, 120)
-        if df is None or len(df) < 30: continue
-        price = float(df["close"].iloc[-1])
+    for s in signals:
+        tf = s["timeframe"]
+        if now - parse_ts(s["time"]) > timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6)):
+            changes[s["id"]] = {"status": "expired", "closed_at": ts_str(now)}
+            log.info(f"⌛ {s['symbol']} {tf} süresi doldu, kapatıldı"); continue
 
-        direction, reasons = detect_exhaustion(df)
-        if not direction:
-            res = detect_delta_divergence(df)
-            if res:
-                direction, reason = res
-                reasons = [reason]
+        price = prices.get(s["symbol"]) or get_current_price(s["symbol"])
+        if price is None: continue
 
-        if not direction: continue
+        updates = check_signal(s, price)
+        if not updates: continue
 
-        key = f"{sym}|{direction}"
-        last = state.get(key, 0)
-        if now_ts - last < ALERT_COOLDOWN_MIN * 60:
-            log.info(f"{sym} {direction} uyarısı cooldown'da, atlandı")
-            continue
+        n = dict(s["notified"]); status = s.get("status", "open"); closed_at = None
+        for typ, hit in updates:
+            after = {**n, typ: True}
+            if not await send_one(bot, TELEGRAM_CHAT_ID, format_message(s, typ, hit, price, after)):
+                break
+            n[typ] = True
+            log.info(f"✓ {s['symbol']} {typ} ({tf}) bildirildi")
+            if typ in ("sl", "tp3"):
+                status, closed_at = typ, ts_str(now)
+            else:
+                status = typ
+            await asyncio.sleep(1)
 
-        msg = fmt_alert(sym, direction, reasons, price, TIMEFRAME)
-        if await send_one(bot, ALERT_CHAT_ID, msg):
-            state[key] = now_ts
-            changed = True
-            log.info(f"Uyarı gönderildi: {sym} {direction}")
-        await asyncio.sleep(1.5)
+        if n != s["notified"]:
+            changes[s["id"]] = {"notified": n, "status": status,
+                                **({"closed_at": closed_at} if closed_at else {})}
 
-    if changed:
-        save_state(state)
+    if changes:
+        apply_changes(changes)
+        log.info(f"signals.json güncellendi ({len(changes)} sinyal)")
 
 if __name__ == "__main__":
     asyncio.run(main())
