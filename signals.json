@@ -1,45 +1,5 @@
 [
   {
-    "id": "fd7d792701",
-    "symbol": "MOVR",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.2163,
-    "tp1": 0.25018355358081507,
-    "tp2": 0.28406710716163014,
-    "tp3": 0.3292451786027169,
-    "sl": 0.209811,
-    "time": "2026-12-17 15:01:57",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8ba6e72425",
-    "symbol": "US30",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 48414.41,
-    "tp1": 48898.5541,
-    "tp2": 49382.698200000006,
-    "tp3": 49866.842300000004,
-    "sl": 48213.820578144885,
-    "time": "2026-12-17 15:01:57",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "7d387965df",
     "symbol": "SKDD",
     "direction": "short",
@@ -41330,6 +41290,86 @@
     "tp3": 332.3159210138457,
     "sl": 345.91922369584626,
     "time": "2026-12-22 14:33:01",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f3b1b5ab39",
+    "symbol": "SPX500",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 7294.5,
+    "tp1": 7440.39,
+    "tp2": 7586.28,
+    "tp3": 7732.17,
+    "sl": 7251.043666515659,
+    "time": "2026-12-22 15:01:47",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5b2da02f55",
+    "symbol": "XAU",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 3611.83,
+    "tp1": 3539.5933999999997,
+    "tp2": 3467.3568,
+    "tp3": 3395.1202,
+    "sl": 3640.320195761476,
+    "time": "2026-12-22 15:02:03",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d49b1fa69b",
+    "symbol": "ARB",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 0.10034,
+    "tp1": 0.09616755358661545,
+    "tp2": 0.09199510717323091,
+    "tp3": 0.0864318452887182,
+    "sl": 0.10451244641338454,
+    "time": "2026-12-22 15:02:03",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "49221c97ab",
+    "symbol": "MUU",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 13.66,
+    "tp1": 12.849827537317873,
+    "tp2": 12.039655074635744,
+    "tp3": 10.959425124392908,
+    "sl": 14.343,
+    "time": "2026-12-22 15:02:03",
     "status": "open",
     "closed_at": null,
     "notified": {
