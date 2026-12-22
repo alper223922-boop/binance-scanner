@@ -1,65 +1,5 @@
 [
   {
-    "id": "d42e40b0e1",
-    "symbol": "PEPE",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 3.6347e-06,
-    "tp1": 3.786723609692422e-06,
-    "tp2": 3.938747219384844e-06,
-    "tp3": 4.1414453656414055e-06,
-    "sl": 3.4826763903075782e-06,
-    "time": "2026-12-17 00:01:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "02320536d4",
-    "symbol": "AMDSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 459.36,
-    "tp1": 476.4280487694262,
-    "tp2": 493.4960975388524,
-    "tp3": 516.2534958980873,
-    "sl": 442.29195123057383,
-    "time": "2026-12-17 00:01:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cb1619c7e8",
-    "symbol": "RIVER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.8814,
-    "tp1": 0.9966660971339063,
-    "tp2": 1.1119321942678129,
-    "tp3": 1.265620323779688,
-    "sl": 0.8373299999999999,
-    "time": "2026-12-17 00:01:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "c5466f6d6f",
     "symbol": "TRUMPOFFICIAL",
     "direction": "long",
@@ -36530,6 +36470,86 @@
     "tp3": 0.09741232388998075,
     "sl": 0.10546930283300576,
     "time": "2026-12-21 23:32:35",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9b2a3114c4",
+    "symbol": "CRCLSTOCK",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 46.8,
+    "tp1": 48.3013572716122,
+    "tp2": 49.8027145432244,
+    "tp3": 51.80452423870734,
+    "sl": 45.2986427283878,
+    "time": "2026-12-22 00:01:50",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "72afce053d",
+    "symbol": "DRAM",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 42.11,
+    "tp1": 43.05435916772249,
+    "tp2": 43.998718335444984,
+    "tp3": 45.2578638924083,
+    "sl": 41.16564083227751,
+    "time": "2026-12-22 00:01:50",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "8f85e05f4a",
+    "symbol": "BNB",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 441.9,
+    "tp1": 452.29929629455035,
+    "tp2": 462.69859258910066,
+    "tp3": 476.56432098183444,
+    "sl": 431.5007037054496,
+    "time": "2026-12-22 00:01:50",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "064e9bf17a",
+    "symbol": "AVAX",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 5.728,
+    "tp1": 5.573432432359471,
+    "tp2": 5.418864864718944,
+    "tp3": 5.212774774531573,
+    "sl": 5.882567567640528,
+    "time": "2026-12-22 00:02:00",
     "status": "open",
     "closed_at": null,
     "notified": {
