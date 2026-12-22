@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # ============================================================
 # CONFIG.PY - Tüm ayarlar + signals.json ortak yardımcıları
-# Otomatik temizlik: TP/SL olanlar hemen silinir, 5 günden eskiler silinir.
+# 15m sinyal taraması kaldırıldı; 15m grubu "piyasa uyarıları" için kullanılıyor.
 # ============================================================
 import os
 import json
@@ -24,10 +24,29 @@ MIN_VOLUME_USDT  = float(os.getenv("MIN_VOLUME_USDT", "1000000"))
 # ===== DOSYALAR =====
 SIGNALS_FILE     = os.getenv("SIGNALS_FILE", "signals.json")
 OI_CACHE_FILE    = os.getenv("OI_CACHE_FILE", "oi_cache.json")
-SIGNAL_KEEP_DAYS = 5          # 5 günden eski sinyaller otomatik silinir
+ALERT_STATE_FILE = os.getenv("ALERT_STATE_FILE", "alerts_state.json")
+SIGNAL_KEEP_DAYS = 5
 
-# ===== TEKRAR ENGELLEME =====
-# Sinyal TP3 veya SL olana kadar (veya TTL dolana kadar) aynı coin+yön+TF için yeni sinyal gönderilmez.
+# ===== UYARI GRUBU (15m grubu artık uyarı grubu) =====
+ALERT_CHAT_ID      = os.getenv("ALERT_CHAT_ID", "")
+ALERT_COOLDOWN_MIN = int(os.getenv("ALERT_COOLDOWN_MIN", "120"))  # aynı coin+yön için tekrar uyarı bekleme (dk)
+
+# ===== EXHAUSTION / DÖNÜŞ UYARILARI =====
+EXHAUSTION = {
+    "rsi_overbought": 78,
+    "rsi_oversold": 22,
+    "vol_spike_mult": 2.5,      # hacim / SMA20
+    "wick_ratio": 0.60,         # fitil / toplam mum boyu
+    "min_confirmations": 2,     # en az kaç koşul birlikte
+}
+
+# ===== DELTA / HACİM DENGESİ =====
+DELTA = {
+    "lookback": 3,
+    "min_delta_pct": 0.15,
+}
+
+# ===== SİNYAL TEKRAR ENGELLEME =====
 SIGNAL_TTL_HOURS = {"Min15": 1, "Min60": 2, "Hour4": 6}
 COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 0, "Min60": 0, "Hour4": 0}
 
@@ -124,11 +143,6 @@ class FileLock:
             except OSError: pass
 
 def cleanup_signals(data, now=None):
-    """Otomatik temizlik:
-      - TP/SL olmuş (sl, tp3, expired) sinyalleri HEMEN sil
-      - 5 günden eski olanları (durumu ne olursa olsun) sil
-      - Geriye kalanları (açık ve 5 günden yeni) tut
-    """
     now = now or utcnow()
     cleaned = []
     for s in data:
@@ -138,16 +152,10 @@ def cleanup_signals(data, now=None):
         except Exception:
             continue
         age_days = (now - t).total_seconds() / 86400.0
-
-        # 1) TP/SL olmuş → hemen sil
         if status in ("sl", "tp3", "expired"):
             continue
-
-        # 2) 5 günden eski → sil
         if age_days > SIGNAL_KEEP_DAYS:
             continue
-
-        # 3) Geriye kalan: açık ve 5 günden yeni → tut
         cleaned.append(s)
     return cleaned
 
