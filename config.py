@@ -30,7 +30,8 @@ SIGNAL_KEEP_DAYS = 5
 # ===== UYARI GRUBU (15m grubu artık uyarı grubu) =====
 ALERT_CHAT_ID      = os.getenv("ALERT_CHAT_ID", "")
 ALERT_COOLDOWN_MIN = int(os.getenv("ALERT_COOLDOWN_MIN", "120"))  # aynı coin+yön için tekrar uyarı bekleme (dk)
-
+ALERT_MIN_VOLUME_USDT = float(os.getenv("ALERT_MIN_VOLUME_USDT", "2000000"))  # 2M$ altı coinleri uyarıda tarama
+ALERT_MAX_SYMBOLS     = int(os.getenv("ALERT_MAX_SYMBOLS", "200"))            # En fazla kaç coin taranacak (hacme göre)
 # ===== EXHAUSTION / DÖNÜŞ UYARILARI =====
 EXHAUSTION = {
     "rsi_overbought": 78,
