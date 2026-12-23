@@ -1,25 +1,5 @@
 [
   {
-    "id": "635d36ca97",
-    "symbol": "CRCLSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 42.66,
-    "tp1": 40.906536223074255,
-    "tp2": 39.15307244614852,
-    "tp3": 36.81512074358087,
-    "sl": 44.41346377692574,
-    "time": "2026-12-18 06:01:37",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "11a1f8857d",
     "symbol": "BTW",
     "direction": "long",
@@ -44890,6 +44870,86 @@
     "tp3": 117.1653304233541,
     "sl": 127.79240087299378,
     "time": "2026-12-23 05:32:43",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f19eb62324",
+    "symbol": "ETH",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 1521.24,
+    "tp1": 1582.6646227166932,
+    "tp2": 1644.0892454333864,
+    "tp3": 1725.9887423889772,
+    "sl": 1459.8153772833068,
+    "time": "2026-12-23 06:01:52",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4754d23d23",
+    "symbol": "DOGE",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.04937,
+    "tp1": 0.05142907088111993,
+    "tp2": 0.05348814176223986,
+    "tp3": 0.056233569603733095,
+    "sl": 0.04731092911888007,
+    "time": "2026-12-23 06:01:52",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "22b079c4df",
+    "symbol": "UNI",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 4.226,
+    "tp1": 4.421459573075996,
+    "tp2": 4.616919146151992,
+    "tp3": 4.877531910253321,
+    "sl": 4.030540426924004,
+    "time": "2026-12-23 06:01:52",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "e15fd52339",
+    "symbol": "SPY",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 728.01,
+    "tp1": 742.5702,
+    "tp2": 757.1304,
+    "tp3": 771.6906,
+    "sl": 723.4394634201777,
+    "time": "2026-12-23 06:01:52",
     "status": "open",
     "closed_at": null,
     "notified": {
