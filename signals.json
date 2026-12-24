@@ -1,365 +1,5 @@
 [
   {
-    "id": "e07ee4c029",
-    "symbol": "MUSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 807.41,
-    "tp1": 835.2511858159795,
-    "tp2": 863.092371631959,
-    "tp3": 900.2139527199317,
-    "sl": 779.5688141840204,
-    "time": "2026-12-19 18:03:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "de27696f87",
-    "symbol": "HYPE",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 65.668,
-    "tp1": 68.10149848460276,
-    "tp2": 70.5349969692055,
-    "tp3": 73.77966161534249,
-    "sl": 63.23450151539726,
-    "time": "2026-12-19 18:03:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a8b52cea49",
-    "symbol": "ZEC",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 668.7,
-    "tp1": 635.2931003269235,
-    "tp2": 601.8862006538469,
-    "tp3": 557.3436677564115,
-    "sl": 702.1068996730766,
-    "time": "2026-12-19 18:03:39",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0c43423021",
-    "symbol": "SILVER",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 42.96,
-    "tp1": 42.1008,
-    "tp2": 41.2416,
-    "tp3": 40.382400000000004,
-    "sl": 43.6658186663622,
-    "time": "2026-12-19 18:03:39",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f5571e69b9",
-    "symbol": "NEAR",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 2.352,
-    "tp1": 2.25343336158154,
-    "tp2": 2.1548667231630807,
-    "tp3": 2.0234445386051343,
-    "sl": 2.4505666384184597,
-    "time": "2026-12-19 18:03:39",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ac7b58612d",
-    "symbol": "INJ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 5.061,
-    "tp1": 5.136788448493108,
-    "tp2": 5.2125768969862145,
-    "tp3": 5.313628161643692,
-    "sl": 4.985211551506892,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a1b9aee606",
-    "symbol": "USELESS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1085,
-    "tp1": 0.11284252774492504,
-    "tp2": 0.11718505548985007,
-    "tp3": 0.12297509248308344,
-    "sl": 0.105245,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "df865e8c1a",
-    "symbol": "ICP",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.524,
-    "tp1": 1.5495068483482797,
-    "tp2": 1.5750136966965593,
-    "tp3": 1.6090228278275989,
-    "sl": 1.4984931516517204,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ffc892e6cd",
-    "symbol": "VIRTUAL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.3196,
-    "tp1": 0.32993156941499535,
-    "tp2": 0.3402631388299907,
-    "tp3": 0.35403856471665124,
-    "sl": 0.310012,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f9b3d17ac8",
-    "symbol": "VET",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.00447,
-    "tp1": 0.0045717715393496115,
-    "tp2": 0.004673543078699223,
-    "tp3": 0.004809238464498704,
-    "sl": 0.0043682284606503885,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5baa16e091",
-    "symbol": "UKOIL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 88.29,
-    "tp1": 89.17290000000001,
-    "tp2": 90.0558,
-    "tp3": 90.93870000000001,
-    "sl": 88.02771337981763,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "466adda0e0",
-    "symbol": "AKE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0006009,
-    "tp1": 0.0006273078219138816,
-    "tp2": 0.0006537156438277632,
-    "tp3": 0.000688926073046272,
-    "sl": 0.000582873,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "04c76d204d",
-    "symbol": "PONS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1483,
-    "tp1": 0.15462749695804787,
-    "tp2": 0.16095499391609575,
-    "tp3": 0.16939165652682622,
-    "sl": 0.14385099999999998,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "767d968512",
-    "symbol": "ICNT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.5055,
-    "tp1": 0.5258229150528249,
-    "tp2": 0.5461458301056497,
-    "tp3": 0.5732430501760829,
-    "sl": 0.49033499999999997,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "758d4de2e9",
-    "symbol": "EDEN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.07828,
-    "tp1": 0.08459655229047842,
-    "tp2": 0.09091310458095685,
-    "tp3": 0.09933517430159475,
-    "sl": 0.0759316,
-    "time": "2026-12-19 18:32:02",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "065f0c708d",
-    "symbol": "LISTA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.10041,
-    "tp1": 0.09016379615654463,
-    "tp2": 0.07991759231308924,
-    "tp3": 0.06625598718848208,
-    "sl": 0.1034223,
-    "time": "2026-12-19 18:32:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b84861163d",
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.4178,
-    "tp1": 3.28005131060447,
-    "tp2": 3.1423026212089398,
-    "tp3": 2.9586377020148995,
-    "sl": 3.520334,
-    "time": "2026-12-19 18:32:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1bb8cc9703",
-    "symbol": "TAKE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.05008,
-    "tp1": 0.04716279019191824,
-    "tp2": 0.04424558038383649,
-    "tp3": 0.04035596730639415,
-    "sl": 0.0515824,
-    "time": "2026-12-19 18:32:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "5f463f13a7",
     "symbol": "SOXL",
     "direction": "long",
@@ -52350,6 +51990,346 @@
     "tp3": 76.96755577292492,
     "sl": 90.60773326812252,
     "time": "2026-12-24 18:02:18",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f860fe0481",
+    "symbol": "1000BONK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.001965,
+    "tp1": 0.0019932908422567877,
+    "tp2": 0.0020215816845135753,
+    "tp3": 0.002059302807522626,
+    "sl": 0.0019367091577432126,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b0ef6f6117",
+    "symbol": "ALGO",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.11205,
+    "tp1": 0.11470448201108538,
+    "tp2": 0.11735896402217075,
+    "tp3": 0.1208982733702846,
+    "sl": 0.10939551798891461,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "00fba45b03",
+    "symbol": "XLM",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.11898,
+    "tp1": 0.1205415026740729,
+    "tp2": 0.1221030053481458,
+    "tp3": 0.12418500891357634,
+    "sl": 0.1174184973259271,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "42ba5e8771",
+    "symbol": "MSTU",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 5.432,
+    "tp1": 5.649359007845813,
+    "tp2": 5.866718015691627,
+    "tp3": 6.156530026152711,
+    "sl": 5.26904,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "a4dbc84cad",
+    "symbol": "SPX",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.2629,
+    "tp1": 0.2682716131424934,
+    "tp2": 0.27364322628498683,
+    "tp3": 0.2808053771416447,
+    "sl": 0.2575283868575066,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "115fe854ef",
+    "symbol": "MSFTSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 464.73,
+    "tp1": 469.3773,
+    "tp2": 474.0246,
+    "tp3": 478.6719,
+    "sl": 462.63614505963733,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "8b07cc6415",
+    "symbol": "BIRB",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1046,
+    "tp1": 0.1114114334279087,
+    "tp2": 0.1182228668558174,
+    "tp3": 0.12730477809302898,
+    "sl": 0.101462,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "094a5a9446",
+    "symbol": "HBAR",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.04774,
+    "tp1": 0.04849901151510785,
+    "tp2": 0.0492580230302157,
+    "tp3": 0.05027003838369283,
+    "sl": 0.04698098848489215,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "512b3d267a",
+    "symbol": "GALA",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.000964,
+    "tp1": 0.0009866018441677912,
+    "tp2": 0.0010092036883355823,
+    "tp3": 0.001039339480559304,
+    "sl": 0.0009413981558322089,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "f82cf61d56",
+    "symbol": "XRP",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.8072,
+    "tp1": 0.8195854340431536,
+    "tp2": 0.8319708680863074,
+    "tp3": 0.8484847801438457,
+    "sl": 0.7948145659568464,
+    "time": "2026-12-24 18:32:13",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "92788ef4ee",
+    "symbol": "USOIL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 80.82,
+    "tp1": 80.0118,
+    "tp2": 79.2036,
+    "tp3": 78.3954,
+    "sl": 81.48708335847765,
+    "time": "2026-12-24 18:32:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4d1b941c17",
+    "symbol": "SKYAI",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.08127,
+    "tp1": 0.06681254894923716,
+    "tp2": 0.05235509789847434,
+    "tp3": 0.03307849649745723,
+    "sl": 0.0837081,
+    "time": "2026-12-24 18:32:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4b8005329c",
+    "symbol": "UKOIL",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 88.11,
+    "tp1": 87.2289,
+    "tp2": 86.3478,
+    "tp3": 85.4667,
+    "sl": 88.77631859442154,
+    "time": "2026-12-24 18:32:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "ef17e8bf4a",
+    "symbol": "BTW",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.9457,
+    "tp1": 0.831483310447767,
+    "tp2": 0.7172666208955341,
+    "tp3": 0.5649777014925568,
+    "sl": 0.974071,
+    "time": "2026-12-24 18:32:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "83f5418da8",
+    "symbol": "MUSTOCK",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 758.34,
+    "tp1": 748.1968379502297,
+    "tp2": 738.0536759004594,
+    "tp3": 724.5294598340989,
+    "sl": 768.4831620497704,
+    "time": "2026-12-24 18:32:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "b990102b6c",
+    "symbol": "BLESS",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.009014,
+    "tp1": 0.008863785103292502,
+    "tp2": 0.008713570206585005,
+    "tp3": 0.008513283677641675,
+    "sl": 0.009164214896707497,
+    "time": "2026-12-24 18:32:40",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "e94a0fc36f",
+    "symbol": "NGAS",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 3.129,
+    "tp1": 3.0875257879409164,
+    "tp2": 3.0460515758818327,
+    "tp3": 2.990752626469721,
+    "sl": 3.1704742120590836,
+    "time": "2026-12-24 18:32:40",
     "status": "open",
     "closed_at": null,
     "notified": {
