@@ -1,25 +1,5 @@
 [
   {
-    "id": "836ddbae1c",
-    "symbol": "O",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.4096,
-    "tp1": 0.2552204935000281,
-    "tp2": 0.10084098700005623,
-    "tp3": -0.10499835499990623,
-    "sl": 0.43008,
-    "time": "2026-12-20 16:45:04",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "a8d9a7d344",
     "symbol": "MSTRSTOCK",
     "direction": "long",
@@ -59010,6 +58990,26 @@
     "tp3": 0.2143405451405464,
     "sl": 0.27954199999999996,
     "time": "2026-12-25 16:32:15",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "2a5a1e17a1",
+    "symbol": "SKHYNIXSTOCK",
+    "direction": "short",
+    "timeframe": "Hour4",
+    "entry": 869.88,
+    "tp1": 849.6046295871123,
+    "tp2": 829.3292591742246,
+    "tp3": 802.2954319570409,
+    "sl": 890.1553704128877,
+    "time": "2026-12-25 17:00:50",
     "status": "open",
     "closed_at": null,
     "notified": {
