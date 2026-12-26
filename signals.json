@@ -1,25 +1,5 @@
 [
   {
-    "id": "ada64a1a02",
-    "symbol": "INTCSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 59.17,
-    "tp1": 60.3534,
-    "tp2": 61.5368,
-    "tp3": 62.952251801076414,
-    "sl": 58.03532445967708,
-    "time": "2026-12-21 11:01:38",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "bc4a001770",
     "symbol": "ZHIPUSTOCK",
     "direction": "long",
@@ -63130,6 +63110,46 @@
     "tp3": 733.8826,
     "sl": 759.2297309941449,
     "time": "2026-12-26 10:32:51",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "9daf9c6309",
+    "symbol": "PUMPFUN",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 0.003115,
+    "tp1": 0.003270084922671552,
+    "tp2": 0.0034251698453431033,
+    "tp3": 0.0036319497422385057,
+    "sl": 0.0029599150773284484,
+    "time": "2026-12-26 11:01:41",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "32eae2bd53",
+    "symbol": "LTC",
+    "direction": "long",
+    "timeframe": "Hour4",
+    "entry": 42.11,
+    "tp1": 43.30471582449802,
+    "tp2": 44.49943164899603,
+    "tp3": 46.09238608166005,
+    "sl": 40.91528417550198,
+    "time": "2026-12-26 11:01:41",
     "status": "open",
     "closed_at": null,
     "notified": {
