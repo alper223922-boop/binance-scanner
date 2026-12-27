@@ -49,6 +49,8 @@ DELTA = {
 
 # ===== SİNYAL TEKRAR ENGELLEME =====
 SIGNAL_TTL_HOURS = {"Min15": 1, "Min60": 2, "Hour4": 6}
+# Tracker bir sinyali kaç saat takip eder (tekrar engelleme süresinden ayrı)
+TRACK_HOURS = {"Min15": 12, "Min60": 48, "Hour4": 120}
 COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 0, "Min60": 0, "Hour4": 0}
 
 # ===== GENEL TARAMA AYARLARI =====
@@ -194,7 +196,7 @@ def blocks_new_signal(s, now=None):
         bekle = timedelta(minutes=COOLDOWN_AFTER_CLOSE_MIN.get(tf, 0))
         kapanis = parse_ts(s.get("closed_at") or s["time"])
         return now - kapanis < bekle
-    return now - parse_ts(s["time"]) < timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6))
+    return now - parse_ts(s["time"]) < timedelta(hours=TRACK_HOURS.get(tf, 48))
 
 def is_blocked(signals, symbol, direction, tf, now=None):
     return any(
