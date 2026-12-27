@@ -31,7 +31,7 @@ SIGNAL_KEEP_DAYS = 5
 ALERT_CHAT_ID      = os.getenv("ALERT_CHAT_ID", "")
 ALERT_COOLDOWN_MIN = int(os.getenv("ALERT_COOLDOWN_MIN", "120"))  # aynı coin+yön için tekrar uyarı bekleme (dk)
 ALERT_MIN_VOLUME_USDT = float(os.getenv("ALERT_MIN_VOLUME_USDT", "2000000"))  # 2M$ altı coinleri uyarıda tarama
-ALERT_MAX_SYMBOLS     = int(os.getenv("ALERT_MAX_SYMBOLS", "200"))            # En fazla kaç coin taranacak (hacme göre)
+ALERT_MAX_SYMBOLS     = int(os.getenv("ALERT_MAX_SYMBOLS", "600"))            # En fazla kaç coin taranacak (hacme göre)
 # ===== EXHAUSTION / DÖNÜŞ UYARILARI =====
 EXHAUSTION = {
     "rsi_overbought": 78,
@@ -50,7 +50,7 @@ DELTA = {
 # ===== SİNYAL TEKRAR ENGELLEME =====
 SIGNAL_TTL_HOURS = {"Min15": 1, "Min60": 2, "Hour4": 6}
 # Tracker bir sinyali kaç saat takip eder (tekrar engelleme süresinden ayrı)
-TRACK_HOURS = {"Min15": 12, "Min60": 48, "Hour4": 120}
+TRACK_HOURS = {"Min15": 6, "Min60": 12, "Hour4": 24}
 COOLDOWN_AFTER_CLOSE_MIN = {"Min15": 0, "Min60": 0, "Hour4": 0}
 
 # ===== GENEL TARAMA AYARLARI =====
