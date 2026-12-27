@@ -13,6 +13,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: OI cache
+        uses: actions/cache@v4
+        with:
+          path: oi_cache.json
+          key: oi-1h-${{ github.run_id }}
+          restore-keys: oi-1h-
+
       - name: Python kur
         uses: actions/setup-python@v5
         with:
@@ -34,7 +41,4 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add signals.json || true
-          git diff --staged --quiet || git commit -m "scanner: yeni sinyaller kaydedildi"
-          git pull --rebase origin main || true
-          git push || true
+          python save_state.py signals.json
