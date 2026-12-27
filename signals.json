@@ -1,265 +1,5 @@
 [
   {
-    "id": "9d04e72b86",
-    "symbol": "SPY",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 729.98,
-    "tp1": 744.5796,
-    "tp2": 759.1792,
-    "tp3": 773.7788,
-    "sl": 725.794993988984,
-    "time": "2026-12-22 10:01:40",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "feb41eff1a",
-    "symbol": "SUI",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.5565,
-    "tp1": 0.5368669599188588,
-    "tp2": 0.5172339198377176,
-    "tp3": 0.4910565330628627,
-    "sl": 0.5761330400811412,
-    "time": "2026-12-22 10:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "41aa4afdc8",
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 124.23,
-    "tp1": 121.7454,
-    "tp2": 119.2608,
-    "tp3": 116.6898668281861,
-    "sl": 126.49203995154417,
-    "time": "2026-12-22 10:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d47e3b96d0",
-    "symbol": "SKHYNIXSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 879.07,
-    "tp1": 853.1534469377997,
-    "tp2": 827.2368938755992,
-    "tp3": 792.6814897926654,
-    "sl": 904.9865530622004,
-    "time": "2026-12-22 10:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f968c55bd3",
-    "symbol": "ALGO",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.10035,
-    "tp1": 0.09468003048435514,
-    "tp2": 0.08901006096871027,
-    "tp3": 0.08145010161451711,
-    "sl": 0.10536749999999999,
-    "time": "2026-12-22 10:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "dcaa3e8c50",
-    "symbol": "POWER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.15011,
-    "tp1": 0.1615183958259595,
-    "tp2": 0.17292679165191902,
-    "tp3": 0.1881379860865317,
-    "sl": 0.1456067,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9637f36ddb",
-    "symbol": "NGAS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 3.224,
-    "tp1": 3.260730603537627,
-    "tp2": 3.2974612070752545,
-    "tp3": 3.346435345125424,
-    "sl": 3.1872693964623733,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e5188983d8",
-    "symbol": "SOXS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 37.41,
-    "tp1": 38.490372447980505,
-    "tp2": 39.570744895961006,
-    "tp3": 41.01124149326835,
-    "sl": 36.32962755201949,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "70f4a7f694",
-    "symbol": "OPENAI",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1435.9,
-    "tp1": 1453.833206608815,
-    "tp2": 1471.7664132176303,
-    "tp3": 1495.677355362717,
-    "sl": 1417.966793391185,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "debfa1ccd3",
-    "symbol": "USDC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.00039,
-    "tp1": 1.0103939,
-    "tp2": 1.0203977999999998,
-    "tp3": 1.0304016999999999,
-    "sl": 1.0003332259584372,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "233007c1a8",
-    "symbol": "LONGXIA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.01044,
-    "tp1": 0.011197162508732109,
-    "tp2": 0.01195432501746422,
-    "tp3": 0.012963875029107032,
-    "sl": 0.0101268,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "182709104d",
-    "symbol": "US30",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 49841.54,
-    "tp1": 50339.9554,
-    "tp2": 50838.370800000004,
-    "tp3": 51336.7862,
-    "sl": 49732.77761625727,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4a9e6a577e",
-    "symbol": "ASTSSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 31.86,
-    "tp1": 32.677607948298885,
-    "tp2": 33.49521589659777,
-    "tp3": 34.58535982766295,
-    "sl": 31.042392051701114,
-    "time": "2026-12-22 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "9c5c15f25e",
     "symbol": "TESLA",
     "direction": "short",
@@ -63190,6 +62930,186 @@
     "tp3": 308.69320000000005,
     "sl": 289.2725157455026,
     "time": "2026-12-27 10:01:29",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "77d10acc7c",
+    "symbol": "STRK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.06344,
+    "tp1": 0.06595801722925017,
+    "tp2": 0.06847603445850035,
+    "tp3": 0.07183339076416725,
+    "sl": 0.061536799999999996,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "0d811f3d15",
+    "symbol": "NVIDIA",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 141.94,
+    "tp1": 143.3594,
+    "tp2": 144.7788,
+    "tp3": 146.19819999999999,
+    "sl": 141.52912987056055,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d3c9b52ede",
+    "symbol": "ANTHROPIC",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 157.74,
+    "tp1": 159.31740000000002,
+    "tp2": 160.8948,
+    "tp3": 162.47220000000002,
+    "sl": 157.21589225446056,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "d396262531",
+    "symbol": "SKYAI",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 0.1163,
+    "tp1": 0.12419651653263636,
+    "tp2": 0.1320930330652727,
+    "tp3": 0.1426217217754545,
+    "sl": 0.112811,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "1af5b407ac",
+    "symbol": "CRCLSTOCK",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 48.33,
+    "tp1": 48.8133,
+    "tp2": 49.2966,
+    "tp3": 49.7799,
+    "sl": 47.99085960246884,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "de0f37e576",
+    "symbol": "ETH",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 1594.8,
+    "tp1": 1610.748,
+    "tp2": 1626.696,
+    "tp3": 1642.958722567108,
+    "sl": 1580.3523832298674,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "5d4b877c7c",
+    "symbol": "SPY",
+    "direction": "long",
+    "timeframe": "Min60",
+    "entry": 739.37,
+    "tp1": 746.7637,
+    "tp2": 754.1574,
+    "tp3": 761.5511,
+    "sl": 739.1024468298083,
+    "time": "2026-12-27 10:32:02",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "4a80080a58",
+    "symbol": "HYPE",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 69.149,
+    "tp1": 68.45751,
+    "tp2": 67.76602,
+    "tp3": 67.04175965435061,
+    "sl": 69.78117210369481,
+    "time": "2026-12-27 10:32:16",
+    "status": "open",
+    "closed_at": null,
+    "notified": {
+      "tp1": false,
+      "tp2": false,
+      "tp3": false,
+      "sl": false
+    }
+  },
+  {
+    "id": "7f88d5fdc6",
+    "symbol": "BTW",
+    "direction": "short",
+    "timeframe": "Min60",
+    "entry": 0.6984,
+    "tp1": 0.6461251372375312,
+    "tp2": 0.5938502744750622,
+    "tp3": 0.524150457458437,
+    "sl": 0.719352,
+    "time": "2026-12-27 10:32:16",
     "status": "open",
     "closed_at": null,
     "notified": {
