@@ -340,26 +340,6 @@
     }
   },
   {
-    "id": "5a31644b85",
-    "symbol": "ID",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02061,
-    "tp1": 0.02144920437804625,
-    "tp2": 0.022288408756092504,
-    "tp3": 0.023407347926820837,
-    "sl": 0.0199917,
-    "time": "2026-12-27 15:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "8fe5389126",
     "symbol": "NVIDIA",
     "direction": "long",
@@ -1974,46 +1954,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ce1c695bfe",
-    "symbol": "KAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02427,
-    "tp1": 0.02389340758258781,
-    "tp2": 0.02351681516517562,
-    "tp3": 0.023014691941959365,
-    "sl": 0.02464659241741219,
-    "time": "2026-12-27 21:18:06",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "bc833a127b",
-    "symbol": "SNDKSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 88.48,
-    "tp1": 89.3648,
-    "tp2": 90.2496,
-    "tp3": 91.1344,
-    "sl": 87.77216,
-    "time": "2026-12-27 21:31:44",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
