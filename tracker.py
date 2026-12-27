@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 import asyncio
 import logging
+import os
 from datetime import timedelta
 import requests
 from telegram import Bot
@@ -8,7 +9,7 @@ from telegram.constants import ParseMode
 from telegram.error import RetryAfter, TelegramError
 
 from config import (
-    TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, SIGNAL_TTL_HOURS,
+    TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, TRACK_HOURS,
     load_signals, apply_changes, is_closed, utcnow, ts_str, parse_ts, format_price,
 )
 
@@ -17,6 +18,14 @@ HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger(__name__)
+
+CHAT_IDS = {"Min15": os.getenv("CHAT_ID_15M", ""), "Min60": os.getenv("CHAT_ID_1H", ""),
+            "Hour4": os.getenv("CHAT_ID_4H", "")}
+
+ALERT_CHAT_ID = os.getenv("ALERT_CHAT_ID", "")
+
+def chat_for(tf):
+    return CHAT_IDS.get(tf) or TELEGRAM_CHAT_ID
 
 def get_all_prices():
     try:
@@ -43,9 +52,8 @@ def check_signal(signal, price):
     reached = (lambda lvl: price >= lvl) if d == "long" else (lambda lvl: price <= lvl)
     for k in ("tp1", "tp2", "tp3"):
         if not n.get(k) and reached(signal[k]): ups.append((k, signal[k]))
-    tp_hit = bool(ups) or any(n.get(k) for k in ("tp1", "tp2", "tp3"))
     sl_hit = price <= signal["sl"] if d == "long" else price >= signal["sl"]
-    if not n.get("sl") and sl_hit and not tp_hit: ups.append(("sl", signal["sl"]))
+    if not n.get("sl") and sl_hit: ups.append(("sl", signal["sl"]))
     return ups
 
 def fmt_duration(td):
@@ -99,7 +107,7 @@ async def send_one(bot, chat_id, text):
     return False
 
 async def main():
-    if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
+    if not TELEGRAM_TOKEN or not (TELEGRAM_CHAT_ID or any(CHAT_IDS.values())):
         log.error("TELEGRAM_TOKEN veya TELEGRAM_CHAT_ID eksik!"); return
 
     signals = [s for s in load_signals() if not is_closed(s)]
@@ -114,7 +122,7 @@ async def main():
 
     for s in signals:
         tf = s["timeframe"]
-        if now - parse_ts(s["time"]) > timedelta(hours=SIGNAL_TTL_HOURS.get(tf, 6)):
+        if now - parse_ts(s["time"]) > timedelta(hours=TRACK_HOURS.get(tf, 48)):
             changes[s["id"]] = {"status": "expired", "closed_at": ts_str(now)}
             log.info(f"⌛ {s['symbol']} {tf} süresi doldu, kapatıldı"); continue
 
@@ -127,8 +135,10 @@ async def main():
         n = dict(s["notified"]); status = s.get("status", "open"); closed_at = None
         for typ, hit in updates:
             after = {**n, typ: True}
-            if not await send_one(bot, TELEGRAM_CHAT_ID, format_message(s, typ, hit, price, after)):
+            if not await send_one(bot, chat_for(tf), format_message(s, typ, hit, price, after)):
                 break
+            if ALERT_CHAT_ID and ALERT_CHAT_ID != chat_for(tf):
+                await send_one(bot, ALERT_CHAT_ID, format_message(s, typ, hit, price, after))
             n[typ] = True
             log.info(f"✓ {s['symbol']} {typ} ({tf}) bildirildi")
             if typ in ("sl", "tp3"):
