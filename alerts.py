@@ -203,8 +203,9 @@ async def main():
 
     for sym, _ in liquid:
         df = get_klines(sym, TIMEFRAME, 120)
-        if df is None or len(df) < 30: continue
+        if df is None or len(df) < 31: continue
         price = float(df["close"].iloc[-1])
+        df = df.iloc[:-1]  # oluşmakta olan mumu analiz dışı bırak
 
         direction, reasons = detect_exhaustion(df)
         if not direction:
