@@ -720,26 +720,6 @@
     }
   },
   {
-    "id": "f1241aa779",
-    "symbol": "LTC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 42.7,
-    "tp1": 43.14039654466447,
-    "tp2": 43.58079308932894,
-    "tp3": 44.167988482214895,
-    "sl": 42.25960345533554,
-    "time": "2026-12-27 15:34:29",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "1d853971fc",
     "symbol": "SPCXSTOCK",
     "direction": "long",
@@ -1410,10 +1390,10 @@
     "tp3": 0.44734090578087277,
     "sl": 0.49889772826573814,
     "time": "2026-12-27 16:08:58",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1900,26 +1880,6 @@
     }
   },
   {
-    "id": "cfa3134e78",
-    "symbol": "ENA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.13261,
-    "tp1": 0.13508564347217378,
-    "tp2": 0.13756128694434755,
-    "tp3": 0.14086214490724594,
-    "sl": 0.13013435652782623,
-    "time": "2026-12-27 18:02:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "879dbbac70",
     "symbol": "SKHYSTOCK",
     "direction": "long",
@@ -2249,26 +2209,6 @@
     "tp2": 82.7016,
     "tp3": 83.5124,
     "sl": 80.43136,
-    "time": "2026-12-27 19:01:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "3763dc8857",
-    "symbol": "JUP",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1993,
-    "tp1": 0.20206360328102257,
-    "tp2": 0.20482720656204514,
-    "tp3": 0.2085120109367419,
-    "sl": 0.19653639671897744,
     "time": "2026-12-27 19:01:50",
     "status": "open",
     "closed_at": null,
