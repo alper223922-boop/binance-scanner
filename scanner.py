@@ -10,7 +10,6 @@ import uuid
 import numpy as np
 import pandas as pd
 import requests
-from datetime import timedelta
 from telegram import Bot
 from telegram.constants import ParseMode
 
@@ -19,7 +18,7 @@ from config import (
     CLOSED_CANDLES_ONLY, TREND_FILTER, MIN_SCORE, MIN_DIRECTION_SIGNALS, SCORE_RULES,
     TP_SL, TP_SL_PCT, INDICATOR_WEIGHTS, TF_SECONDS, get_tf_params, format_price,
     ADX_STRONG, FUNDING_EXTREME, OI_MIN_CHANGE_PCT, VWAP_NEUTRAL_PCT, VPVR_NEUTRAL_PCT,
-    load_signals, append_signals, utcnow, ts_str, parse_ts, SIGNAL_TTL_HOURS,
+    load_signals, append_signals, utcnow, ts_str, is_blocked,
 )
 
 MEXC_BASE = "https://contract.mexc.com"
@@ -456,10 +455,11 @@ def analyze(symbol, df, ticker):
         sig_smc(fvg_bull, fvg_bear, ob_bull, ob_bear))
 
     min_sig, min_score = SCORE_RULES.get(TIMEFRAME, (MIN_DIRECTION_SIGNALS, MIN_SCORE))
-    if l_count >= min_sig and w_score >= min_score: direction = "long"
-    elif s_count >= min_sig and w_score <= -min_score: direction = "short"
+    # Yön trendden gelir; eşiği geçemeyenler listeyi 10'a tamamlamak için yedek kalır
+    if trend == "long" and w_score > 0: direction, count = "long", l_count
+    elif trend == "short" and w_score < 0: direction, count = "short", s_count
     else: return None
-    if direction != trend: return None
+    strong = count >= min_sig and abs(w_score) >= min_score
 
     pc_cfg = TP_SL_PCT.get(TIMEFRAME, TP_SL_PCT["Min60"])
     def make_levels(d):
@@ -476,17 +476,14 @@ def analyze(symbol, df, ticker):
     try:
         pc = float(ticker.get("riseFallRate", 0)) * 100
         v24 = float(ticker.get("amount24", ticker.get("volume24", 0)))
-        v24h = float(ticker.get("volume24", 0))
-        v24h_prev = v24h / (1 + abs(pc) / 100 + 0.001)
-        vol_change = ((v24h - v24h_prev) / (v24h_prev + 1)) * 100
-    except Exception: pc = 0; v24 = 0; vol_change = 0
+    except Exception: pc = 0; v24 = 0
 
     return {
-        "symbol": symbol.replace("_USDT", ""), "price": price, "direction": direction, "trend": trend,
+        "symbol": symbol.replace("_USDT", ""), "price": price, "direction": direction, "trend": trend, "strong": strong,
         "weighted_score": w_score, "long_count": l_count, "short_count": s_count, "indicators": ind,
         "tp1_long": tp1_l, "tp2_long": tp2_l, "tp3_long": tp3_l, "sl_long": sl_l,
         "tp1_short": tp1_s, "tp2_short": tp2_s, "tp3_short": tp3_s, "sl_short": sl_s,
-        "price_change_24h": pc, "volume_24h": v24, "vol_change_24h": vol_change,
+        "price_change_24h": pc, "volume_24h": v24,
     }
 
 def fmt_vol(v):
@@ -499,7 +496,7 @@ def fmt_pct(val, ref):
     return f"{format_price(val)} ({(val - ref) / ref * 100:+.2f}%)"
 
 def fmt_coin_msg(r, direction, rank, total):
-    price = r["price"]; pc = r["price_change_24h"]; vc = r.get("vol_change_24h", 0); ind = r["indicators"]
+    price = r["price"]; pc = r["price_change_24h"]; ind = r["indicators"]
     if direction == "long":
         arrow = "🚀 LONG"; tp1, tp2, tp3, sl = r["tp1_long"], r["tp2_long"], r["tp3_long"], r["sl_long"]
         cnt = r["long_count"]; color = "🟢"
@@ -515,7 +512,8 @@ def fmt_coin_msg(r, direction, rank, total):
         f"#{rank}/{total} | TF: `{TIMEFRAME}` | Trend: `{r['trend'].upper()}`\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"💵 Fiyat: `${format_price(price)}`\n"
-        f"📊 24h: {'📈' if pc >= 0 else '📉'} {pc:+.2f}% | Vol: {fmt_vol(r['volume_24h'])} ({'📈' if vc >= 0 else '📉'} {vc:+.1f}%)\n"
+        f"📊 24h: {'📈' if pc >= 0 else '📉'} {pc:+.2f}% | Vol: {fmt_vol(r['volume_24h'])}\n"
+        + ("" if r["strong"] else "⚠️ *Zayıf sinyal* (ana eşiğin altında)\n") +
         f"📐 Ağırlıklı Skor: `{r['weighted_score']:+.1f}` ({cnt} net sinyal)\n\n"
         f"🎯 *TP1:* `${fmt_pct(tp1, price)}`\n"
         f"🎯 *TP2:* `${fmt_pct(tp2, price)}`\n"
@@ -575,24 +573,12 @@ async def run_scan():
     signals = load_signals(); now = utcnow()
 
     all_longs  = sorted([r for r in results if r["direction"] == "long"],
-                        key=lambda x: x["weighted_score"], reverse=True)
+                        key=lambda x: (x["strong"], x["weighted_score"]), reverse=True)
     all_shorts = sorted([r for r in results if r["direction"] == "short"],
-                        key=lambda x: x["weighted_score"])
+                        key=lambda x: (not x["strong"], x["weighted_score"]))
 
-    def is_still_open(s):
-        if s.get("status") != "open": return False
-        try:
-            t = parse_ts(s["time"])
-            ttl_h = SIGNAL_TTL_HOURS.get(s.get("timeframe", "Min60"), 2)
-            return (now - t) < timedelta(hours=ttl_h)
-        except Exception:
-            return False
-
-    open_longs  = {s["symbol"] for s in signals if s.get("direction") == "long"  and is_still_open(s)}
-    open_shorts = {s["symbol"] for s in signals if s.get("direction") == "short" and is_still_open(s)}
-
-    fresh_longs  = [r for r in all_longs  if r["symbol"] not in open_longs]
-    fresh_shorts = [r for r in all_shorts if r["symbol"] not in open_shorts]
+    fresh_longs  = [r for r in all_longs  if not is_blocked(signals, r["symbol"], "long", TIMEFRAME, now)]
+    fresh_shorts = [r for r in all_shorts if not is_blocked(signals, r["symbol"], "short", TIMEFRAME, now)]
 
     top_longs  = fresh_longs[:TOP_RESULTS]
     top_shorts = fresh_shorts[:TOP_RESULTS]
@@ -625,18 +611,20 @@ async def run_scan():
 
     async def send_block(direction, items):
         if not items: return
-        await send(build_header(direction, len(items)))
+        total = min(TOP_RESULTS, len(items))
+        await send(build_header(direction, total))
         delivered = []
-        for i, r in enumerate(items):
-            if await send(fmt_coin_msg(r, direction, i + 1, len(items))):
+        for r in items:  # gönderilemeyen olursa sıradaki adayla 10'a tamamla
+            if len(delivered) >= total: break
+            if await send(fmt_coin_msg(r, direction, len(delivered) + 1, total)):
                 delivered.append(r)
         if delivered:
             n = append_signals([make_record(r, direction, ts_str()) for r in delivered])
             log.info(f"signals.json güncellendi ({len(delivered)} yeni, toplam {n})")
 
-    await send_block("long", top_longs)
+    await send_block("long", fresh_longs)
     if top_longs and top_shorts: await asyncio.sleep(5)
-    await send_block("short", top_shorts)
+    await send_block("short", fresh_shorts)
     log.info("Tum mesajlar gonderildi [OK]")
 
 if __name__ == "__main__":
