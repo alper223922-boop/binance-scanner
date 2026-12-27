@@ -730,10 +730,10 @@
     "tp3": 856.6771052618038,
     "sl": 798.2328684214589,
     "time": "2026-12-27 15:34:29",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1549,26 +1549,6 @@
     "tp2": 0.07690724991726955,
     "tp3": 0.07532541652878258,
     "sl": 0.08046637504136524,
-    "time": "2026-12-27 16:08:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1ac9d2c899",
-    "symbol": "FARTCOIN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.06663,
-    "tp1": 0.0655789695709955,
-    "tp2": 0.064527939141991,
-    "tp3": 0.06312656523665167,
-    "sl": 0.06768103042900449,
     "time": "2026-12-27 16:08:58",
     "status": "open",
     "closed_at": null,
