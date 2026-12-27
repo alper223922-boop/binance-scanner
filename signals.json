@@ -850,31 +850,11 @@
     "tp3": 0.5016915145187174,
     "sl": 0.675474,
     "time": "2026-12-27 15:39:23",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c0575792b7",
-    "symbol": "USOIL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 80.98,
-    "tp1": 80.17020000000001,
-    "tp2": 79.3604,
-    "tp3": 78.5506,
-    "sl": 81.62784,
-    "time": "2026-12-27 15:39:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1980,26 +1960,6 @@
     }
   },
   {
-    "id": "5c765bd61a",
-    "symbol": "BEAT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.04899,
-    "tp1": 0.05151944644969159,
-    "tp2": 0.054048892899383194,
-    "tp3": 0.057421488165638655,
-    "sl": 0.0475203,
-    "time": "2026-12-27 18:32:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "27bf6522de",
     "symbol": "KORU",
     "direction": "long",
@@ -2190,10 +2150,10 @@
     "tp3": 83.5124,
     "sl": 80.43136,
     "time": "2026-12-27 19:01:50",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
