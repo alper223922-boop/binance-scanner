@@ -467,7 +467,7 @@ def analyze(symbol, df, ticker):
         tp1 = price + sgn * max(atr_v * TP_SL["tp1_atr_mult"], price * pc_cfg["tp1_min"] / 100)
         tp2 = price + sgn * max(atr_v * TP_SL["tp2_atr_mult"], price * 2 * pc_cfg["tp1_min"] / 100)
         tp3 = price + sgn * max(atr_v * TP_SL["tp3_atr_mult"], price * pc_cfg["tp3_min"] / 100)
-        sl = price - sgn * min(atr_v * TP_SL["sl_atr_mult"], price * pc_cfg["sl_max"] / 100)
+        sl = price - sgn * max(price * 0.008, min(atr_v * TP_SL["sl_atr_mult"], price * pc_cfg["sl_max"] / 100))
         return tp1, tp2, tp3, sl
 
     tp1_l, tp2_l, tp3_l, sl_l = make_levels("long")
