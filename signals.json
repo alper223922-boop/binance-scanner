@@ -620,26 +620,6 @@
     }
   },
   {
-    "id": "f62c69d6cd",
-    "symbol": "FET",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.07928,
-    "tp1": 0.07809362495863477,
-    "tp2": 0.07690724991726955,
-    "tp3": 0.07532541652878258,
-    "sl": 0.08046637504136524,
-    "time": "2026-12-27 16:08:58",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "44c4194929",
     "symbol": "ONDO",
     "direction": "short",
@@ -1130,11 +1110,11 @@
     "tp3": 0.0018501441740990643,
     "sl": 0.0019513567477702808,
     "time": "2026-12-27 21:02:09",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1389,26 +1369,6 @@
     "tp2": 28438.62,
     "tp3": 28717.43,
     "sl": 27657.952,
-    "time": "2026-12-27 23:32:30",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8e123ff96f",
-    "symbol": "BTC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 49023.8,
-    "tp1": 49575.91524775614,
-    "tp2": 50128.03049551227,
-    "tp3": 50864.18415918711,
-    "sl": 48471.68475224387,
     "time": "2026-12-27 23:32:30",
     "status": "open",
     "closed_at": null,
