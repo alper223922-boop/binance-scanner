@@ -880,26 +880,6 @@
     }
   },
   {
-    "id": "bcd0f9b543",
-    "symbol": "TESLA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 389.33,
-    "tp1": 393.2233,
-    "tp2": 397.1166,
-    "tp3": 401.00989999999996,
-    "sl": 386.21536,
-    "time": "2026-12-28 01:30:56",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "aa1f0f2141",
     "symbol": "TESLA",
     "direction": "long",
@@ -929,26 +909,6 @@
     "tp2": 0.8231472538727719,
     "tp3": 0.8497120897879531,
     "sl": 0.763376373063614,
-    "time": "2026-12-28 01:56:43",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2f5ba0c0ef",
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 153.64,
-    "tp1": 156.7128,
-    "tp2": 159.7856,
-    "tp3": 162.8584,
-    "sl": 152.14751382114804,
     "time": "2026-12-28 01:56:43",
     "status": "open",
     "closed_at": null,
@@ -1310,10 +1270,10 @@
     "tp3": 378.591,
     "sl": 393.42240000000004,
     "time": "2026-12-28 02:32:08",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1530,10 +1490,10 @@
     "tp3": 149.1181,
     "sl": 154.95983999999999,
     "time": "2026-12-28 03:02:16",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
