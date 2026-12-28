@@ -270,11 +270,11 @@
     "tp3": 0.013044606633209204,
     "sl": 0.0088521,
     "time": "2026-12-27 21:01:33",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -290,26 +290,6 @@
     "tp3": 3425.548,
     "sl": 3673.3536,
     "time": "2026-12-27 23:01:52",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "214698c633",
-    "symbol": "SPX500",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 7406.7,
-    "tp1": 7480.767,
-    "tp2": 7554.834,
-    "tp3": 7628.901,
-    "sl": 7347.4464,
-    "time": "2026-12-27 23:32:30",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -1890,26 +1870,6 @@
     "tp3": 65.79915011793582,
     "sl": 69.62745496461926,
     "time": "2026-12-28 05:02:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6c88b546f1",
-    "symbol": "DYM",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.008762,
-    "tp1": 0.009053704369245722,
-    "tp2": 0.009345408738491445,
-    "tp3": 0.00973434789748574,
-    "sl": 0.00849914,
-    "time": "2026-12-28 05:31:42",
     "status": "tp1",
     "closed_at": null,
     "notified": {
