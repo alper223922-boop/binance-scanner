@@ -850,11 +850,11 @@
     "tp3": 132.29829999999998,
     "sl": 137.48111999999998,
     "time": "2026-12-28 01:02:20",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1210,11 +1210,11 @@
     "tp3": 0.04357297123983977,
     "sl": 0.046858108628048074,
     "time": "2026-12-28 02:32:08",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2320,26 +2320,6 @@
     }
   },
   {
-    "id": "8dde448bc9",
-    "symbol": "THE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02253,
-    "tp1": 0.02358290435179652,
-    "tp2": 0.02463580870359304,
-    "tp3": 0.026039681172655066,
-    "sl": 0.0218541,
-    "time": "2026-12-28 07:02:04",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "74861e0c85",
     "symbol": "PIEVERSE",
     "direction": "long",
@@ -2550,26 +2530,6 @@
     "tp3": 0.376685743859284,
     "sl": 0.39503427684221476,
     "time": "2026-12-28 07:02:39",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "dd094c1088",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.58396,
-    "tp1": 0.6272778514283742,
-    "tp2": 0.6705957028567484,
-    "tp3": 0.7283528380945806,
-    "sl": 0.5664412000000001,
-    "time": "2026-12-28 07:31:40",
     "status": "open",
     "closed_at": null,
     "notified": {
