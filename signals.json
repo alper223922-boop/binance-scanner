@@ -630,10 +630,10 @@
     "tp3": 0.049387720316071526,
     "sl": 0.0571959,
     "time": "2026-12-28 10:32:03",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2240,26 +2240,6 @@
     }
   },
   {
-    "id": "74d6456a44",
-    "symbol": "NVIDIA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 140.4,
-    "tp1": 138.92704932979998,
-    "tp2": 137.45409865959996,
-    "tp3": 135.4901644326666,
-    "sl": 141.87295067020003,
-    "time": "2026-12-28 16:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "9bce4afdff",
     "symbol": "MSFTSTOCK",
     "direction": "short",
@@ -2849,26 +2829,6 @@
     "tp2": 58.781699569552615,
     "tp3": 60.20283261592103,
     "sl": 55.58415021522369,
-    "time": "2026-12-28 18:02:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "3df040706d",
-    "symbol": "H",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.004903,
-    "tp1": 0.005305979296205201,
-    "tp2": 0.005708958592410401,
-    "tp3": 0.0062462643206840016,
-    "sl": 0.00475591,
     "time": "2026-12-28 18:02:11",
     "status": "open",
     "closed_at": null,
