@@ -1540,26 +1540,6 @@
     }
   },
   {
-    "id": "f5f31780af",
-    "symbol": "ALGO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.10228,
-    "tp1": 0.10001871143763653,
-    "tp2": 0.09775742287527309,
-    "tp3": 0.09474237145878847,
-    "sl": 0.10454128856236346,
-    "time": "2026-12-28 03:32:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "94a2f2dd44",
     "symbol": "ARB",
     "direction": "short",
@@ -2210,10 +2190,10 @@
     "tp3": 0.011189281731387484,
     "sl": 0.009073379999999999,
     "time": "2026-12-28 06:31:45",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
