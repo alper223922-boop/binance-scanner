@@ -200,26 +200,6 @@
     }
   },
   {
-    "id": "46271f61d0",
-    "symbol": "XPD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 937.49,
-    "tp1": 928.1151,
-    "tp2": 918.7402,
-    "tp3": 909.3653,
-    "sl": 944.98992,
-    "time": "2026-12-28 05:31:55",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "e461df7ca9",
     "symbol": "ETH",
     "direction": "long",
@@ -780,26 +760,6 @@
     }
   },
   {
-    "id": "48b69b004c",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.6087,
-    "tp1": 0.6646201483278613,
-    "tp2": 0.7205402966557227,
-    "tp3": 0.7951004944262045,
-    "sl": 0.590439,
-    "time": "2026-12-28 08:31:54",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "9414336310",
     "symbol": "SUI",
     "direction": "short",
@@ -890,11 +850,11 @@
     "tp3": 0.8542504463203289,
     "sl": 0.6076295,
     "time": "2026-12-28 09:01:40",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3169,26 +3129,6 @@
     "tp2": 0.07302476954018015,
     "tp3": 0.07836128256696694,
     "sl": 0.0630694,
-    "time": "2026-12-28 17:32:00",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7e5322974e",
-    "symbol": "H",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.005469,
-    "tp1": 0.005831554647037655,
-    "tp2": 0.006194109294075312,
-    "tp3": 0.006677515490125519,
-    "sl": 0.00530493,
     "time": "2026-12-28 17:32:00",
     "status": "open",
     "closed_at": null,
