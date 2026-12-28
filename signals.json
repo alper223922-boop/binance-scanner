@@ -110,11 +110,11 @@
     "tp3": 823.8536,
     "sl": 888.2539127121019,
     "time": "2026-12-27 15:02:26",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -769,26 +769,6 @@
     "tp2": 0.8231472538727719,
     "tp3": 0.8497120897879531,
     "sl": 0.763376373063614,
-    "time": "2026-12-28 01:56:43",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "bbb5fd86d8",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 135.23,
-    "tp1": 137.9346,
-    "tp2": 140.6392,
-    "tp3": 143.3438,
-    "sl": 133.46583976455804,
     "time": "2026-12-28 01:56:43",
     "status": "open",
     "closed_at": null,
@@ -2910,10 +2890,10 @@
     "tp3": 0.7951004944262045,
     "sl": 0.590439,
     "time": "2026-12-28 08:31:54",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
