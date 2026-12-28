@@ -1,25 +1,5 @@
 [
   {
-    "id": "e173031e0a",
-    "symbol": "HOME",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.009318,
-    "tp1": 0.010435981989962761,
-    "tp2": 0.011553963979925523,
-    "tp3": 0.013044606633209204,
-    "sl": 0.0088521,
-    "time": "2026-12-27 21:01:33",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "899b4fedcb",
     "symbol": "XAU",
     "direction": "short",
@@ -1150,11 +1130,11 @@
     "tp3": 0.014734757237892766,
     "sl": 0.01155076,
     "time": "2026-12-28 12:02:04",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
