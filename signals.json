@@ -1350,11 +1350,11 @@
     "tp3": 0.7951004944262045,
     "sl": 0.590439,
     "time": "2026-12-28 08:31:54",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2170,10 +2170,10 @@
     "tp3": 35.89233212450793,
     "sl": 32.20640036264762,
     "time": "2026-12-28 14:02:10",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2609,26 +2609,6 @@
     "tp2": 45.25058825766933,
     "tp3": 44.37098042944888,
     "sl": 47.229705871165336,
-    "time": "2026-12-28 15:32:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "3af9366b3e",
-    "symbol": "FIGHT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.01923,
-    "tp1": 0.01837144045639568,
-    "tp2": 0.017512880912791358,
-    "tp3": 0.016368134854652265,
-    "sl": 0.019806900000000002,
     "time": "2026-12-28 15:32:32",
     "status": "open",
     "closed_at": null,
