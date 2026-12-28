@@ -100,26 +100,6 @@
     }
   },
   {
-    "id": "b78858f3ab",
-    "symbol": "MSTRSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 66.52,
-    "tp1": 68.4675587244247,
-    "tp2": 70.41511744884941,
-    "tp3": 73.01186241474903,
-    "sl": 64.57244127557529,
-    "time": "2026-12-27 15:01:56",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "578caf3582",
     "symbol": "ETH",
     "direction": "long",
@@ -250,10 +230,10 @@
     "tp3": 823.8536,
     "sl": 888.2539127121019,
     "time": "2026-12-27 15:02:26",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1020,46 +1000,6 @@
     }
   },
   {
-    "id": "c5edb18688",
-    "symbol": "PIXEL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.00262,
-    "tp1": 0.002753702005494712,
-    "tp2": 0.0028874040109894247,
-    "tp3": 0.003065673351649041,
-    "sl": 0.0025414,
-    "time": "2026-12-27 16:31:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c418bacf3a",
-    "symbol": "PLAY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.008248,
-    "tp1": 0.00873679849562631,
-    "tp2": 0.00922559699125262,
-    "tp3": 0.009877328318754368,
-    "sl": 0.00800056,
-    "time": "2026-12-27 16:31:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "aa5797a42a",
     "symbol": "FILECOIN",
     "direction": "short",
@@ -1129,26 +1069,6 @@
     "tp2": 489.3304,
     "tp3": 500.0975219530383,
     "sl": 461.6337434140885,
-    "time": "2026-12-27 17:01:51",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "272fafc4cc",
-    "symbol": "NVIDIA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 142.11,
-    "tp1": 144.9522,
-    "tp2": 147.79440000000002,
-    "tp3": 150.63660000000002,
-    "sl": 140.23852156399738,
     "time": "2026-12-27 17:01:51",
     "status": "open",
     "closed_at": null,
@@ -1470,11 +1390,11 @@
     "tp3": 0.1150756610979331,
     "sl": 0.12771730167062006,
     "time": "2026-12-27 18:32:30",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2340,26 +2260,6 @@
     }
   },
   {
-    "id": "ce1abd156f",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 136.39,
-    "tp1": 139.1178,
-    "tp2": 141.8456,
-    "tp3": 144.5734,
-    "sl": 134.62583976455804,
-    "time": "2026-12-28 01:01:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "243e4cd239",
     "symbol": "MAGMA",
     "direction": "long",
@@ -2410,10 +2310,10 @@
     "tp3": 121.9678,
     "sl": 126.74592,
     "time": "2026-12-28 01:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2430,10 +2330,10 @@
     "tp3": 54.795300000000005,
     "sl": 56.94192,
     "time": "2026-12-28 01:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2490,10 +2390,10 @@
     "tp3": 132.29829999999998,
     "sl": 137.48111999999998,
     "time": "2026-12-28 01:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
