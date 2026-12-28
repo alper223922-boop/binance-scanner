@@ -940,26 +940,6 @@
     }
   },
   {
-    "id": "ea9fb4fe80",
-    "symbol": "SPCXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 153.73,
-    "tp1": 152.1927,
-    "tp2": 150.6554,
-    "tp3": 149.1181,
-    "sl": 154.95983999999999,
-    "time": "2026-12-28 03:02:16",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "705ca38a0e",
     "symbol": "RIVER",
     "direction": "long",
@@ -1409,26 +1389,6 @@
     "tp2": 0.00397044457935251,
     "tp3": 0.0038567409655875166,
     "sl": 0.004226277710323745,
-    "time": "2026-12-28 04:32:24",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "43dac93936",
-    "symbol": "USELESS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.10907,
-    "tp1": 0.10559012839454975,
-    "tp2": 0.10211025678909948,
-    "tp3": 0.09747042798183246,
-    "sl": 0.1123421,
     "time": "2026-12-28 04:32:24",
     "status": "open",
     "closed_at": null,
@@ -2320,26 +2280,6 @@
     }
   },
   {
-    "id": "7fa7583e2e",
-    "symbol": "ANTHROPIC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 153.56,
-    "tp1": 152.00772963887297,
-    "tp2": 150.45545927774594,
-    "tp3": 148.38576546290992,
-    "sl": 155.11227036112703,
-    "time": "2026-12-28 08:32:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "9414336310",
     "symbol": "SUI",
     "direction": "short",
@@ -2810,10 +2750,10 @@
     "tp3": 0.0695729449367517,
     "sl": 0.057724700000000004,
     "time": "2026-12-28 12:31:57",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
