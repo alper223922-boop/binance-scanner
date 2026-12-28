@@ -400,46 +400,6 @@
     }
   },
   {
-    "id": "aa5797a42a",
-    "symbol": "FILECOIN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4396,
-    "tp1": 0.43330737457099444,
-    "tp2": 0.4270147491419889,
-    "tp3": 0.41862458190331486,
-    "sl": 0.44589262542900554,
-    "time": "2026-12-27 16:32:15",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "aa159098e4",
-    "symbol": "ICP",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.436,
-    "tp1": 1.413921582483614,
-    "tp2": 1.391843164967228,
-    "tp3": 1.36240527494538,
-    "sl": 1.458078417516386,
-    "time": "2026-12-27 16:32:15",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "7fb03b9fa0",
     "symbol": "WLD",
     "direction": "long",
@@ -630,11 +590,11 @@
     "tp3": 2.10453194452319,
     "sl": 2.267640416643043,
     "time": "2026-12-27 18:32:30",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2329,26 +2289,6 @@
     "tp2": 0.01779497048864975,
     "tp3": 0.01644161748108292,
     "sl": 0.02041975,
-    "time": "2026-12-28 03:02:16",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "badc03126e",
-    "symbol": "XPD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 932.24,
-    "tp1": 922.9176,
-    "tp2": 913.5952,
-    "tp3": 904.2728,
-    "sl": 939.69792,
     "time": "2026-12-28 03:02:16",
     "status": "open",
     "closed_at": null,
