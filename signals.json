@@ -430,11 +430,11 @@
     "tp3": 1.36240527494538,
     "sl": 1.458078417516386,
     "time": "2026-12-27 16:32:15",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -530,26 +530,6 @@
     "tp3": 0.009942549023077587,
     "sl": 0.008196499999999999,
     "time": "2026-12-27 18:02:18",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ce15f43cd4",
-    "symbol": "CRV",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1372,
-    "tp1": 0.1350679959045122,
-    "tp2": 0.1329359918090244,
-    "tp3": 0.13009331968170737,
-    "sl": 0.13933200409548777,
-    "time": "2026-12-27 18:02:32",
     "status": "tp2",
     "closed_at": null,
     "notified": {
@@ -1440,26 +1420,6 @@
     }
   },
   {
-    "id": "2f684797ea",
-    "symbol": "BIGTIME",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.004632,
-    "tp1": 0.005016218373896693,
-    "tp2": 0.005400436747793388,
-    "tp3": 0.005912727912988979,
-    "sl": 0.0044004,
-    "time": "2026-12-28 01:01:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "a5bb6f65c2",
     "symbol": "STRK",
     "direction": "long",
@@ -1860,26 +1820,6 @@
     }
   },
   {
-    "id": "a9c70d4b9f",
-    "symbol": "THE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0227,
-    "tp1": 0.023823166007957697,
-    "tp2": 0.02494633201591539,
-    "tp3": 0.026443886693192312,
-    "sl": 0.022019,
-    "time": "2026-12-28 02:02:03",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "40c9caaf14",
     "symbol": "PUMPFUN",
     "direction": "long",
@@ -2070,10 +2010,10 @@
     "tp3": 61.35472421959327,
     "sl": 65.44358273412202,
     "time": "2026-12-28 02:02:38",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2390,26 +2330,6 @@
     "tp3": 12.801410347789245,
     "sl": 14.931576895663225,
     "time": "2026-12-28 03:01:54",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5a961f4387",
-    "symbol": "VTHO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.000411,
-    "tp1": 0.0004279963520723199,
-    "tp2": 0.0004449927041446398,
-    "tp3": 0.000467654506907733,
-    "sl": 0.00039867,
-    "time": "2026-12-28 03:01:49",
     "status": "open",
     "closed_at": null,
     "notified": {
