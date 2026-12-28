@@ -950,11 +950,11 @@
     "tp3": 0.4096989373577747,
     "sl": 0.57886,
     "time": "2026-12-28 11:02:21",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1030,10 +1030,10 @@
     "tp3": 0.07943414161213622,
     "sl": 0.0584328,
     "time": "2026-12-28 12:31:57",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3220,46 +3220,6 @@
     }
   },
   {
-    "id": "60dbb15af3",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.93608,
-    "tp1": 1.0209571016854844,
-    "tp2": 1.1058342033709687,
-    "tp3": 1.219003672284948,
-    "sl": 0.8892760000000001,
-    "time": "2026-12-28 18:01:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "17c6c05e06",
-    "symbol": "HOME",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.014975,
-    "tp1": 0.016364376749135552,
-    "tp2": 0.017753753498271106,
-    "tp3": 0.019606255830451842,
-    "sl": 0.014226250000000001,
-    "time": "2026-12-28 18:01:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "98f95928bc",
     "symbol": "RIVER",
     "direction": "long",
@@ -3309,26 +3269,6 @@
     "tp2": 58.781699569552615,
     "tp3": 60.20283261592103,
     "sl": 55.58415021522369,
-    "time": "2026-12-28 18:02:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1896abd3b2",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.93775,
-    "tp1": 1.0733820003060854,
-    "tp2": 1.209014000612171,
-    "tp3": 1.389856667686952,
-    "sl": 0.9096175,
     "time": "2026-12-28 18:02:11",
     "status": "open",
     "closed_at": null,
