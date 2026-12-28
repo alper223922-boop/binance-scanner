@@ -1,25 +1,5 @@
 [
   {
-    "id": "54911aa654",
-    "symbol": "SOXL",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 38.33,
-    "tp1": 37.18888410490577,
-    "tp2": 36.04776820981154,
-    "tp3": 34.5262803496859,
-    "sl": 39.47111589509423,
-    "time": "2026-12-27 17:02:04",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "e173031e0a",
     "symbol": "HOME",
     "direction": "long",
@@ -235,126 +215,6 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b2cc4d78f7",
-    "symbol": "FILECOIN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.425,
-    "tp1": 0.4179574806971743,
-    "tp2": 0.4109149613943486,
-    "tp3": 0.4015249356572477,
-    "sl": 0.43204251930282567,
-    "time": "2026-12-28 05:02:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ca9a09f014",
-    "symbol": "ICP",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.391,
-    "tp1": 1.3669490912978755,
-    "tp2": 1.3428981825957507,
-    "tp3": 1.310830304326251,
-    "sl": 1.4150509087021246,
-    "time": "2026-12-28 05:02:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "67af25704c",
-    "symbol": "LDO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2155,
-    "tp1": 0.21227753945293926,
-    "tp2": 0.20905507890587852,
-    "tp3": 0.20475846484313087,
-    "sl": 0.21872246054706074,
-    "time": "2026-12-28 05:02:15",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f0a8bc9236",
-    "symbol": "AAVE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 94.22,
-    "tp1": 92.8461320917052,
-    "tp2": 91.47226418341042,
-    "tp3": 89.64044030568402,
-    "sl": 95.5938679082948,
-    "time": "2026-12-28 05:02:15",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f7ea27e1bd",
-    "symbol": "LIT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.5537,
-    "tp1": 2.49204157408316,
-    "tp2": 2.43038314816632,
-    "tp3": 2.3481719136105337,
-    "sl": 2.61535842591684,
-    "time": "2026-12-28 05:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "832588b9cb",
-    "symbol": "HYPE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 68.744,
-    "tp1": 67.86054503538074,
-    "tp2": 66.97709007076149,
-    "tp3": 65.79915011793582,
-    "sl": 69.62745496461926,
-    "time": "2026-12-28 05:02:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
       "tp3": false,
       "sl": false
     }
@@ -2560,26 +2420,6 @@
     }
   },
   {
-    "id": "d9c2b9db80",
-    "symbol": "H",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.004308,
-    "tp1": 0.0045843280502563715,
-    "tp2": 0.004860656100512743,
-    "tp3": 0.005229093500854572,
-    "sl": 0.00417876,
-    "time": "2026-12-28 16:02:05",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "2b5ea25d63",
     "symbol": "APT",
     "direction": "short",
@@ -3070,26 +2910,6 @@
     "tp3": 0.0830578772209776,
     "sl": 0.09968763683370672,
     "time": "2026-12-28 17:02:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "518dd57615",
-    "symbol": "BAN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06658,
-    "tp1": 0.07058238477009009,
-    "tp2": 0.07458476954018016,
-    "tp3": 0.07992128256696694,
-    "sl": 0.0645826,
-    "time": "2026-12-28 17:02:22",
     "status": "open",
     "closed_at": null,
     "notified": {
