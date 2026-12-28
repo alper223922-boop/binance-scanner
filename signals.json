@@ -380,146 +380,6 @@
     }
   },
   {
-    "id": "43c2b2e60a",
-    "symbol": "NAS100",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 27828.0,
-    "tp1": 27549.72,
-    "tp2": 27271.44,
-    "tp3": 26993.16,
-    "sl": 28050.624,
-    "time": "2026-12-28 00:02:30",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0fdc028b15",
-    "symbol": "FARTCOIN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.06553,
-    "tp1": 0.06410196106453964,
-    "tp2": 0.06267392212907927,
-    "tp3": 0.06076987021513211,
-    "sl": 0.06695803893546037,
-    "time": "2026-12-28 00:02:30",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "061e8092f9",
-    "symbol": "SHIB",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.14e-06,
-    "tp1": 3.099594600463132e-06,
-    "tp2": 3.0591892009262636e-06,
-    "tp3": 3.005315334877106e-06,
-    "sl": 3.180405399536868e-06,
-    "time": "2026-12-28 00:02:30",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "390034c730",
-    "symbol": "LINK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 7.672,
-    "tp1": 7.561298597882368,
-    "tp2": 7.450597195764736,
-    "tp3": 7.302995326274561,
-    "sl": 7.782701402117631,
-    "time": "2026-12-28 00:02:30",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ce100b2b54",
-    "symbol": "XAU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3622.91,
-    "tp1": 3586.6809,
-    "tp2": 3550.4518,
-    "tp3": 3514.2227,
-    "sl": 3651.89328,
-    "time": "2026-12-28 00:02:30",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "911789382b",
-    "symbol": "XAUT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3602.17,
-    "tp1": 3566.1483000000003,
-    "tp2": 3530.1266,
-    "tp3": 3494.1049000000003,
-    "sl": 3630.98736,
-    "time": "2026-12-28 00:02:30",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "27b1fe72b4",
-    "symbol": "KAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02286,
-    "tp1": 0.02234134502524652,
-    "tp2": 0.02182269005049304,
-    "tp3": 0.021131150084155066,
-    "sl": 0.023378654974753478,
-    "time": "2026-12-28 00:02:30",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4c85212575",
     "symbol": "SAHARA",
     "direction": "long",
@@ -1810,11 +1670,11 @@
     "tp3": 0.20475846484313087,
     "sl": 0.21872246054706074,
     "time": "2026-12-28 05:02:15",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3030,26 +2890,6 @@
     "tp3": 0.4096989373577747,
     "sl": 0.57886,
     "time": "2026-12-28 11:02:21",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "07247d2035",
-    "symbol": "BAN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06193,
-    "tp1": 0.06476572032201978,
-    "tp2": 0.06760144064403957,
-    "tp3": 0.0713824010733993,
-    "sl": 0.060072099999999996,
-    "time": "2026-12-28 11:31:42",
     "status": "open",
     "closed_at": null,
     "notified": {
