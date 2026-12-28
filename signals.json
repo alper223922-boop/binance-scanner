@@ -400,66 +400,6 @@
     }
   },
   {
-    "id": "7d58d2a8a2",
-    "symbol": "BEAT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04699,
-    "tp1": 0.04459124316211617,
-    "tp2": 0.042192486324232344,
-    "tp3": 0.03899414387372058,
-    "sl": 0.0483997,
-    "time": "2026-12-28 09:01:55",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8a6ed51a9a",
-    "symbol": "PIXEL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.002491,
-    "tp1": 0.0024001063912215967,
-    "tp2": 0.0023092127824431933,
-    "tp3": 0.0021880213040719886,
-    "sl": 0.00256573,
-    "time": "2026-12-28 09:01:55",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a120c3100d",
-    "symbol": "ALGO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.10473,
-    "tp1": 0.10228663766533991,
-    "tp2": 0.09984327533067981,
-    "tp3": 0.09658545888446636,
-    "sl": 0.1071733623346601,
-    "time": "2026-12-28 09:01:55",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "620f1803bc",
     "symbol": "MUU",
     "direction": "short",
@@ -1780,26 +1720,6 @@
     }
   },
   {
-    "id": "c59c3ff518",
-    "symbol": "ETH",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1534.85,
-    "tp1": 1514.6924957675938,
-    "tp2": 1494.5349915351876,
-    "tp3": 1467.6583192253127,
-    "sl": 1555.007504232406,
-    "time": "2026-12-28 16:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "90feb41a07",
     "symbol": "BIGTIME",
     "direction": "short",
@@ -2850,10 +2770,10 @@
     "tp3": 5.0174064940442715,
     "sl": 4.455408051786718,
     "time": "2026-12-28 19:31:56",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
