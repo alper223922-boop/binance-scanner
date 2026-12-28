@@ -640,26 +640,6 @@
     }
   },
   {
-    "id": "593673a04e",
-    "symbol": "SKYAI",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.10023,
-    "tp1": 0.12133235197389773,
-    "tp2": 0.14243470394779545,
-    "tp3": 0.17057117324632576,
-    "sl": 0.0952185,
-    "time": "2026-12-27 17:01:51",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "7fb03b9fa0",
     "symbol": "WLD",
     "direction": "long",
@@ -1130,10 +1110,10 @@
     "tp3": 0.05484378747404485,
     "sl": 0.045396,
     "time": "2026-12-27 22:31:43",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
