@@ -130,10 +130,10 @@
     "tp3": 1.9441203483611356,
     "sl": 2.274163895491659,
     "time": "2026-12-27 15:02:26",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -800,26 +800,6 @@
     }
   },
   {
-    "id": "8fc3b40b9d",
-    "symbol": "PIPPIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.01074,
-    "tp1": 0.011332757245905547,
-    "tp2": 0.011925514491811092,
-    "tp3": 0.01271585748635182,
-    "sl": 0.0104178,
-    "time": "2026-12-27 23:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b14d32f5c8",
     "symbol": "USOIL",
     "direction": "short",
@@ -1010,26 +990,6 @@
     "tp3": 0.11066065264162034,
     "sl": 0.1273518042075139,
     "time": "2026-12-28 00:01:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "26bf3413c1",
-    "symbol": "UNI",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 4.55,
-    "tp1": 4.63988823139377,
-    "tp2": 4.729776462787541,
-    "tp3": 4.849627437979234,
-    "sl": 4.46011176860623,
-    "time": "2026-12-28 00:01:54",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -2170,10 +2130,10 @@
     "tp3": 12.801410347789245,
     "sl": 14.931576895663225,
     "time": "2026-12-28 03:01:54",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2250,10 +2210,10 @@
     "tp3": 44.85828962690793,
     "sl": 47.278513111927616,
     "time": "2026-12-28 03:02:16",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
