@@ -380,26 +380,6 @@
     }
   },
   {
-    "id": "5089eed614",
-    "symbol": "XRP",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.7833,
-    "tp1": 0.8032236269363859,
-    "tp2": 0.8231472538727719,
-    "tp3": 0.8497120897879531,
-    "sl": 0.763376373063614,
-    "time": "2026-12-28 01:56:43",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "1eace240ee",
     "symbol": "PENGU",
     "direction": "short",
@@ -2030,11 +2010,11 @@
     "tp3": 2.8108852805239324,
     "sl": 2.9254344158428203,
     "time": "2026-12-28 08:02:34",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
