@@ -180,26 +180,6 @@
     }
   },
   {
-    "id": "a8b126fcea",
-    "symbol": "BLESS",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.011355,
-    "tp1": 0.012323790121593991,
-    "tp2": 0.01329258024318798,
-    "tp3": 0.0145843004053133,
-    "sl": 0.01078725,
-    "time": "2026-12-27 16:02:02",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "3a30d191ee",
     "symbol": "ARB",
     "direction": "short",
@@ -395,126 +375,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "632a433069",
-    "symbol": "LTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 41.67,
-    "tp1": 41.147160805038716,
-    "tp2": 40.62432161007744,
-    "tp3": 39.92720268346239,
-    "sl": 42.19283919496129,
-    "time": "2026-12-28 01:02:20",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "07e2610151",
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 125.74,
-    "tp1": 124.48259999999999,
-    "tp2": 123.2252,
-    "tp3": 121.9678,
-    "sl": 126.74592,
-    "time": "2026-12-28 01:02:20",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5155476f06",
-    "symbol": "INTCSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 56.49,
-    "tp1": 55.9251,
-    "tp2": 55.3602,
-    "tp3": 54.795300000000005,
-    "sl": 56.94192,
-    "time": "2026-12-28 01:02:20",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cf3d200baf",
-    "symbol": "SOL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 59.74,
-    "tp1": 58.96515275943351,
-    "tp2": 58.19030551886701,
-    "tp3": 57.157175864778345,
-    "sl": 60.514847240566496,
-    "time": "2026-12-28 01:02:20",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "11ab980076",
-    "symbol": "ENA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.12595,
-    "tp1": 0.12294864349371354,
-    "tp2": 0.11994728698742707,
-    "tp3": 0.11594547831237846,
-    "sl": 0.12895135650628647,
-    "time": "2026-12-28 01:02:20",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7b87a054e2",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 136.39,
-    "tp1": 135.02609999999999,
-    "tp2": 133.66219999999998,
-    "tp3": 132.29829999999998,
-    "sl": 137.48111999999998,
-    "time": "2026-12-28 01:02:20",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1110,11 +970,11 @@
     "tp3": 1.5398586328277986,
     "sl": 1.288257,
     "time": "2026-12-28 03:31:43",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2390,26 +2250,6 @@
     "tp3": 83.6978,
     "sl": 80.5479342721914,
     "time": "2026-12-28 08:02:12",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "beb4b9d627",
-    "symbol": "CRWVSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 53.83,
-    "tp1": 53.20005690145825,
-    "tp2": 52.570113802916495,
-    "tp3": 51.73018967152749,
-    "sl": 54.45994309854175,
-    "time": "2026-12-28 08:02:34",
     "status": "open",
     "closed_at": null,
     "notified": {
