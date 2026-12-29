@@ -1,65 +1,5 @@
 [
   {
-    "id": "fffead2b3d",
-    "symbol": "BTC",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 48539.6,
-    "tp1": 49787.997912767765,
-    "tp2": 51036.39582553553,
-    "tp3": 52700.92637589255,
-    "sl": 47291.20208723223,
-    "time": "2026-12-28 03:01:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "35f3d717f4",
-    "symbol": "ENA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.12372,
-    "tp1": 0.1295077883748377,
-    "tp2": 0.1352955767496754,
-    "tp3": 0.14301262791612565,
-    "sl": 0.11793221162516229,
-    "time": "2026-12-28 03:01:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0be35e62e2",
-    "symbol": "BNB",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 460.84,
-    "tp1": 470.05679999999995,
-    "tp2": 479.2736,
-    "tp3": 491.349384029676,
-    "sl": 451.68718479109714,
-    "time": "2026-12-28 03:01:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "e461df7ca9",
     "symbol": "ETH",
     "direction": "long",
@@ -410,86 +350,6 @@
     "tp3": 7839.972,
     "sl": 7337.0304,
     "time": "2026-12-28 14:02:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "aabaf0f57d",
-    "symbol": "USARSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 6.438,
-    "tp1": 6.753438607344624,
-    "tp2": 7.06887721468925,
-    "tp3": 7.489462024482083,
-    "sl": 6.24486,
-    "time": "2026-12-28 15:02:10",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "18b9024a5a",
-    "symbol": "SPY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 736.66,
-    "tp1": 729.2934,
-    "tp2": 721.9268,
-    "tp3": 714.5602,
-    "sl": 742.55328,
-    "time": "2026-12-28 15:02:47",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0cc706a53a",
-    "symbol": "NGAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.784,
-    "tp1": 2.743293327657405,
-    "tp2": 2.7025866553148106,
-    "tp3": 2.648311092191351,
-    "sl": 2.8247066723425944,
-    "time": "2026-12-28 15:02:47",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0c5f91c0f0",
-    "symbol": "QQQSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 675.25,
-    "tp1": 668.4975,
-    "tp2": 661.745,
-    "tp3": 654.9925,
-    "sl": 680.652,
-    "time": "2026-12-28 15:02:47",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -2920,26 +2780,6 @@
     }
   },
   {
-    "id": "3a561a67b0",
-    "symbol": "INJ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 4.946,
-    "tp1": 4.865369752829694,
-    "tp2": 4.784739505659388,
-    "tp3": 4.677232509432314,
-    "sl": 5.0266302471703055,
-    "time": "2026-12-29 01:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "01357c5684",
     "symbol": "ORDI",
     "direction": "short",
@@ -3100,26 +2940,6 @@
     }
   },
   {
-    "id": "39290e7fb1",
-    "symbol": "WLD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2479,
-    "tp1": 0.24326168787131425,
-    "tp2": 0.2386233757426285,
-    "tp3": 0.23243895957104752,
-    "sl": 0.25253831212868577,
-    "time": "2026-12-29 01:32:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "80d63389e0",
     "symbol": "BNCSTOCK",
     "direction": "short",
@@ -3230,10 +3050,10 @@
     "tp3": 4.945716160940527,
     "sl": 4.517085151717842,
     "time": "2026-12-29 02:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
