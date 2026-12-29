@@ -710,11 +710,11 @@
     "tp3": 7.8607258043068855,
     "sl": 6.74344,
     "time": "2026-12-29 03:02:30",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -910,10 +910,10 @@
     "tp3": 11.220176950424921,
     "sl": 13.559946914872523,
     "time": "2026-12-29 04:02:00",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -950,11 +950,11 @@
     "tp3": 11.960440278257046,
     "sl": 13.337867916522885,
     "time": "2026-12-29 04:02:30",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1900,26 +1900,6 @@
     }
   },
   {
-    "id": "64c91b7063",
-    "symbol": "MRVLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 161.62,
-    "tp1": 163.39946640515365,
-    "tp2": 165.1789328103073,
-    "tp3": 167.55155468384547,
-    "sl": 159.84053359484636,
-    "time": "2026-12-29 10:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "cfbf76d921",
     "symbol": "SOL",
     "direction": "long",
@@ -2250,10 +2230,10 @@
     "tp3": 117.14912606276609,
     "sl": 123.63726218117017,
     "time": "2026-12-29 10:34:54",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3409,26 +3389,6 @@
     "tp2": 0.09308693610543076,
     "tp3": 0.09970489350905126,
     "sl": 0.08066519999999999,
-    "time": "2026-12-29 14:32:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "13a18930b9",
-    "symbol": "ORCLSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 118.55,
-    "tp1": 119.7355,
-    "tp2": 120.92099999999999,
-    "tp3": 122.1065,
-    "sl": 117.60159999999999,
     "time": "2026-12-29 14:32:11",
     "status": "open",
     "closed_at": null,
