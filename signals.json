@@ -1230,10 +1230,10 @@
     "tp3": 0.09331519999307358,
     "sl": 0.10100444000207792,
     "time": "2026-12-29 01:32:25",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1630,11 +1630,11 @@
     "tp3": 1.4700798316720476,
     "sl": 0.874,
     "time": "2026-12-29 03:02:04",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2214,46 +2214,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f6d7e7c25a",
-    "symbol": "INTCSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 58.56,
-    "tp1": 59.21521492977235,
-    "tp2": 59.87042985954469,
-    "tp3": 60.744049765907825,
-    "sl": 57.90478507022765,
-    "time": "2026-12-29 05:32:03",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f628dc402f",
-    "symbol": "INTW",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 5.188,
-    "tp1": 5.299094875058289,
-    "tp2": 5.410189750116579,
-    "tp3": 5.558316250194299,
-    "sl": 5.07690512494171,
-    "time": "2026-12-29 05:32:03",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2950,26 +2910,6 @@
     "tp3": 7.183917815626964,
     "sl": 7.692324655311911,
     "time": "2026-12-29 08:02:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "429548ccdc",
-    "symbol": "IRENSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 14.22,
-    "tp1": 14.446653052307974,
-    "tp2": 14.673306104615946,
-    "tp3": 14.97551017435991,
-    "sl": 13.993346947692027,
-    "time": "2026-12-29 08:31:55",
     "status": "open",
     "closed_at": null,
     "notified": {
