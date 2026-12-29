@@ -520,66 +520,6 @@
     }
   },
   {
-    "id": "9adff131a0",
-    "symbol": "SPY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 738.84,
-    "tp1": 746.2284000000001,
-    "tp2": 753.6168,
-    "tp3": 761.0052000000001,
-    "sl": 732.9292800000001,
-    "time": "2026-12-29 10:32:09",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e6b22f6037",
-    "symbol": "INJ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 4.996,
-    "tp1": 4.904754629091022,
-    "tp2": 4.813509258182043,
-    "tp3": 4.691848763636737,
-    "sl": 5.087245370908979,
-    "time": "2026-12-29 10:32:23",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "43d9f5a3d4",
-    "symbol": "COPPER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 5.494,
-    "tp1": 5.43906,
-    "tp2": 5.384119999999999,
-    "tp3": 5.32918,
-    "sl": 5.537952,
-    "time": "2026-12-29 10:32:23",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f34cbd3fab",
     "symbol": "INTCSTOCK",
     "direction": "long",
@@ -2014,26 +1954,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0c38daa2d9",
-    "symbol": "SOXS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 37.57,
-    "tp1": 36.647049426249744,
-    "tp2": 35.724098852499495,
-    "tp3": 34.493498087499155,
-    "sl": 38.49295057375026,
-    "time": "2026-12-29 16:32:45",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
