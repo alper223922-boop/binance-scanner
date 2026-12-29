@@ -380,46 +380,6 @@
     }
   },
   {
-    "id": "3474a175ea",
-    "symbol": "LTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 40.24,
-    "tp1": 39.625929437186066,
-    "tp2": 39.01185887437212,
-    "tp3": 38.19309812395354,
-    "sl": 40.85407056281394,
-    "time": "2026-12-28 13:32:20",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d93d1e949b",
-    "symbol": "POL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.05562,
-    "tp1": 0.05487971359763772,
-    "tp2": 0.05413942719527544,
-    "tp3": 0.053152378658792396,
-    "sl": 0.056360286402362285,
-    "time": "2026-12-28 13:32:20",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "1494863701",
     "symbol": "BLESS",
     "direction": "long",
@@ -2990,26 +2950,6 @@
     "tp3": 0.11518862250068825,
     "sl": 0.12572041324979352,
     "time": "2026-12-29 00:32:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "619d786bd3",
-    "symbol": "FRAX",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.468,
-    "tp1": 0.5211461938004603,
-    "tp2": 0.5742923876009206,
-    "tp3": 0.6451539793348676,
-    "sl": 0.4446,
-    "time": "2026-12-29 01:01:50",
     "status": "open",
     "closed_at": null,
     "notified": {
