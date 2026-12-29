@@ -420,46 +420,6 @@
     }
   },
   {
-    "id": "66863a1bba",
-    "symbol": "WLFI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.006327,
-    "tp1": 0.006218583481614567,
-    "tp2": 0.006110166963229135,
-    "tp3": 0.0059656116053818905,
-    "sl": 0.006435416518385433,
-    "time": "2026-12-28 23:32:28",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4d1ba59672",
-    "symbol": "QNT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 117.97,
-    "tp1": 116.1341771988626,
-    "tp2": 114.2983543977252,
-    "tp3": 111.85059066287535,
-    "sl": 119.8058228011374,
-    "time": "2026-12-28 23:32:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "e2e6313930",
     "symbol": "AAVE",
     "direction": "long",
@@ -1150,10 +1110,10 @@
     "tp3": 78.4245,
     "sl": 81.4968,
     "time": "2026-12-29 01:32:25",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1629,26 +1589,6 @@
     "tp2": 7.497235482584131,
     "tp3": 7.8607258043068855,
     "sl": 6.74344,
-    "time": "2026-12-29 03:02:30",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5bd52bc9e0",
-    "symbol": "UKOIL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 89.04,
-    "tp1": 89.9304,
-    "tp2": 90.8208,
-    "tp3": 91.7112,
-    "sl": 88.32768,
     "time": "2026-12-29 03:02:30",
     "status": "open",
     "closed_at": null,
@@ -3480,26 +3420,6 @@
     }
   },
   {
-    "id": "7d13b498d7",
-    "symbol": "CLO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.08451,
-    "tp1": 0.09056663924268948,
-    "tp2": 0.09662327848537898,
-    "tp3": 0.10469879747563163,
-    "sl": 0.0819747,
-    "time": "2026-12-29 11:02:26",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f34cbd3fab",
     "symbol": "INTCSTOCK",
     "direction": "long",
@@ -3670,11 +3590,11 @@
     "tp3": 0.010453091558128624,
     "sl": 0.008702840000000002,
     "time": "2026-12-29 11:32:06",
-    "status": "open",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
-      "tp1": false,
-      "tp2": false,
+      "tp1": true,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
