@@ -540,26 +540,6 @@
     }
   },
   {
-    "id": "59767560c6",
-    "symbol": "ETH",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1571.05,
-    "tp1": 1612.073949977072,
-    "tp2": 1653.0978999541444,
-    "tp3": 1707.796499923574,
-    "sl": 1530.0260500229278,
-    "time": "2026-12-29 07:01:54",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "3802314996",
     "symbol": "PLTRSTOCK",
     "direction": "long",
@@ -690,10 +670,10 @@
     "tp3": 0.09914396646855492,
     "sl": 0.1141652,
     "time": "2026-12-29 08:02:31",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -940,26 +920,6 @@
     }
   },
   {
-    "id": "466577b90a",
-    "symbol": "PUMPFUN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.003472,
-    "tp1": 0.0035776249544343056,
-    "tp2": 0.003683249908868612,
-    "tp3": 0.0038240831814476866,
-    "sl": 0.00336784,
-    "time": "2026-12-29 10:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b7f3f1658d",
     "symbol": "FILECOIN",
     "direction": "long",
@@ -1134,26 +1094,6 @@
     "closed_at": null,
     "notified": {
       "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1932a98d58",
-    "symbol": "SQQQ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 38.88,
-    "tp1": 38.47527227617638,
-    "tp2": 38.070544552352764,
-    "tp3": 37.53090758725461,
-    "sl": 39.28472772382362,
-    "time": "2026-12-29 11:32:19",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1890,10 +1830,10 @@
     "tp3": 111.60541265484161,
     "sl": 125.88537620354752,
     "time": "2026-12-29 15:02:09",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2030,11 +1970,11 @@
     "tp3": 40.49328586813911,
     "sl": 42.54301423955827,
     "time": "2026-12-29 15:02:37",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2149,26 +2089,6 @@
     "tp2": 4.896145940072094,
     "tp3": 5.326243233453489,
     "sl": 4.03845,
-    "time": "2026-12-29 16:01:57",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b6ba112ed0",
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 157.64,
-    "tp1": 160.7928,
-    "tp2": 163.94559999999998,
-    "tp3": 167.0984,
-    "sl": 155.10126152113003,
     "time": "2026-12-29 16:01:57",
     "status": "open",
     "closed_at": null,
@@ -3150,10 +3070,10 @@
     "tp3": 145.7051532719343,
     "sl": 155.9294540184197,
     "time": "2026-12-29 18:02:41",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
