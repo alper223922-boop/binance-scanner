@@ -1,25 +1,5 @@
 [
   {
-    "id": "98f95928bc",
-    "symbol": "RIVER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1.3752,
-    "tp1": 1.4960415347139113,
-    "tp2": 1.616883069427823,
-    "tp3": 1.778005115713038,
-    "sl": 1.30644,
-    "time": "2026-12-28 18:01:48",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f6318713f9",
     "symbol": "QQQSTOCK",
     "direction": "long",
@@ -574,86 +554,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ea2456325a",
-    "symbol": "ICNT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.3397,
-    "tp1": 0.3836371555791054,
-    "tp2": 0.42757431115821076,
-    "tp3": 0.48615718526368457,
-    "sl": 0.329509,
-    "time": "2026-12-29 06:02:07",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "095a038bea",
-    "symbol": "FARTCOIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06647,
-    "tp1": 0.06802626005617878,
-    "tp2": 0.06958252011235755,
-    "tp3": 0.07165753352059592,
-    "sl": 0.06491373994382123,
-    "time": "2026-12-29 06:02:07",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "88bfde8d75",
-    "symbol": "FRAX",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.3606,
-    "tp1": 0.3018496386170541,
-    "tp2": 0.2430992772341082,
-    "tp3": 0.16476546205684703,
-    "sl": 0.37141799999999997,
-    "time": "2026-12-29 06:02:29",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4bb49b19c3",
-    "symbol": "ZHIPUSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 50.75,
-    "tp1": 49.26029383534642,
-    "tp2": 47.77058767069283,
-    "tp3": 45.78431278448805,
-    "sl": 52.23970616465358,
-    "time": "2026-12-29 06:02:29",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1520,26 +1420,6 @@
     }
   },
   {
-    "id": "8c1f60cc41",
-    "symbol": "FIGHT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.024357,
-    "tp1": 0.02566853525912069,
-    "tp2": 0.026980070518241375,
-    "tp3": 0.028728784197068962,
-    "sl": 0.02362629,
-    "time": "2026-12-29 12:02:14",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "bc54c884b6",
     "symbol": "KORU",
     "direction": "short",
@@ -1710,11 +1590,11 @@
     "tp3": 0.30882843200534926,
     "sl": 0.3362214703983953,
     "time": "2026-12-29 12:32:43",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
