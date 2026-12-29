@@ -1460,26 +1460,6 @@
     }
   },
   {
-    "id": "293d0ae0f8",
-    "symbol": "BAN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06987,
-    "tp1": 0.07367586071403355,
-    "tp2": 0.07748172142806711,
-    "tp3": 0.08255620238011184,
-    "sl": 0.0677739,
-    "time": "2026-12-29 06:02:07",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "095a038bea",
     "symbol": "FARTCOIN",
     "direction": "long",
@@ -1730,10 +1710,10 @@
     "tp3": 1.6111657050778727,
     "sl": 1.350337,
     "time": "2026-12-29 07:32:07",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2975,26 +2955,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "3be785d12a",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.55633,
-    "tp1": 1.7781111479389287,
-    "tp2": 1.9998922958778576,
-    "tp3": 2.295600493129762,
-    "sl": 1.5096401,
-    "time": "2026-12-29 12:32:16",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
