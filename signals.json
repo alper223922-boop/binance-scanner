@@ -280,26 +280,6 @@
     }
   },
   {
-    "id": "e102fc4508",
-    "symbol": "KORU",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 6.009,
-    "tp1": 5.776054942477836,
-    "tp2": 5.543109884955672,
-    "tp3": 5.232516474926118,
-    "sl": 6.241945057522165,
-    "time": "2026-12-28 08:02:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "620f1803bc",
     "symbol": "MUU",
     "direction": "short",
@@ -1750,10 +1730,10 @@
     "tp3": 42.498488324855565,
     "sl": 37.49545350254333,
     "time": "2026-12-28 20:02:15",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
