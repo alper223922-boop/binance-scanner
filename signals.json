@@ -420,26 +420,6 @@
     }
   },
   {
-    "id": "f40df8a78f",
-    "symbol": "ANTHROPIC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 155.45,
-    "tp1": 153.34145551780796,
-    "tp2": 151.2329110356159,
-    "tp3": 148.42151839269317,
-    "sl": 157.55854448219202,
-    "time": "2026-12-28 14:32:17",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "aabaf0f57d",
     "symbol": "USARSTOCK",
     "direction": "long",
@@ -1390,10 +1370,10 @@
     "tp3": 0.14042047935258964,
     "sl": 0.1780149,
     "time": "2026-12-28 19:02:25",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2709,26 +2689,6 @@
     "tp2": 0.10827443253247543,
     "tp3": 0.10651738755412572,
     "sl": 0.11222778373376227,
-    "time": "2026-12-29 00:32:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1ecaeac910",
-    "symbol": "FILECOIN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.421,
-    "tp1": 0.41430514703499854,
-    "tp2": 0.4076102940699971,
-    "tp3": 0.3986838234499952,
-    "sl": 0.4276948529650014,
     "time": "2026-12-29 00:32:31",
     "status": "open",
     "closed_at": null,
