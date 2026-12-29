@@ -580,26 +580,6 @@
     }
   },
   {
-    "id": "9b840842ec",
-    "symbol": "KORU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 6.044,
-    "tp1": 5.8910243083986655,
-    "tp2": 5.7380486167973315,
-    "tp3": 5.534081027995552,
-    "sl": 6.196975691601334,
-    "time": "2026-12-28 14:32:17",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "87311c8b69",
     "symbol": "SILVER",
     "direction": "short",
@@ -1940,26 +1920,6 @@
     }
   },
   {
-    "id": "28e130bc80",
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 124.85,
-    "tp1": 123.60149999999999,
-    "tp2": 122.353,
-    "tp3": 121.1045,
-    "sl": 125.86515471815126,
-    "time": "2026-12-28 19:53:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "e0e31122da",
     "symbol": "TSMSTOCK",
     "direction": "short",
@@ -2130,10 +2090,10 @@
     "tp3": 33.32038732734851,
     "sl": 37.99988380179545,
     "time": "2026-12-28 20:02:28",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
