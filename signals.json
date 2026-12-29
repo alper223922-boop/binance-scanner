@@ -640,46 +640,6 @@
     }
   },
   {
-    "id": "61061f5442",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 135.0,
-    "tp1": 133.1734866977194,
-    "tp2": 131.34697339543877,
-    "tp3": 128.9116223257313,
-    "sl": 136.8265133022806,
-    "time": "2026-12-29 04:32:04",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c07956a111",
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.5325,
-    "tp1": 0.4709865972704897,
-    "tp2": 0.40947319454097936,
-    "tp3": 0.32745532423496565,
-    "sl": 0.5484749999999999,
-    "time": "2026-12-29 04:32:04",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "91e397326a",
     "symbol": "KAS",
     "direction": "short",
@@ -2915,26 +2875,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7d0cda4d37",
-    "symbol": "PLAY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.010355,
-    "tp1": 0.01106340711476815,
-    "tp2": 0.011771814229536303,
-    "tp3": 0.012716357049227172,
-    "sl": 0.01004435,
-    "time": "2026-12-29 15:32:19",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
