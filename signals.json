@@ -580,26 +580,6 @@
     }
   },
   {
-    "id": "85664dbd68",
-    "symbol": "UNI",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 4.692,
-    "tp1": 4.883487651797807,
-    "tp2": 5.074975303595614,
-    "tp3": 5.330292172659356,
-    "sl": 4.500512348202193,
-    "time": "2026-12-29 07:01:54",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "94fb7a5d32",
     "symbol": "TESLA",
     "direction": "short",
@@ -790,11 +770,11 @@
     "tp3": 0.22928021320142686,
     "sl": 0.25088593603957193,
     "time": "2026-12-29 08:02:31",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2949,26 +2929,6 @@
     "tp2": 129.35327896839692,
     "tp3": 127.3754649473282,
     "sl": 133.80336051580153,
-    "time": "2026-12-29 17:02:36",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8c3748a6fa",
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4154,
-    "tp1": 0.36095804192706493,
-    "tp2": 0.3065160838541298,
-    "tp3": 0.23392680642354968,
-    "sl": 0.42786199999999996,
     "time": "2026-12-29 17:02:36",
     "status": "open",
     "closed_at": null,
