@@ -1,25 +1,5 @@
 [
   {
-    "id": "e461df7ca9",
-    "symbol": "ETH",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1557.74,
-    "tp1": 1600.1455101263555,
-    "tp2": 1642.5510202527107,
-    "tp3": 1699.0917004211847,
-    "sl": 1515.3344898736445,
-    "time": "2026-12-28 06:01:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4b7123829a",
     "symbol": "UNI",
     "direction": "long",
@@ -455,26 +435,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "fa93794075",
-    "symbol": "CRWVSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 56.65,
-    "tp1": 57.71584978477631,
-    "tp2": 58.781699569552615,
-    "tp3": 60.20283261592103,
-    "sl": 55.58415021522369,
-    "time": "2026-12-28 18:02:11",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2970,10 +2930,10 @@
     "tp3": 1448.3757,
     "sl": 1394.1598413460224,
     "time": "2026-12-29 04:02:13",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3290,26 +3250,6 @@
     "tp3": 0.41110088377159526,
     "sl": 0.44918973486852143,
     "time": "2026-12-29 05:32:19",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "396f545224",
-    "symbol": "FRAX",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.3588,
-    "tp1": 0.4224964673847767,
-    "tp2": 0.4861929347695534,
-    "tp3": 0.5711215579492557,
-    "sl": 0.34086,
-    "time": "2026-12-29 06:01:43",
     "status": "open",
     "closed_at": null,
     "notified": {
