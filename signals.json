@@ -220,26 +220,6 @@
     }
   },
   {
-    "id": "620f1803bc",
-    "symbol": "MUU",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 12.64,
-    "tp1": 12.191141849702582,
-    "tp2": 11.742283699405162,
-    "tp3": 11.14380616567527,
-    "sl": 13.088858150297419,
-    "time": "2026-12-28 09:01:56",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "1229ba132f",
     "symbol": "XLM",
     "direction": "short",
@@ -560,26 +540,6 @@
     }
   },
   {
-    "id": "4b072aaa5d",
-    "symbol": "MUU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 12.69,
-    "tp1": 12.286477588612872,
-    "tp2": 11.882955177225742,
-    "tp3": 11.344925295376239,
-    "sl": 13.070699999999999,
-    "time": "2026-12-28 16:02:40",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "43a6ca0e37",
     "symbol": "GPROSTOCK",
     "direction": "long",
@@ -790,11 +750,11 @@
     "tp3": 59.58753473755174,
     "sl": 56.57473957873448,
     "time": "2026-12-28 17:02:22",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -970,11 +930,11 @@
     "tp3": 60.20283261592103,
     "sl": 55.58415021522369,
     "time": "2026-12-28 18:02:11",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1390,10 +1350,10 @@
     "tp3": 14.855061130254288,
     "sl": 13.535481660923713,
     "time": "2026-12-28 20:02:15",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
