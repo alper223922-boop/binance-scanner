@@ -1,45 +1,5 @@
 [
   {
-    "id": "d2da19583c",
-    "symbol": "DRAM",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 39.95,
-    "tp1": 39.151,
-    "tp2": 38.352000000000004,
-    "tp3": 37.50980243678717,
-    "sl": 40.682059268963854,
-    "time": "2026-12-28 22:02:00",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b4386b5b88",
-    "symbol": "SNXX",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 14.9,
-    "tp1": 14.107200191751126,
-    "tp2": 13.31440038350225,
-    "tp3": 12.257333972503748,
-    "sl": 15.645,
-    "time": "2026-12-28 22:02:00",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "aae605cc52",
     "symbol": "SOL",
     "direction": "long",
@@ -360,26 +320,6 @@
     }
   },
   {
-    "id": "5e2baf3a48",
-    "symbol": "INTCSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 58.57,
-    "tp1": 59.7414,
-    "tp2": 60.9128,
-    "tp3": 62.20459125673472,
-    "sl": 57.47962262297958,
-    "time": "2026-12-29 04:01:44",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "43b7d710bb",
     "symbol": "ARB",
     "direction": "short",
@@ -574,106 +514,6 @@
     "closed_at": null,
     "notified": {
       "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b94428431d",
-    "symbol": "TRUMPOFFICIAL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.7561,
-    "tp1": 0.76924746431347,
-    "tp2": 0.78239492862694,
-    "tp3": 0.7999248810449,
-    "sl": 0.74295253568653,
-    "time": "2026-12-29 10:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2fd21cd502",
-    "symbol": "ICP",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.41,
-    "tp1": 1.4342253510556284,
-    "tp2": 1.4584507021112572,
-    "tp3": 1.4907511701854286,
-    "sl": 1.3857746489443714,
-    "time": "2026-12-29 10:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b7f3f1658d",
-    "symbol": "FILECOIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.4325,
-    "tp1": 0.439406826772301,
-    "tp2": 0.44631365354460195,
-    "tp3": 0.45552275590767,
-    "sl": 0.425593173227699,
-    "time": "2026-12-29 10:02:28",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9d5a8d24e5",
-    "symbol": "SKYAI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0412,
-    "tp1": 0.032150840038110896,
-    "tp2": 0.023101680076221796,
-    "tp3": 0.011036133460369659,
-    "sl": 0.042436,
-    "time": "2026-12-29 10:02:47",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e7cb9e7a89",
-    "symbol": "BCH",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 182.59,
-    "tp1": 180.1147980405765,
-    "tp2": 177.63959608115297,
-    "tp3": 174.33932680192163,
-    "sl": 185.06520195942352,
-    "time": "2026-12-29 10:02:47",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3610,26 +3450,6 @@
     "tp3": 0.23841936819073775,
     "sl": 0.2669941895427787,
     "time": "2026-12-29 21:02:12",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ef1cad1241",
-    "symbol": "HOME",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.015432,
-    "tp1": 0.01685153311826958,
-    "tp2": 0.018271066236539162,
-    "tp3": 0.020163777060898606,
-    "sl": 0.01496904,
-    "time": "2026-12-29 21:31:56",
     "status": "open",
     "closed_at": null,
     "notified": {
