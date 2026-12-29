@@ -1,45 +1,5 @@
 [
   {
-    "id": "9cac391382",
-    "symbol": "NVIDIA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 140.87,
-    "tp1": 143.6874,
-    "tp2": 146.50480000000002,
-    "tp3": 149.3222,
-    "sl": 138.39613788271825,
-    "time": "2026-12-28 17:01:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4edfcf7c48",
-    "symbol": "SPY",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 738.48,
-    "tp1": 753.2496,
-    "tp2": 768.0192000000001,
-    "tp3": 782.7888,
-    "sl": 732.57216,
-    "time": "2026-12-28 17:01:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "98f95928bc",
     "symbol": "RIVER",
     "direction": "long",
@@ -170,10 +130,10 @@
     "tp3": 37.50980243678717,
     "sl": 40.682059268963854,
     "time": "2026-12-28 22:02:00",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -470,10 +430,10 @@
     "tp3": 86.54935848730801,
     "sl": 96.7291924538076,
     "time": "2026-12-29 02:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -640,26 +600,6 @@
     }
   },
   {
-    "id": "91e397326a",
-    "symbol": "KAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02248,
-    "tp1": 0.02203866824568914,
-    "tp2": 0.02159733649137828,
-    "tp3": 0.02100889415229713,
-    "sl": 0.02292133175431086,
-    "time": "2026-12-29 05:02:33",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f704f03a2e",
     "symbol": "AAPLSTOCK",
     "direction": "short",
@@ -669,26 +609,6 @@
     "tp2": 337.218,
     "tp3": 333.77700000000004,
     "sl": 346.8528,
-    "time": "2026-12-29 05:32:19",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7a2afa95f0",
-    "symbol": "UVXY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 15.6,
-    "tp1": 15.350777880507994,
-    "tp2": 15.10155576101599,
-    "tp3": 14.769259601693316,
-    "sl": 15.849222119492005,
     "time": "2026-12-29 05:32:19",
     "status": "open",
     "closed_at": null,
@@ -1880,26 +1800,6 @@
     }
   },
   {
-    "id": "52e354f5b1",
-    "symbol": "NVIDIA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 141.69,
-    "tp1": 143.1069,
-    "tp2": 144.5238,
-    "tp3": 145.9407,
-    "sl": 140.55648,
-    "time": "2026-12-29 12:32:16",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f91d9d11fa",
     "symbol": "SPCXSTOCK",
     "direction": "long",
@@ -2750,10 +2650,10 @@
     "tp3": 115.83733650578294,
     "sl": 124.61579904826512,
     "time": "2026-12-29 15:02:37",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
