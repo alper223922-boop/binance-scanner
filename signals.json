@@ -1360,26 +1360,6 @@
     }
   },
   {
-    "id": "d263909cd6",
-    "symbol": "TQQQ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 54.07,
-    "tp1": 54.69223974886226,
-    "tp2": 55.31447949772451,
-    "tp3": 56.14413249620752,
-    "sl": 53.447760251137744,
-    "time": "2026-12-29 02:02:20",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "8bbb2d3c08",
     "symbol": "LTC",
     "direction": "short",
@@ -1820,46 +1800,6 @@
     }
   },
   {
-    "id": "e064a1922c",
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 155.71,
-    "tp1": 157.2671,
-    "tp2": 158.82420000000002,
-    "tp3": 160.3813,
-    "sl": 154.46432000000001,
-    "time": "2026-12-29 04:02:13",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "927d29a7ac",
-    "symbol": "NBISSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 95.06,
-    "tp1": 96.4121379267437,
-    "tp2": 97.76427585348739,
-    "tp3": 99.56712642247898,
-    "sl": 93.70786207325631,
-    "time": "2026-12-29 04:02:13",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6c508f891a",
     "symbol": "NEAR",
     "direction": "long",
@@ -1970,10 +1910,10 @@
     "tp3": 0.32745532423496565,
     "sl": 0.5484749999999999,
     "time": "2026-12-29 04:32:04",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2210,10 +2150,10 @@
     "tp3": 2.3543904628687313,
     "sl": 2.5765728611393808,
     "time": "2026-12-29 06:02:29",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2315,26 +2255,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "25dac60bdd",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.98766,
-    "tp1": 1.1695350973905068,
-    "tp2": 1.3514101947810135,
-    "tp3": 1.5939103246350226,
-    "sl": 0.9580301999999999,
-    "time": "2026-12-29 07:02:13",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
