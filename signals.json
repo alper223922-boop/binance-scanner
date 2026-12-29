@@ -310,10 +310,10 @@
     "tp3": 42.75290612411632,
     "sl": 34.79945,
     "time": "2026-12-28 20:01:49",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1480,26 +1480,6 @@
     }
   },
   {
-    "id": "80d63389e0",
-    "symbol": "BNCSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.944,
-    "tp1": 2.898422733970876,
-    "tp2": 2.8528454679417523,
-    "tp3": 2.7920757799029206,
-    "sl": 2.9895772660291238,
-    "time": "2026-12-29 01:32:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f51fab5c4d",
     "symbol": "WLD",
     "direction": "long",
@@ -2610,11 +2590,11 @@
     "tp3": 978.6210911855826,
     "sl": 941.4006726443253,
     "time": "2026-12-29 06:02:07",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2650,10 +2630,10 @@
     "tp3": 0.08255620238011184,
     "sl": 0.0677739,
     "time": "2026-12-29 06:02:07",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
