@@ -410,10 +410,10 @@
     "tp3": 114.5110177705214,
     "sl": 124.76669466884358,
     "time": "2026-12-29 00:02:38",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -510,10 +510,10 @@
     "tp3": 812.1814952126124,
     "sl": 889.5555514362163,
     "time": "2026-12-29 00:02:38",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -930,10 +930,10 @@
     "tp3": 128.9116223257313,
     "sl": 136.8265133022806,
     "time": "2026-12-29 04:32:04",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2240,26 +2240,6 @@
     }
   },
   {
-    "id": "161a6c88ef",
-    "symbol": "PLAY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.008972,
-    "tp1": 0.009416327467438588,
-    "tp2": 0.009860654934877176,
-    "tp3": 0.010453091558128624,
-    "sl": 0.008702840000000002,
-    "time": "2026-12-29 11:32:06",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6c2174d91b",
     "symbol": "TSMSTOCK",
     "direction": "long",
@@ -2510,10 +2490,10 @@
     "tp3": 159.135,
     "sl": 153.264,
     "time": "2026-12-29 12:32:16",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2529,26 +2509,6 @@
     "tp2": 885.0030934018451,
     "tp3": 899.4451556697419,
     "sl": 852.5084532990775,
-    "time": "2026-12-29 12:32:16",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b39d0d3377",
-    "symbol": "DRAM",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 39.93,
-    "tp1": 40.329299999999996,
-    "tp2": 40.7286,
-    "tp3": 41.22251193192309,
-    "sl": 39.542246420423076,
     "time": "2026-12-29 12:32:16",
     "status": "open",
     "closed_at": null,
