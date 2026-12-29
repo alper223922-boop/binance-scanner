@@ -750,11 +750,11 @@
     "tp3": 5.354915819517133,
     "sl": 4.85192525414486,
     "time": "2026-12-28 17:02:22",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1900,26 +1900,6 @@
     }
   },
   {
-    "id": "9570167e40",
-    "symbol": "RENDER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.988,
-    "tp1": 0.9729103555224499,
-    "tp2": 0.9578207110448997,
-    "tp3": 0.9377011850748328,
-    "sl": 1.0030896444775501,
-    "time": "2026-12-28 23:32:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4d1ba59672",
     "symbol": "QNT",
     "direction": "short",
@@ -2489,26 +2469,6 @@
     "tp2": 0.10827443253247543,
     "tp3": 0.10651738755412572,
     "sl": 0.11222778373376227,
-    "time": "2026-12-29 00:32:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9d16b9c6e1",
-    "symbol": "ADA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.123,
-    "tp1": 0.12125462951895113,
-    "tp2": 0.11950925903790226,
-    "tp3": 0.11718209839650376,
-    "sl": 0.12474537048104886,
     "time": "2026-12-29 00:32:31",
     "status": "open",
     "closed_at": null,
