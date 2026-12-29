@@ -460,26 +460,6 @@
     }
   },
   {
-    "id": "0ca52d4ffd",
-    "symbol": "SPCXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 153.51,
-    "tp1": 151.93346596792824,
-    "tp2": 150.35693193585647,
-    "tp3": 148.2548865597608,
-    "sl": 155.08653403207174,
-    "time": "2026-12-28 15:02:47",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "0cc706a53a",
     "symbol": "NGAS",
     "direction": "short",
@@ -1480,26 +1460,6 @@
     }
   },
   {
-    "id": "e0e31122da",
-    "symbol": "TSMSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 346.79,
-    "tp1": 343.32210000000003,
-    "tp2": 339.8542,
-    "tp3": 336.3863,
-    "sl": 349.56432,
-    "time": "2026-12-28 19:53:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "82f6c72e41",
     "symbol": "VVV",
     "direction": "long",
@@ -1970,10 +1930,10 @@
     "tp3": 0.005726371927519319,
     "sl": 0.00425927,
     "time": "2026-12-28 22:02:10",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2990,26 +2950,6 @@
     "tp3": 4.677232509432314,
     "sl": 5.0266302471703055,
     "time": "2026-12-29 01:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2319f70b76",
-    "symbol": "PENDLE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.0346,
-    "tp1": 1.0619479669628467,
-    "tp2": 1.0892959339256931,
-    "tp3": 1.1257598898761554,
-    "sl": 1.0072520330371533,
-    "time": "2026-12-29 01:31:50",
     "status": "open",
     "closed_at": null,
     "notified": {
