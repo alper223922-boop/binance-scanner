@@ -1070,10 +1070,10 @@
     "tp3": 40.258579439772326,
     "sl": 35.406940000000006,
     "time": "2026-12-28 19:52:44",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2440,26 +2440,6 @@
     }
   },
   {
-    "id": "073f834e11",
-    "symbol": "HBAR",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04581,
-    "tp1": 0.04514114268670823,
-    "tp2": 0.04447228537341646,
-    "tp3": 0.04358047562236077,
-    "sl": 0.046478857313291766,
-    "time": "2026-12-29 01:32:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "0e34cd9327",
     "symbol": "ARB",
     "direction": "short",
@@ -2729,26 +2709,6 @@
     "tp2": 55.31447949772451,
     "tp3": 56.14413249620752,
     "sl": 53.447760251137744,
-    "time": "2026-12-29 02:02:20",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cb11f45c09",
-    "symbol": "BLESS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.01146,
-    "tp1": 0.012134962482924436,
-    "tp2": 0.012809924965848872,
-    "tp3": 0.013709874943081454,
-    "sl": 0.0111162,
     "time": "2026-12-29 02:02:20",
     "status": "open",
     "closed_at": null,
