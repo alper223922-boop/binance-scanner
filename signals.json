@@ -400,106 +400,6 @@
     }
   },
   {
-    "id": "43a6ca0e37",
-    "symbol": "GPROSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.893,
-    "tp1": 0.9321515652145472,
-    "tp2": 0.9713031304290946,
-    "tp3": 1.0235052173818242,
-    "sl": 0.86621,
-    "time": "2026-12-28 16:32:06",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cb6524b56e",
-    "symbol": "KAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0225,
-    "tp1": 0.022033361838784103,
-    "tp2": 0.021566723677568202,
-    "tp3": 0.02094453946261367,
-    "sl": 0.022966638161215896,
-    "time": "2026-12-28 16:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d8082aaf54",
-    "symbol": "SKYAI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.06777,
-    "tp1": 0.05651490246507744,
-    "tp2": 0.045259804930154884,
-    "tp3": 0.03025300821692481,
-    "sl": 0.06980309999999999,
-    "time": "2026-12-28 16:32:41",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "65e135f1fc",
-    "symbol": "ANUU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 41.12,
-    "tp1": 39.74687048514703,
-    "tp2": 38.37374097029406,
-    "tp3": 36.542901617156765,
-    "sl": 42.3536,
-    "time": "2026-12-28 16:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9bce4afdff",
-    "symbol": "MSFTSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 464.71,
-    "tp1": 460.06289999999996,
-    "tp2": 455.4158,
-    "tp3": 450.76869999999997,
-    "sl": 468.42767999999995,
-    "time": "2026-12-28 16:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "9cac391382",
     "symbol": "NVIDIA",
     "direction": "long",
@@ -1230,11 +1130,11 @@
     "tp3": 0.3435624424990066,
     "sl": 0.246574,
     "time": "2026-12-28 20:31:57",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1530,11 +1430,11 @@
     "tp3": 0.023533290346792843,
     "sl": 0.0173921,
     "time": "2026-12-28 22:32:04",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
