@@ -180,26 +180,6 @@
     }
   },
   {
-    "id": "dcfcddc315",
-    "symbol": "FET",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.07328,
-    "tp1": 0.0701135752328487,
-    "tp2": 0.06694715046569738,
-    "tp3": 0.06272525077616231,
-    "sl": 0.0764464247671513,
-    "time": "2026-12-28 08:02:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "bb89d73ecb",
     "symbol": "DOGE",
     "direction": "short",
@@ -2440,26 +2420,6 @@
     }
   },
   {
-    "id": "01357c5684",
-    "symbol": "ORDI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.166,
-    "tp1": 2.1339977983825174,
-    "tp2": 2.1019955967650343,
-    "tp3": 2.0593259946083906,
-    "sl": 2.1980022016174825,
-    "time": "2026-12-29 01:32:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4da42698b1",
     "symbol": "USOIL",
     "direction": "short",
@@ -2710,11 +2670,11 @@
     "tp3": 4.945716160940527,
     "sl": 4.517085151717842,
     "time": "2026-12-29 02:02:20",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
