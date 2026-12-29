@@ -1560,26 +1560,6 @@
     }
   },
   {
-    "id": "56efca655b",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.92,
-    "tp1": 1.0850239495016143,
-    "tp2": 1.2500478990032287,
-    "tp3": 1.4700798316720476,
-    "sl": 0.874,
-    "time": "2026-12-29 03:02:04",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "0591f10484",
     "symbol": "BTC",
     "direction": "long",
@@ -2310,10 +2290,10 @@
     "tp3": 65.78163306164114,
     "sl": 69.59631008150765,
     "time": "2026-12-29 06:02:29",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
