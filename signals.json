@@ -1410,10 +1410,10 @@
     "tp3": 1.0622197817787755,
     "sl": 0.87785,
     "time": "2026-12-29 05:02:19",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1950,26 +1950,6 @@
     "tp3": 0.11580543166666975,
     "sl": 0.10433237049999908,
     "time": "2026-12-29 08:02:07",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "94f3c4060c",
-    "symbol": "ASTER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.3911,
-    "tp1": 0.38715080056247664,
-    "tp2": 0.3832016011249533,
-    "tp3": 0.3779360018749221,
-    "sl": 0.39504919943752337,
-    "time": "2026-12-29 08:02:31",
     "status": "open",
     "closed_at": null,
     "notified": {
