@@ -50,11 +50,11 @@
     "tp3": 4.989375332704387,
     "sl": 4.273887400188684,
     "time": "2026-12-28 07:01:38",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -340,86 +340,6 @@
     }
   },
   {
-    "id": "7afb26e5c1",
-    "symbol": "CRCLSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 46.57,
-    "tp1": 45.910294128834664,
-    "tp2": 45.25058825766933,
-    "tp3": 44.37098042944888,
-    "sl": 47.229705871165336,
-    "time": "2026-12-28 15:32:32",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8ce105df7d",
-    "symbol": "BTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 48887.7,
-    "tp1": 48291.353890205515,
-    "tp2": 47695.00778041103,
-    "tp3": 46899.87963401838,
-    "sl": 49484.04610979448,
-    "time": "2026-12-28 15:32:32",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "51cc466818",
-    "symbol": "MUSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 745.75,
-    "tp1": 734.3981865050972,
-    "tp2": 723.0463730101944,
-    "tp3": 707.9106216836574,
-    "sl": 757.1018134949028,
-    "time": "2026-12-28 15:32:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "996ba758b8",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 135.55,
-    "tp1": 134.05642223228242,
-    "tp2": 132.56284446456485,
-    "tp3": 130.5714074409414,
-    "sl": 137.0435777677176,
-    "time": "2026-12-28 15:32:32",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6a661cb7c1",
     "symbol": "ANUU",
     "direction": "long",
@@ -489,26 +409,6 @@
     "tp2": 3.4381043901774595e-06,
     "tp3": 3.2682406502957663e-06,
     "sl": 3.82029780491127e-06,
-    "time": "2026-12-28 16:02:34",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0e3f639fbd",
-    "symbol": "LINK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 7.458,
-    "tp1": 7.250526153931943,
-    "tp2": 7.043052307863887,
-    "tp3": 6.766420513106478,
-    "sl": 7.665473846068057,
     "time": "2026-12-28 16:02:34",
     "status": "open",
     "closed_at": null,
@@ -670,26 +570,6 @@
     "tp3": 782.7888,
     "sl": 732.57216,
     "time": "2026-12-28 17:01:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1cb98cb5eb",
-    "symbol": "ARB",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.09585,
-    "tp1": 0.09201236316629328,
-    "tp2": 0.08817472633258656,
-    "tp3": 0.0830578772209776,
-    "sl": 0.09968763683370672,
-    "time": "2026-12-28 17:02:10",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -1160,26 +1040,6 @@
     }
   },
   {
-    "id": "1fd65ade18",
-    "symbol": "TQQQ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 53.68,
-    "tp1": 52.97635108985228,
-    "tp2": 52.27270217970456,
-    "tp3": 51.334503632840935,
-    "sl": 54.38364891014772,
-    "time": "2026-12-28 19:02:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "2c1e018b2d",
     "symbol": "PIEVERSE",
     "direction": "long",
@@ -1580,26 +1440,6 @@
     }
   },
   {
-    "id": "69ccb20a75",
-    "symbol": "ETH",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1561.99,
-    "tp1": 1543.5286764999985,
-    "tp2": 1525.067352999997,
-    "tp3": 1500.4522549999951,
-    "sl": 1580.4513235000015,
-    "time": "2026-12-28 21:32:13",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "d2da19583c",
     "symbol": "DRAM",
     "direction": "short",
@@ -1770,26 +1610,6 @@
     "tp3": 358.44,
     "sl": 345.216,
     "time": "2026-12-28 23:02:20",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1a359ccbea",
-    "symbol": "FLOKI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.452e-05,
-    "tp1": 1.4316242073961863e-05,
-    "tp2": 1.4112484147923725e-05,
-    "tp3": 1.384080691320621e-05,
-    "sl": 1.4723757926038136e-05,
-    "time": "2026-12-28 23:02:47",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -2460,26 +2280,6 @@
     }
   },
   {
-    "id": "c3255434cd",
-    "symbol": "LINK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 7.53,
-    "tp1": 7.424917005282601,
-    "tp2": 7.3198340105652,
-    "tp3": 7.179723350942001,
-    "sl": 7.6350829947174,
-    "time": "2026-12-29 00:32:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "fc95f3f233",
     "symbol": "SKYAI",
     "direction": "short",
@@ -2990,10 +2790,10 @@
     "tp3": 102.90298323423072,
     "sl": 94.65710502973079,
     "time": "2026-12-29 02:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
