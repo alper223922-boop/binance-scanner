@@ -1900,26 +1900,6 @@
     }
   },
   {
-    "id": "69d3f66994",
-    "symbol": "EWY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 126.11,
-    "tp1": 127.3711,
-    "tp2": 128.6322,
-    "tp3": 129.8933,
-    "sl": 125.10112,
-    "time": "2026-12-29 16:02:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "12a7bbfbfc",
     "symbol": "ADA",
     "direction": "short",
@@ -2270,11 +2250,11 @@
     "tp3": 11.21662849403938,
     "sl": 12.586011451788185,
     "time": "2026-12-29 16:32:45",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
