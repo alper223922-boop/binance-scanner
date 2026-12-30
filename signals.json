@@ -2190,11 +2190,11 @@
     "tp3": 892.6919303278739,
     "sl": 936.1614209016378,
     "time": "2026-12-30 06:32:34",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2410,10 +2410,10 @@
     "tp3": 0.05479972249534909,
     "sl": 0.0477531,
     "time": "2026-12-30 07:02:18",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2630,10 +2630,10 @@
     "tp3": 0.05512972249534909,
     "sl": 0.048073199999999996,
     "time": "2026-12-30 07:02:27",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3040,26 +3040,6 @@
     }
   },
   {
-    "id": "c7617b75c9",
-    "symbol": "PENGU",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.003668,
-    "tp1": 0.0037927911087001767,
-    "tp2": 0.003917582217400354,
-    "tp3": 0.004083970362333923,
-    "sl": 0.0035579599999999998,
-    "time": "2026-12-30 08:02:09",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "34e24c321b",
     "symbol": "ETH",
     "direction": "long",
@@ -3229,26 +3209,6 @@
     "tp2": 213.2718,
     "tp3": 215.3627,
     "sl": 207.41728,
-    "time": "2026-12-30 08:32:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7e52152185",
-    "symbol": "RIVER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.698,
-    "tp1": 1.7830574723437311,
-    "tp2": 1.8681149446874623,
-    "tp3": 1.981524907812437,
-    "sl": 1.64706,
     "time": "2026-12-30 08:32:05",
     "status": "open",
     "closed_at": null,
