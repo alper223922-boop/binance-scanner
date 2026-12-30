@@ -1,25 +1,5 @@
 [
   {
-    "id": "fc95f3f233",
-    "symbol": "SKYAI",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.06123,
-    "tp1": 0.04140944368217199,
-    "tp2": 0.02158888736434398,
-    "tp3": -0.004838521059426705,
-    "sl": 0.0642915,
-    "time": "2026-12-29 01:02:04",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6744cf5b9f",
     "symbol": "USOIL",
     "direction": "short",
@@ -410,86 +390,6 @@
     "tp3": 39.724399999999996,
     "sl": 42.84490121044195,
     "time": "2026-12-29 13:01:54",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "848894835b",
-    "symbol": "ZRX",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0642,
-    "tp1": 0.06710866003162307,
-    "tp2": 0.07001732006324614,
-    "tp3": 0.07389553343874357,
-    "sl": 0.062273999999999996,
-    "time": "2026-12-29 13:02:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f877351cd5",
-    "symbol": "DOGE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04634,
-    "tp1": 0.045699740793362684,
-    "tp2": 0.04505948158672536,
-    "tp3": 0.04420580264454227,
-    "sl": 0.046980259206637315,
-    "time": "2026-12-29 13:02:49",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6249ce6ec2",
-    "symbol": "BLESS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.010994,
-    "tp1": 0.01038119206266351,
-    "tp2": 0.00976838412532702,
-    "tp3": 0.008951306875545031,
-    "sl": 0.01132382,
-    "time": "2026-12-29 13:02:49",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "afa0a95483",
-    "symbol": "UKOIL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 88.08,
-    "tp1": 87.1992,
-    "tp2": 86.3184,
-    "tp3": 85.4376,
-    "sl": 88.78464,
-    "time": "2026-12-29 13:02:49",
     "status": "tp1",
     "closed_at": null,
     "notified": {
@@ -2810,10 +2710,10 @@
     "tp3": 0.06607321525808661,
     "sl": 0.0556295,
     "time": "2026-12-29 22:02:00",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
