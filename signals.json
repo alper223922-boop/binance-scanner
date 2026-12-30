@@ -600,66 +600,6 @@
     }
   },
   {
-    "id": "dd3dacc5f7",
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 155.3,
-    "tp1": 156.853,
-    "tp2": 158.406,
-    "tp3": 160.16602643218783,
-    "sl": 153.84019207034368,
-    "time": "2026-12-30 01:32:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a13b028e0b",
-    "symbol": "INTCSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 57.75,
-    "tp1": 58.3275,
-    "tp2": 58.905,
-    "tp3": 59.57587194428679,
-    "sl": 57.20223841671396,
-    "time": "2026-12-30 01:32:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ab2597350b",
-    "symbol": "UKOIL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 86.67,
-    "tp1": 85.80330000000001,
-    "tp2": 84.9366,
-    "tp3": 84.0699,
-    "sl": 87.36336,
-    "time": "2026-12-30 01:32:22",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "71c175567d",
     "symbol": "AMDSTOCK",
     "direction": "long",
@@ -734,26 +674,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d164094de4",
-    "symbol": "ASTER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.3894,
-    "tp1": 0.3852258525282459,
-    "tp2": 0.3810517050564918,
-    "tp3": 0.375486175094153,
-    "sl": 0.3935741474717541,
-    "time": "2026-12-30 02:32:08",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1610,26 +1530,6 @@
     "tp3": 360.8399,
     "sl": 347.52736,
     "time": "2026-12-30 06:02:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "063940d139",
-    "symbol": "KAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02126,
-    "tp1": 0.020800313753553214,
-    "tp2": 0.02034062750710643,
-    "tp3": 0.019727712511844048,
-    "sl": 0.02171968624644679,
-    "time": "2026-12-30 06:02:46",
     "status": "open",
     "closed_at": null,
     "notified": {
