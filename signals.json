@@ -680,26 +680,6 @@
     }
   },
   {
-    "id": "e65142dde5",
-    "symbol": "SKHYSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 116.92,
-    "tp1": 115.41580702504933,
-    "tp2": 113.91161405009866,
-    "tp3": 111.9060234168311,
-    "sl": 118.42419297495067,
-    "time": "2026-12-29 19:32:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "3080a90134",
     "symbol": "TESLA",
     "direction": "short",
@@ -770,26 +750,6 @@
     "tp3": 0.06237143610840691,
     "sl": 0.07564256916747793,
     "time": "2026-12-29 19:45:45",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "696fb166d5",
-    "symbol": "COPPER",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 5.434,
-    "tp1": 5.3253200000000005,
-    "tp2": 5.21664,
-    "tp3": 5.10796,
-    "sl": 5.491835703036497,
-    "time": "2026-12-29 20:01:52",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -1820,26 +1780,6 @@
     }
   },
   {
-    "id": "160c9e8d2c",
-    "symbol": "KORU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 6.018,
-    "tp1": 5.895315944632947,
-    "tp2": 5.772631889265893,
-    "tp3": 5.60905314877649,
-    "sl": 6.1406840553670525,
-    "time": "2026-12-30 02:02:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "58d708184c",
     "symbol": "XAU",
     "direction": "short",
@@ -2570,11 +2510,11 @@
     "tp3": 160.9095530902154,
     "sl": 178.30413407293537,
     "time": "2026-12-30 05:02:44",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2630,26 +2570,6 @@
     "tp3": 5.206216148272265,
     "sl": 4.556478,
     "time": "2026-12-30 05:31:57",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2595515434",
-    "symbol": "SKHYNIXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 842.3,
-    "tp1": 833.2323454905579,
-    "tp2": 824.1646909811159,
-    "tp3": 812.0744849685265,
-    "sl": 851.367654509442,
-    "time": "2026-12-30 05:32:32",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -2889,26 +2809,6 @@
     "tp2": 50889.03503486056,
     "tp3": 52355.72505810093,
     "sl": 47588.98248256972,
-    "time": "2026-12-30 06:02:00",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c4b947114a",
-    "symbol": "TAO",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 170.0,
-    "tp1": 177.1389976865883,
-    "tp2": 184.27799537317662,
-    "tp3": 193.79665895529436,
-    "sl": 162.8610023134117,
     "time": "2026-12-30 06:02:00",
     "status": "open",
     "closed_at": null,
