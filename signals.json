@@ -2850,11 +2850,11 @@
     "tp3": 0.2028343909738781,
     "sl": 0.1674026,
     "time": "2026-12-30 09:02:08",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3809,26 +3809,6 @@
     "tp2": 5.804490930636639,
     "tp3": 7.060411551061065,
     "sl": 3.8029916999999998,
-    "time": "2026-12-30 13:02:22",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7c49d69ee9",
-    "symbol": "ACU",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.13247,
-    "tp1": 0.1413514159848931,
-    "tp2": 0.15023283196978615,
-    "tp3": 0.16207471994964356,
-    "sl": 0.1284959,
     "time": "2026-12-30 13:02:22",
     "status": "open",
     "closed_at": null,
