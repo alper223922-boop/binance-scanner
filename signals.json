@@ -460,46 +460,6 @@
     }
   },
   {
-    "id": "f87420df4e",
-    "symbol": "TAO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 160.99,
-    "tp1": 154.69565748884276,
-    "tp2": 148.4013149776855,
-    "tp3": 140.0088582961425,
-    "sl": 165.8197,
-    "time": "2026-12-30 10:02:28",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7db951f8a3",
-    "symbol": "FIGHT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.019865,
-    "tp1": 0.0176966059409992,
-    "tp2": 0.015528211881998398,
-    "tp3": 0.012637019803330663,
-    "sl": 0.020460950000000002,
-    "time": "2026-12-30 10:02:28",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b326dccf18",
     "symbol": "SKYAI",
     "direction": "short",
@@ -3120,46 +3080,6 @@
     }
   },
   {
-    "id": "8cbfc6e707",
-    "symbol": "ADA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1224,
-    "tp1": 0.12063160907192781,
-    "tp2": 0.11886321814385563,
-    "tp3": 0.11650536357309271,
-    "sl": 0.12416839092807218,
-    "time": "2026-12-30 21:02:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "32ab19dc81",
-    "symbol": "SEI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02903,
-    "tp1": 0.0285528628990228,
-    "tp2": 0.028075725798045594,
-    "tp3": 0.027439542996742658,
-    "sl": 0.0295071371009772,
-    "time": "2026-12-30 21:02:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "60d5a643e0",
     "symbol": "NAS100",
     "direction": "short",
@@ -3189,26 +3109,6 @@
     "tp2": 657.237,
     "tp3": 650.5305,
     "sl": 676.0151999999999,
-    "time": "2026-12-30 21:02:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "763e0290d1",
-    "symbol": "INJ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 4.94,
-    "tp1": 4.852364843132458,
-    "tp2": 4.764729686264916,
-    "tp3": 4.647882810441526,
-    "sl": 5.027635156867543,
     "time": "2026-12-30 21:02:33",
     "status": "open",
     "closed_at": null,
@@ -3270,10 +3170,10 @@
     "tp3": 0.13182417385167838,
     "sl": 0.12028774784449649,
     "time": "2026-12-30 21:32:00",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
