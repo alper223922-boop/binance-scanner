@@ -730,11 +730,11 @@
     "tp3": 0.02746474406365965,
     "sl": 0.0223585,
     "time": "2026-12-30 04:02:01",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2100,26 +2100,6 @@
     }
   },
   {
-    "id": "1d35355f83",
-    "symbol": "PLTRSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 209.09,
-    "tp1": 211.1809,
-    "tp2": 213.2718,
-    "tp3": 215.3627,
-    "sl": 207.41728,
-    "time": "2026-12-30 08:32:05",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "2010020351",
     "symbol": "PUMPFUN",
     "direction": "long",
@@ -3190,11 +3170,11 @@
     "tp3": 20.127892451268703,
     "sl": 17.266969999999997,
     "time": "2026-12-30 13:31:59",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
