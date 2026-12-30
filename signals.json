@@ -1240,26 +1240,6 @@
     }
   },
   {
-    "id": "1179b29c89",
-    "symbol": "BNB",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 460.14,
-    "tp1": 455.5386,
-    "tp2": 450.93719999999996,
-    "tp3": 446.3358,
-    "sl": 464.0363397857941,
-    "time": "2026-12-30 16:02:26",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "3176abbee4",
     "symbol": "HK50",
     "direction": "long",
@@ -1460,26 +1440,6 @@
     }
   },
   {
-    "id": "e8c2fe2ae6",
-    "symbol": "CRCLSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 43.54,
-    "tp1": 42.791966069140926,
-    "tp2": 42.04393213828185,
-    "tp3": 41.04655356380309,
-    "sl": 44.28803393085907,
-    "time": "2026-12-30 17:32:42",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4866a93bd2",
     "symbol": "PIEVERSE",
     "direction": "short",
@@ -1654,26 +1614,6 @@
     "closed_at": null,
     "notified": {
       "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f852b106ab",
-    "symbol": "APT",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.3237,
-    "tp1": 0.3179070964350244,
-    "tp2": 0.3121141928700488,
-    "tp3": 0.3043903214500813,
-    "sl": 0.32949290356497557,
-    "time": "2026-12-30 18:02:51",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2690,11 +2630,11 @@
     "tp3": 0.13182417385167838,
     "sl": 0.12028774784449649,
     "time": "2026-12-30 21:32:00",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2710,10 +2650,10 @@
     "tp3": 1637.7953101392,
     "sl": 1548.01040695824,
     "time": "2026-12-30 21:32:00",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
