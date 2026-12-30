@@ -820,26 +820,6 @@
     }
   },
   {
-    "id": "5e83edec46",
-    "symbol": "CRMLSTOCK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 3.891,
-    "tp1": 4.199108354225389,
-    "tp2": 4.507216708450779,
-    "tp3": 4.918027847417965,
-    "sl": 3.69645,
-    "time": "2026-12-30 15:02:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "cb246e059d",
     "symbol": "ARB",
     "direction": "short",
@@ -1950,11 +1930,11 @@
     "tp3": 0.26636054508040335,
     "sl": 0.24158183647587897,
     "time": "2026-12-30 18:32:22",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1970,11 +1950,11 @@
     "tp3": 3.998884247786537e-06,
     "sl": 3.767504725664039e-06,
     "time": "2026-12-30 18:32:22",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2010,10 +1990,10 @@
     "tp3": 5.463901879118418,
     "sl": 5.965829436264475,
     "time": "2026-12-30 19:02:28",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2340,26 +2320,6 @@
     }
   },
   {
-    "id": "cce9983f74",
-    "symbol": "AAVE",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 92.09,
-    "tp1": 88.31149989441904,
-    "tp2": 84.53299978883808,
-    "tp3": 79.49499964806347,
-    "sl": 95.86850010558096,
-    "time": "2026-12-30 20:02:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "a1d14edf1d",
     "symbol": "MAGIC",
     "direction": "long",
@@ -2515,26 +2475,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a706cfb495",
-    "symbol": "MUBARAK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02576,
-    "tp1": 0.02627703638606029,
-    "tp2": 0.026794072772120585,
-    "tp3": 0.02748345462020097,
-    "sl": 0.025242963613939712,
-    "time": "2026-12-30 20:32:01",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
