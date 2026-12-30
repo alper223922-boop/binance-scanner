@@ -170,11 +170,11 @@
     "tp3": 0.07251830496778425,
     "sl": 0.056069,
     "time": "2026-12-29 16:01:57",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1170,10 +1170,10 @@
     "tp3": 0.02746474406365965,
     "sl": 0.0223585,
     "time": "2026-12-30 04:02:01",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3430,10 +3430,10 @@
     "tp3": 0.07439004124739075,
     "sl": 0.062370999999999996,
     "time": "2026-12-30 10:02:12",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3750,26 +3750,6 @@
     "tp3": 0.2668371453713524,
     "sl": 0.24429885638859428,
     "time": "2026-12-30 11:31:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "713826b193",
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4613,
-    "tp1": 0.4206445126630256,
-    "tp2": 0.3799890253260512,
-    "tp3": 0.32578170887675206,
-    "sl": 0.475139,
-    "time": "2026-12-30 11:32:06",
     "status": "open",
     "closed_at": null,
     "notified": {
