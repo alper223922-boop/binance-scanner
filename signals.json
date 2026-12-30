@@ -1,65 +1,5 @@
 [
   {
-    "id": "0357102c89",
-    "symbol": "ANTHROPIC",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 151.27,
-    "tp1": 154.9397225373439,
-    "tp2": 158.60944507468776,
-    "tp3": 163.50240845781292,
-    "sl": 147.60027746265612,
-    "time": "2026-12-29 19:45:35",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5acf1d124b",
-    "symbol": "ETH",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1525.82,
-    "tp1": 1566.8502364006813,
-    "tp2": 1607.8804728013624,
-    "tp3": 1662.5874546689374,
-    "sl": 1484.7897635993186,
-    "time": "2026-12-29 19:45:35",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b2b1fa1889",
-    "symbol": "FET",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.07258,
-    "tp1": 0.06951743083252208,
-    "tp2": 0.06645486166504415,
-    "tp3": 0.06237143610840691,
-    "sl": 0.07564256916747793,
-    "time": "2026-12-29 19:45:45",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "8ed4995021",
     "symbol": "UKOIL",
     "direction": "short",
@@ -1110,10 +1050,10 @@
     "tp3": 2.684960175037889,
     "sl": 2.3691119474886335,
     "time": "2026-12-30 12:02:12",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2810,46 +2750,6 @@
     "tp3": 0.3043666264253241,
     "sl": 0.3336600120724028,
     "time": "2026-12-30 18:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2bdcdeb1a8",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 5.68688,
-    "tp1": 6.941896329084363,
-    "tp2": 8.196912658168726,
-    "tp3": 9.870267763614542,
-    "sl": 5.4025360000000004,
-    "time": "2026-12-30 19:01:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a5128a3ab8",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 5.65138,
-    "tp1": 6.904717288070248,
-    "tp2": 8.158054576140497,
-    "tp3": 9.829170960234164,
-    "sl": 5.4818386,
-    "time": "2026-12-30 19:01:58",
     "status": "open",
     "closed_at": null,
     "notified": {
