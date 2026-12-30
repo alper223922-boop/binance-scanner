@@ -900,26 +900,6 @@
     }
   },
   {
-    "id": "4f1664565d",
-    "symbol": "MRNASTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 253.28,
-    "tp1": 256.0103140437319,
-    "tp2": 258.74062808746385,
-    "tp3": 262.38104681243976,
-    "sl": 250.5496859562681,
-    "time": "2026-12-30 05:31:57",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "8a23215b80",
     "symbol": "MRVLSTOCK",
     "direction": "long",
@@ -1870,11 +1850,11 @@
     "tp3": 271.61919597400674,
     "sl": 247.232241207798,
     "time": "2026-12-30 08:01:46",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2130,11 +2110,11 @@
     "tp3": 215.3627,
     "sl": 207.41728,
     "time": "2026-12-30 08:32:05",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2290,10 +2270,10 @@
     "tp3": 0.205043358107316,
     "sl": 0.1895169925678052,
     "time": "2026-12-30 09:02:08",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3210,10 +3190,10 @@
     "tp3": 20.127892451268703,
     "sl": 17.266969999999997,
     "time": "2026-12-30 13:31:59",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
