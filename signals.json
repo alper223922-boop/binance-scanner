@@ -350,10 +350,10 @@
     "tp3": 0.09239168907435014,
     "sl": 0.072265,
     "time": "2026-12-29 15:32:19",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3149,26 +3149,6 @@
     "tp2": 5.930836180946066,
     "tp3": 7.03997363491011,
     "sl": 4.1391161,
-    "time": "2026-12-30 02:02:08",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e3437a8402",
-    "symbol": "APR",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02383,
-    "tp1": 0.025195514486964617,
-    "tp2": 0.026561028973929233,
-    "tp3": 0.02838171495654872,
-    "sl": 0.0231151,
     "time": "2026-12-30 02:02:08",
     "status": "open",
     "closed_at": null,
