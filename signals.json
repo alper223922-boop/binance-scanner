@@ -610,11 +610,11 @@
     "tp3": 0.6779130842008805,
     "sl": 0.8240000000000001,
     "time": "2026-12-30 12:02:26",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -695,26 +695,6 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cc4622cb47",
-    "symbol": "HOME",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.013834,
-    "tp1": 0.015414265355702114,
-    "tp2": 0.016994530711404224,
-    "tp3": 0.019101551185673707,
-    "sl": 0.01341898,
-    "time": "2026-12-30 13:02:22",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
       "tp3": false,
       "sl": false
     }
@@ -3130,26 +3110,6 @@
     "tp3": 61.71781390961484,
     "sl": 66.50465582711556,
     "time": "2026-12-30 22:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f9c5a83a75",
-    "symbol": "ENJ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02209,
-    "tp1": 0.024049853382358523,
-    "tp2": 0.026009706764717047,
-    "tp3": 0.02862284460786175,
-    "sl": 0.0214273,
-    "time": "2026-12-30 22:32:32",
     "status": "open",
     "closed_at": null,
     "notified": {
