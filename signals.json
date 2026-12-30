@@ -2460,26 +2460,6 @@
     }
   },
   {
-    "id": "1d447327ff",
-    "symbol": "TAO",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 165.34,
-    "tp1": 172.47899768658831,
-    "tp2": 179.61799537317663,
-    "tp3": 189.13665895529437,
-    "sl": 158.2010023134117,
-    "time": "2026-12-30 07:01:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "660ba88d5a",
     "symbol": "LINK",
     "direction": "short",
@@ -2950,10 +2930,10 @@
     "tp3": 0.19896134534372548,
     "sl": 0.18718159639688237,
     "time": "2026-12-30 07:31:55",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
