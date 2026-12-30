@@ -960,26 +960,6 @@
     }
   },
   {
-    "id": "8e7fd0bbc7",
-    "symbol": "LIT",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 2.295,
-    "tp1": 2.15461118915703,
-    "tp2": 2.0142223783140603,
-    "tp3": 1.8270372971901006,
-    "sl": 2.40975,
-    "time": "2026-12-30 15:02:29",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "cb246e059d",
     "symbol": "ARB",
     "direction": "short",
@@ -2130,10 +2110,10 @@
     "tp3": 5.083158437977179,
     "sl": 4.637052468606846,
     "time": "2026-12-30 18:32:22",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2389,26 +2369,6 @@
     "tp2": 684.1074558524276,
     "tp3": 673.365759754046,
     "sl": 708.2762720737862,
-    "time": "2026-12-30 19:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "70ede9d906",
-    "symbol": "BTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 48303.3,
-    "tp1": 47740.60221475246,
-    "tp2": 47177.904429504924,
-    "tp3": 46427.64071584154,
-    "sl": 48865.99778524754,
     "time": "2026-12-30 19:02:28",
     "status": "open",
     "closed_at": null,
