@@ -260,26 +260,6 @@
     }
   },
   {
-    "id": "f0488b45fd",
-    "symbol": "ADA",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.122,
-    "tp1": 0.11838546637108117,
-    "tp2": 0.11477093274216235,
-    "tp3": 0.10995155457027059,
-    "sl": 0.12561453362891883,
-    "time": "2026-12-29 19:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "0357102c89",
     "symbol": "ANTHROPIC",
     "direction": "long",
@@ -680,26 +660,6 @@
     }
   },
   {
-    "id": "9f64a0118a",
-    "symbol": "LTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 39.54,
-    "tp1": 38.984858608092075,
-    "tp2": 38.429717216184144,
-    "tp3": 37.68952869364025,
-    "sl": 40.09514139190792,
-    "time": "2026-12-30 03:02:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "95ea02df30",
     "symbol": "EWY",
     "direction": "short",
@@ -890,26 +850,6 @@
     "tp3": 449.00329999999997,
     "sl": 466.59312,
     "time": "2026-12-30 04:32:21",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6c5fcd35ec",
-    "symbol": "ARB",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.09441,
-    "tp1": 0.09070856891407147,
-    "tp2": 0.08700713782814296,
-    "tp3": 0.08207189638023825,
-    "sl": 0.09811143108592851,
-    "time": "2026-12-30 05:01:48",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -1370,10 +1310,10 @@
     "tp3": 1036.0270045413527,
     "sl": 910.3547,
     "time": "2026-12-30 06:02:25",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1410,10 +1350,10 @@
     "tp3": 4.004518714524311e-06,
     "sl": 3.7782943856427067e-06,
     "time": "2026-12-30 06:02:25",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1430,11 +1370,11 @@
     "tp3": 4.941160616621883,
     "sl": 4.545751815013435,
     "time": "2026-12-30 06:02:25",
-    "status": "open",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
-      "tp1": false,
-      "tp2": false,
+      "tp1": true,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2220,26 +2160,6 @@
     }
   },
   {
-    "id": "b39764259e",
-    "symbol": "AAVE",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 92.06,
-    "tp1": 88.48228067398328,
-    "tp2": 84.90456134796656,
-    "tp3": 80.1342689132776,
-    "sl": 95.63771932601672,
-    "time": "2026-12-30 08:02:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "5e7c87b740",
     "symbol": "MUBARAK",
     "direction": "long",
@@ -2920,26 +2840,6 @@
     }
   },
   {
-    "id": "e90e6b7f61",
-    "symbol": "ZRO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.5394,
-    "tp1": 0.5237981785487213,
-    "tp2": 0.5081963570974427,
-    "tp3": 0.48739392849573787,
-    "sl": 0.5550018214512786,
-    "time": "2026-12-30 10:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "7597baa514",
     "symbol": "BANANA",
     "direction": "long",
@@ -3350,10 +3250,10 @@
     "tp3": 1.8801132931652837,
     "sl": 1.545598,
     "time": "2026-12-30 12:31:59",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
