@@ -540,26 +540,6 @@
     }
   },
   {
-    "id": "3d5b4b2f63",
-    "symbol": "HOME",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.014854,
-    "tp1": 0.01695230762594503,
-    "tp2": 0.01905061525189006,
-    "tp3": 0.021848358753150103,
-    "sl": 0.014111299999999998,
-    "time": "2026-12-30 00:01:47",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "8fbf54ea1c",
     "symbol": "XLM",
     "direction": "short",
@@ -2950,10 +2930,10 @@
     "tp3": 0.003759175524887342,
     "sl": 0.003320847342533798,
     "time": "2026-12-30 08:32:05",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3550,26 +3530,6 @@
     "tp3": 7.615785400185873,
     "sl": 4.2292000000000005,
     "time": "2026-12-30 10:32:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a90cb705d6",
-    "symbol": "GPROSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.761,
-    "tp1": 0.7242295224550228,
-    "tp2": 0.6874590449100456,
-    "tp3": 0.6384317415167426,
-    "sl": 0.78383,
-    "time": "2026-12-30 10:32:17",
     "status": "open",
     "closed_at": null,
     "notified": {
