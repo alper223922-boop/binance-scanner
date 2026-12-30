@@ -610,10 +610,10 @@
     "tp3": 0.5312066549958417,
     "sl": 0.5668180035012474,
     "time": "2026-12-30 05:32:32",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -754,26 +754,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "262b75739e",
-    "symbol": "SOL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 60.23,
-    "tp1": 61.01221887406021,
-    "tp2": 61.79443774812042,
-    "tp3": 62.83739624686738,
-    "sl": 59.447781125939784,
-    "time": "2026-12-30 06:02:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -980,26 +960,6 @@
     }
   },
   {
-    "id": "7c5a0c17e1",
-    "symbol": "FARTCOIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0679,
-    "tp1": 0.06933170404100937,
-    "tp2": 0.07076340808201874,
-    "tp3": 0.07267234680336455,
-    "sl": 0.06646829595899063,
-    "time": "2026-12-30 07:02:18",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "d4dda759c4",
     "symbol": "BEAT",
     "direction": "long",
@@ -1130,10 +1090,10 @@
     "tp3": 108.44356829151351,
     "sl": 116.39492951254594,
     "time": "2026-12-30 07:03:21",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1150,26 +1110,6 @@
     "tp3": 2.933026945559181e-06,
     "sl": 3.1032919163322456e-06,
     "time": "2026-12-30 07:03:21",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "3614c11a10",
-    "symbol": "FARTCOIN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06789,
-    "tp1": 0.06932170404100937,
-    "tp2": 0.07075340808201874,
-    "tp3": 0.07266234680336456,
-    "sl": 0.06645829595899064,
-    "time": "2026-12-30 07:02:27",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -1310,10 +1250,10 @@
     "tp3": 108.44356829151351,
     "sl": 116.39492951254594,
     "time": "2026-12-30 07:03:27",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1630,11 +1570,11 @@
     "tp3": 0.06945189015228934,
     "sl": 0.07588443295431319,
     "time": "2026-12-30 08:02:30",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2350,11 +2290,11 @@
     "tp3": 0.3217330478719832,
     "sl": 0.477405,
     "time": "2026-12-30 12:32:18",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2370,10 +2310,10 @@
     "tp3": 0.105102519196794,
     "sl": 0.11102724424096179,
     "time": "2026-12-30 12:32:18",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2390,30 +2330,10 @@
     "tp3": 0.13661933819324146,
     "sl": 0.14998419854202757,
     "time": "2026-12-30 12:32:18",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d901bc228e",
-    "symbol": "SEI",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02989,
-    "tp1": 0.03033241877289763,
-    "tp2": 0.03077483754579526,
-    "tp3": 0.0313647292429921,
-    "sl": 0.02944758122710237,
-    "time": "2026-12-30 13:02:22",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2690,10 +2610,10 @@
     "tp3": 38.43826950444723,
     "sl": 40.572519148665826,
     "time": "2026-12-30 14:32:27",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
