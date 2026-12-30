@@ -1110,10 +1110,10 @@
     "tp3": 15.156415190921306,
     "sl": 13.93907544272361,
     "time": "2026-12-30 05:02:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2600,26 +2600,6 @@
     }
   },
   {
-    "id": "dd19b5c643",
-    "symbol": "AAVE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 92.58,
-    "tp1": 90.84901500854127,
-    "tp2": 89.11803001708256,
-    "tp3": 86.81005002847094,
-    "sl": 94.31098499145872,
-    "time": "2026-12-30 08:32:29",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "adfaec0327",
     "symbol": "NAS100",
     "direction": "short",
@@ -3010,11 +2990,11 @@
     "tp3": 0.07439004124739075,
     "sl": 0.062370999999999996,
     "time": "2026-12-30 10:02:12",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
