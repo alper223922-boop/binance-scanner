@@ -340,46 +340,6 @@
     }
   },
   {
-    "id": "aeb0fdeb5b",
-    "symbol": "QQQSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 678.53,
-    "tp1": 685.3153,
-    "tp2": 692.1006,
-    "tp3": 698.8859,
-    "sl": 673.10176,
-    "time": "2026-12-29 14:32:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b79b82512e",
-    "symbol": "LTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 39.94,
-    "tp1": 39.39195838116106,
-    "tp2": 38.843916762322124,
-    "tp3": 38.11319460387021,
-    "sl": 40.488041618838935,
-    "time": "2026-12-29 14:32:25",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "d9557206bf",
     "symbol": "SPX500",
     "direction": "long",
@@ -670,10 +630,10 @@
     "tp3": 0.07251830496778425,
     "sl": 0.056069,
     "time": "2026-12-29 16:01:57",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2760,26 +2720,6 @@
     }
   },
   {
-    "id": "3fe424e0d4",
-    "symbol": "AVGOSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 398.0,
-    "tp1": 394.02,
-    "tp2": 390.04,
-    "tp3": 386.06,
-    "sl": 401.184,
-    "time": "2026-12-29 23:02:37",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4d5e63863b",
     "symbol": "INJ",
     "direction": "short",
@@ -3270,26 +3210,6 @@
     "tp3": -0.03901745239209552,
     "sl": 0.022564499999999998,
     "time": "2026-12-30 01:10:08",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6275b403cc",
-    "symbol": "ZRX",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0662,
-    "tp1": 0.06835583661556704,
-    "tp2": 0.0705116732311341,
-    "tp3": 0.07338612205189016,
-    "sl": 0.064214,
-    "time": "2026-12-30 01:32:06",
     "status": "open",
     "closed_at": null,
     "notified": {
