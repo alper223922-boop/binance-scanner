@@ -1,85 +1,5 @@
 [
   {
-    "id": "d9557206bf",
-    "symbol": "SPX500",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 7407.8,
-    "tp1": 7555.956,
-    "tp2": 7704.112,
-    "tp3": 7852.268,
-    "sl": 7348.537600000001,
-    "time": "2026-12-29 15:01:56",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f8d63fe1e5",
-    "symbol": "BLESS",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.010411,
-    "tp1": 0.011572751738494102,
-    "tp2": 0.012734503476988204,
-    "tp3": 0.014283505794980339,
-    "sl": 0.00989045,
-    "time": "2026-12-29 15:01:56",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9e0995804f",
-    "symbol": "CBRSSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 122.59,
-    "tp1": 119.29462379645248,
-    "tp2": 115.99924759290496,
-    "tp3": 111.60541265484161,
-    "sl": 125.88537620354752,
-    "time": "2026-12-29 15:02:09",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f640f1472d",
-    "symbol": "STRK",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.05902,
-    "tp1": 0.06306949149033528,
-    "tp2": 0.06711898298067055,
-    "tp3": 0.07251830496778425,
-    "sl": 0.056069,
-    "time": "2026-12-29 16:01:57",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b036d2a9c5",
     "symbol": "CRCLSTOCK",
     "direction": "short",
@@ -580,46 +500,6 @@
     }
   },
   {
-    "id": "b0d25a183c",
-    "symbol": "ZRX",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0641,
-    "tp1": 0.06677161435543662,
-    "tp2": 0.06944322871087323,
-    "tp3": 0.0730053811847887,
-    "sl": 0.062177,
-    "time": "2026-12-30 03:01:58",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "95ea02df30",
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 125.3,
-    "tp1": 124.047,
-    "tp2": 122.794,
-    "tp3": 121.541,
-    "sl": 126.30239999999999,
-    "time": "2026-12-30 03:02:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "47c8c28957",
     "symbol": "CBRSSTOCK",
     "direction": "short",
@@ -790,26 +670,6 @@
     "tp3": 449.00329999999997,
     "sl": 466.59312,
     "time": "2026-12-30 04:32:21",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a904b8e43e",
-    "symbol": "TESLA",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 385.5,
-    "tp1": 377.79,
-    "tp2": 370.08,
-    "tp3": 362.37,
-    "sl": 389.67392599121735,
-    "time": "2026-12-30 05:01:48",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -1814,26 +1674,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "68a0d5d013",
-    "symbol": "BTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 48500.6,
-    "tp1": 47926.127602186774,
-    "tp2": 47351.65520437356,
-    "tp3": 46585.69200728926,
-    "sl": 49075.07239781322,
-    "time": "2026-12-30 07:32:13",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3155,26 +2995,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "57b240ee76",
-    "symbol": "CYPHSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 17.801,
-    "tp1": 18.49906773538061,
-    "tp2": 19.19713547076122,
-    "tp3": 20.127892451268703,
-    "sl": 17.266969999999997,
-    "time": "2026-12-30 13:31:59",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
