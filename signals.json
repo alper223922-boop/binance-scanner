@@ -560,86 +560,6 @@
     }
   },
   {
-    "id": "9abf78cdaf",
-    "symbol": "ZKSYNC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.00607,
-    "tp1": 0.006184734166383632,
-    "tp2": 0.006299468332767263,
-    "tp3": 0.006452447221278772,
-    "sl": 0.005955265833616368,
-    "time": "2026-12-29 23:02:16",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2d668d098b",
-    "symbol": "TIA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.2372,
-    "tp1": 0.2422822095286624,
-    "tp2": 0.24736441905732476,
-    "tp3": 0.2541406984288746,
-    "sl": 0.2321177904713376,
-    "time": "2026-12-29 23:02:16",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a98b26b4e7",
-    "symbol": "NVIDIA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 140.2,
-    "tp1": 138.798,
-    "tp2": 137.396,
-    "tp3": 135.994,
-    "sl": 141.3444550538125,
-    "time": "2026-12-29 23:02:37",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1bfa444481",
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4598,
-    "tp1": 0.4104735635525646,
-    "tp2": 0.3611471271051292,
-    "tp3": 0.29537854517521533,
-    "sl": 0.47359399999999996,
-    "time": "2026-12-29 23:02:37",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "3d5b4b2f63",
     "symbol": "HOME",
     "direction": "long",
@@ -3430,10 +3350,10 @@
     "tp3": 1343.241228877017,
     "sl": 1406.0556313368947,
     "time": "2026-12-30 09:02:27",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
