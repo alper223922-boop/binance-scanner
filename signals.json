@@ -1,45 +1,5 @@
 [
   {
-    "id": "0b352fa502",
-    "symbol": "NBISSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 91.52,
-    "tp1": 88.92247651635802,
-    "tp2": 86.32495303271602,
-    "tp3": 82.86158838786005,
-    "sl": 94.11752348364197,
-    "time": "2026-12-30 03:01:50",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "3435c72b61",
-    "symbol": "USOIL",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 78.6,
-    "tp1": 77.02799999999999,
-    "tp2": 75.45599999999999,
-    "tp3": 73.884,
-    "sl": 79.7675305146859,
-    "time": "2026-12-30 03:01:50",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "a5ef2156de",
     "symbol": "KORU",
     "direction": "short",
@@ -314,66 +274,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "58ad5ee2f3",
-    "symbol": "SOXS",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 37.98,
-    "tp1": 38.86063676700607,
-    "tp2": 39.741273534012144,
-    "tp3": 40.91545589002024,
-    "sl": 37.09936323299392,
-    "time": "2026-12-30 15:02:19",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0ab88ebb26",
-    "symbol": "ACU",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.10536,
-    "tp1": 0.11687525118528475,
-    "tp2": 0.12839050237056948,
-    "tp3": 0.14374417061761582,
-    "sl": 0.10219919999999999,
-    "time": "2026-12-30 15:02:19",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "222ad6daf1",
-    "symbol": "PLAY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0085,
-    "tp1": 0.007419586675085179,
-    "tp2": 0.006339173350170358,
-    "tp3": 0.004898622250283929,
-    "sl": 0.008755,
-    "time": "2026-12-30 15:02:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2340,26 +2240,6 @@
     }
   },
   {
-    "id": "68d74b1156",
-    "symbol": "PEPE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 4.0652e-06,
-    "tp1": 4.1310210127755285e-06,
-    "tp2": 4.196842025551057e-06,
-    "tp3": 4.28460337591843e-06,
-    "sl": 3.999378987224471e-06,
-    "time": "2026-12-31 00:32:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "5b201a39c0",
     "symbol": "SUPER",
     "direction": "long",
@@ -3060,26 +2940,6 @@
     }
   },
   {
-    "id": "e5eb4382ed",
-    "symbol": "XAU",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 3540.1,
-    "tp1": 3469.298,
-    "tp2": 3398.496,
-    "tp3": 3327.694,
-    "sl": 3572.5278817546787,
-    "time": "2026-12-31 02:02:35",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "d75f9031ab",
     "symbol": "SAMSUNGSTOCK",
     "direction": "short",
@@ -3089,26 +2949,6 @@
     "tp2": 124.59400273500937,
     "tp3": 120.97000455834896,
     "sl": 132.74799863249532,
-    "time": "2026-12-31 02:02:35",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "151556933f",
-    "symbol": "XAUT",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 3530.0,
-    "tp1": 3459.4,
-    "tp2": 3388.8,
-    "tp3": 3318.2,
-    "sl": 3560.549953848473,
     "time": "2026-12-31 02:02:35",
     "status": "open",
     "closed_at": null,
