@@ -1,25 +1,5 @@
 [
   {
-    "id": "34cbc6264b",
-    "symbol": "DRAM",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 37.86,
-    "tp1": 37.02099900474972,
-    "tp2": 36.18199800949944,
-    "tp3": 35.06333001583239,
-    "sl": 38.69900099525028,
-    "time": "2026-12-30 16:51:22",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b1c6f04a7b",
     "symbol": "MUSTOCK",
     "direction": "short",
@@ -1870,11 +1850,11 @@
     "tp3": 1.2200727032241003,
     "sl": 1.528932,
     "time": "2026-12-31 13:02:26",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2829,26 +2809,6 @@
     "tp2": 139.4294290769003,
     "tp3": 135.74238179483385,
     "sl": 147.72528546154984,
-    "time": "2026-12-31 16:03:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6fc79ec3db",
-    "symbol": "TRUMPOFFICIAL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.7135,
-    "tp1": 0.6971210127102281,
-    "tp2": 0.680742025420456,
-    "tp3": 0.6589033757007601,
-    "sl": 0.729878987289772,
     "time": "2026-12-31 16:03:06",
     "status": "open",
     "closed_at": null,
