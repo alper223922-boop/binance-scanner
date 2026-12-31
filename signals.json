@@ -1120,26 +1120,6 @@
     }
   },
   {
-    "id": "736c32f285",
-    "symbol": "SILVER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 40.62,
-    "tp1": 40.14554814746036,
-    "tp2": 39.67109629492072,
-    "tp3": 39.03849382486787,
-    "sl": 41.094451852539635,
-    "time": "2026-12-30 19:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "acfdd7882d",
     "symbol": "CLO",
     "direction": "short",
@@ -1215,26 +1195,6 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "026c3a796a",
-    "symbol": "NVIDIA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 135.85,
-    "tp1": 134.47745194155334,
-    "tp2": 133.10490388310666,
-    "tp3": 131.27483980517778,
-    "sl": 137.22254805844665,
-    "time": "2026-12-30 19:32:20",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
       "tp3": false,
       "sl": false
     }
@@ -1770,11 +1730,11 @@
     "tp3": 0.08597993032061692,
     "sl": 0.0700146,
     "time": "2026-12-30 21:38:11",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3269,26 +3229,6 @@
     "tp2": 0.004011139361813626,
     "tp3": 0.004145232269689377,
     "sl": 0.003709430319093187,
-    "time": "2026-12-31 02:18:04",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "205b3c2d68",
-    "symbol": "ENJ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02068,
-    "tp1": 0.02287153434768964,
-    "tp2": 0.02506306869537928,
-    "tp3": 0.027985114492298797,
-    "sl": 0.0200596,
     "time": "2026-12-31 02:18:04",
     "status": "open",
     "closed_at": null,
