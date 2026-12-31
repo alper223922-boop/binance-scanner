@@ -760,66 +760,6 @@
     }
   },
   {
-    "id": "67849d7f57",
-    "symbol": "MUSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 692.64,
-    "tp1": 685.7136,
-    "tp2": 678.7872,
-    "tp3": 670.1445309669267,
-    "sl": 699.388640709922,
-    "time": "2026-12-31 07:32:13",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ffcd00c297",
-    "symbol": "AMDSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 468.78,
-    "tp1": 464.0922,
-    "tp2": 459.40439999999995,
-    "tp3": 453.5706597983888,
-    "sl": 473.34280206048334,
-    "time": "2026-12-31 07:32:13",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "33f4abed53",
-    "symbol": "SKYAI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02009,
-    "tp1": 0.017736725991682366,
-    "tp2": 0.015383451983364731,
-    "tp3": 0.012245753305607886,
-    "sl": 0.0206927,
-    "time": "2026-12-31 07:32:13",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "094eedeb2f",
     "symbol": "AAPLSTOCK",
     "direction": "short",
@@ -2150,10 +2090,10 @@
     "tp3": 0.47187210136766905,
     "sl": 0.43667836958969924,
     "time": "2026-12-31 16:02:34",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3309,26 +3249,6 @@
     "tp2": 10.122702918214667,
     "tp3": 9.777838197024444,
     "sl": 10.898648540892667,
-    "time": "2026-12-31 18:32:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "ee66c96f03",
-    "symbol": "BTW",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2994,
-    "tp1": 0.27067086764027626,
-    "tp2": 0.24194173528055252,
-    "tp3": 0.20363622546758753,
-    "sl": 0.308382,
     "time": "2026-12-31 18:32:33",
     "status": "open",
     "closed_at": null,
