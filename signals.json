@@ -330,10 +330,10 @@
     "tp3": 40.322067305316494,
     "sl": 46.31237980840505,
     "time": "2026-12-31 02:02:35",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -850,11 +850,11 @@
     "tp3": 152.3248584657073,
     "sl": 159.19554246028784,
     "time": "2026-12-31 06:32:34",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -870,11 +870,11 @@
     "tp3": 36.743533783765834,
     "sl": 38.25993986487025,
     "time": "2026-12-31 06:32:34",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1150,11 +1150,11 @@
     "tp3": 84.01507980628244,
     "sl": 89.29947605811526,
     "time": "2026-12-31 08:32:39",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1290,10 +1290,10 @@
     "tp3": 7077.605,
     "sl": 7354.872,
     "time": "2026-12-31 09:02:27",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2430,10 +2430,10 @@
     "tp3": 45.3504949287911,
     "sl": 40.52685152136267,
     "time": "2026-12-31 16:02:34",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2709,26 +2709,6 @@
     "tp2": 0.053940542237899514,
     "tp3": 0.06220090372983253,
     "sl": 0.0403035,
-    "time": "2026-12-31 16:32:17",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "438d3b8902",
-    "symbol": "MSTU",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 5.391,
-    "tp1": 5.605188372425322,
-    "tp2": 5.8193767448506435,
-    "tp3": 6.104961241417739,
-    "sl": 5.22927,
     "time": "2026-12-31 16:32:17",
     "status": "open",
     "closed_at": null,
