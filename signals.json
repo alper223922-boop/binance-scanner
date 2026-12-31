@@ -560,86 +560,6 @@
     }
   },
   {
-    "id": "b7a1c5a62a",
-    "symbol": "BTC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 51383.5,
-    "tp1": 52155.59162427174,
-    "tp2": 52927.683248543486,
-    "tp3": 53957.13874757248,
-    "sl": 50611.40837572826,
-    "time": "2026-12-31 01:02:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1ad64fea9a",
-    "symbol": "BNB",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 474.56,
-    "tp1": 479.7412221098029,
-    "tp2": 484.9224442196058,
-    "tp3": 491.8307403660096,
-    "sl": 469.3787778901971,
-    "time": "2026-12-31 01:02:31",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9a38b8578a",
-    "symbol": "ASTER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.4009,
-    "tp1": 0.4053804165575666,
-    "tp2": 0.40986083311513327,
-    "tp3": 0.4158347218585555,
-    "sl": 0.39641958344243333,
-    "time": "2026-12-31 01:02:31",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1006f9174d",
-    "symbol": "ANTHROPIC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 155.06,
-    "tp1": 152.38682126449785,
-    "tp2": 149.7136425289957,
-    "tp3": 146.14940421499287,
-    "sl": 157.73317873550215,
-    "time": "2026-12-31 01:03:21",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "095875cd0d",
     "symbol": "ETH",
     "direction": "long",
@@ -2290,10 +2210,10 @@
     "tp3": 670.1445309669267,
     "sl": 699.388640709922,
     "time": "2026-12-31 07:32:13",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2930,10 +2850,10 @@
     "tp3": 0.09486240204945698,
     "sl": 0.0763002,
     "time": "2026-12-31 09:46:03",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3410,10 +3330,10 @@
     "tp3": 0.1355822806509608,
     "sl": 0.12637531580471176,
     "time": "2026-12-31 11:32:11",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
