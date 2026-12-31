@@ -720,26 +720,6 @@
     }
   },
   {
-    "id": "b47d548a1b",
-    "symbol": "SPCXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 152.11,
-    "tp1": 150.43627891500867,
-    "tp2": 148.7625578300173,
-    "tp3": 146.53092971669548,
-    "sl": 153.78372108499136,
-    "time": "2026-12-31 02:18:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "03a9da5cf9",
     "symbol": "ORCLSTOCK",
     "direction": "short",
@@ -3310,11 +3290,11 @@
     "tp3": 986.7352910458859,
     "sl": 931.1924126862342,
     "time": "2026-12-31 12:02:09",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
