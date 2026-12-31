@@ -1,45 +1,5 @@
 [
   {
-    "id": "6fe75923de",
-    "symbol": "SOL",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 60.09,
-    "tp1": 61.66928284684962,
-    "tp2": 63.248565693699234,
-    "tp3": 65.35427615616538,
-    "sl": 58.51071715315039,
-    "time": "2026-12-30 22:39:52",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5453743ce7",
-    "symbol": "ENA",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.12757,
-    "tp1": 0.1218842944284927,
-    "tp2": 0.1161985888569854,
-    "tp3": 0.10861764809497569,
-    "sl": 0.1332557055715073,
-    "time": "2026-12-30 22:40:05",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "95b32e8412",
     "symbol": "MSTRSTOCK",
     "direction": "long",
@@ -700,26 +660,6 @@
     }
   },
   {
-    "id": "fa560cf0a5",
-    "symbol": "COPPER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 6.027,
-    "tp1": 6.189251926193612,
-    "tp2": 6.351503852387224,
-    "tp3": 6.567839753978707,
-    "sl": 5.864748073806388,
-    "time": "2026-12-31 10:32:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "a3c6a3626c",
     "symbol": "PUMPFUN",
     "direction": "long",
@@ -1009,26 +949,6 @@
     "tp2": 48809.8114,
     "tp3": 48311.7521,
     "sl": 50204.377440000004,
-    "time": "2026-12-31 14:32:25",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b346344447",
-    "symbol": "SPCXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 152.04,
-    "tp1": 150.5196,
-    "tp2": 148.9992,
-    "tp3": 147.47879999999998,
-    "sl": 153.25632,
     "time": "2026-12-31 14:32:25",
     "status": "tp1",
     "closed_at": null,
