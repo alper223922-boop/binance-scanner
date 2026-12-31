@@ -580,26 +580,6 @@
     }
   },
   {
-    "id": "071d1150be",
-    "symbol": "ZEC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 946.64,
-    "tp1": 976.3718035054043,
-    "tp2": 1006.1036070108086,
-    "tp3": 1045.746011684681,
-    "sl": 918.2408,
-    "time": "2026-12-30 18:32:22",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "0eada740be",
     "symbol": "WLFI",
     "direction": "long",
@@ -2200,26 +2180,6 @@
     }
   },
   {
-    "id": "908861c6e3",
-    "symbol": "USOIL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 78.78,
-    "tp1": 77.9922,
-    "tp2": 77.2044,
-    "tp3": 76.4166,
-    "sl": 79.44658780879136,
-    "time": "2026-12-31 01:32:12",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "de5b8eeee9",
     "symbol": "UKOIL",
     "direction": "short",
@@ -2990,11 +2950,11 @@
     "tp3": 0.026954035279480912,
     "sl": 0.0191672,
     "time": "2026-12-31 03:02:18",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
