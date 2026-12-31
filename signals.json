@@ -1,25 +1,5 @@
 [
   {
-    "id": "b5d71bbaad",
-    "symbol": "ETH",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1566.76,
-    "tp1": 1607.8979758541743,
-    "tp2": 1649.0359517083484,
-    "tp3": 1703.886586180581,
-    "sl": 1525.6220241458257,
-    "time": "2026-12-30 22:01:45",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6fe75923de",
     "symbol": "SOL",
     "direction": "long",
@@ -715,26 +695,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "85abff1609",
-    "symbol": "SHIB",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.039e-06,
-    "tp1": 2.9932225518690716e-06,
-    "tp2": 2.9474451037381432e-06,
-    "tp3": 2.8864085062302385e-06,
-    "sl": 3.0847774481309284e-06,
-    "time": "2026-12-31 10:02:14",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1769,26 +1729,6 @@
     "tp2": 113.05084541291784,
     "tp3": 111.50474235486305,
     "sl": 116.5295772935411,
-    "time": "2026-12-31 16:03:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "674ff014ea",
-    "symbol": "MAGMA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.76349,
-    "tp1": 1.3775863894168467,
-    "tp2": -0.00831722116630651,
-    "tp3": -1.8561887019438439,
-    "sl": 2.8463947,
     "time": "2026-12-31 16:03:06",
     "status": "open",
     "closed_at": null,
