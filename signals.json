@@ -970,11 +970,11 @@
     "tp3": 1503.6141151255463,
     "sl": 1416.4437654623362,
     "time": "2026-12-31 04:02:09",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1030,11 +1030,11 @@
     "tp3": 49.67540268117046,
     "sl": 52.58037919564886,
     "time": "2026-12-31 04:32:16",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2980,26 +2980,6 @@
     }
   },
   {
-    "id": "2b7d931150",
-    "symbol": "ANTHROPIC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 152.66,
-    "tp1": 150.6411183926696,
-    "tp2": 148.62223678533917,
-    "tp3": 145.93039464223196,
-    "sl": 154.6788816073304,
-    "time": "2026-12-31 14:02:27",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "795dd5bf88",
     "symbol": "TAO",
     "direction": "short",
@@ -3070,10 +3050,10 @@
     "tp3": 187.89252285863205,
     "sl": 197.71724314241038,
     "time": "2026-12-31 14:32:25",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
