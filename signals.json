@@ -1410,11 +1410,11 @@
     "tp3": 0.26576525864506845,
     "sl": 0.383366,
     "time": "2026-12-31 01:03:21",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2240,26 +2240,6 @@
     }
   },
   {
-    "id": "e54372f36a",
-    "symbol": "USOIL",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 78.96,
-    "tp1": 77.3808,
-    "tp2": 75.8016,
-    "tp3": 74.2224,
-    "sl": 80.23518499539529,
-    "time": "2026-12-31 03:24:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f175e332ad",
     "symbol": "SOXS",
     "direction": "long",
@@ -2330,10 +2310,10 @@
     "tp3": 0.020135088677746785,
     "sl": 0.0245346,
     "time": "2026-12-31 03:32:14",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
