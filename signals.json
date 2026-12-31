@@ -1,25 +1,5 @@
 [
   {
-    "id": "bfa7b32c3e",
-    "symbol": "MUU",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 11.76,
-    "tp1": 11.195710500629358,
-    "tp2": 10.631421001258719,
-    "tp3": 9.879035002097865,
-    "sl": 12.324289499370641,
-    "time": "2026-12-30 05:01:48",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "76f93b04a4",
     "symbol": "ZEC",
     "direction": "long",
@@ -1255,26 +1235,6 @@
     "notified": {
       "tp1": true,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "df60fb409e",
-    "symbol": "PUMPFUN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0034,
-    "tp1": 0.003501719594307532,
-    "tp2": 0.0036034391886150645,
-    "tp3": 0.003739065314358441,
-    "sl": 0.0032982804056924677,
-    "time": "2026-12-30 21:02:09",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
