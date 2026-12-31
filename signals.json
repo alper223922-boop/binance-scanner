@@ -1330,10 +1330,10 @@
     "tp3": 0.6602067493650035,
     "sl": 0.5813210000000001,
     "time": "2026-12-31 04:31:54",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1395,26 +1395,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "57a267db52",
-    "symbol": "NGAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.77,
-    "tp1": 2.7381014194923328,
-    "tp2": 2.7062028389846655,
-    "tp3": 2.663671398307776,
-    "sl": 2.8018985805076673,
-    "time": "2026-12-31 04:32:16",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
