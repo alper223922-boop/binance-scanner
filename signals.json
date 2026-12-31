@@ -460,46 +460,6 @@
     }
   },
   {
-    "id": "a40f5250de",
-    "symbol": "NEAR",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 2.569,
-    "tp1": 2.6501415871706526,
-    "tp2": 2.7312831743413053,
-    "tp3": 2.8394719572355083,
-    "sl": 2.49193,
-    "time": "2026-12-31 00:32:10",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5b201a39c0",
-    "symbol": "SUPER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.10091,
-    "tp1": 0.10467615757200134,
-    "tp2": 0.10844231514400268,
-    "tp3": 0.11346385857333781,
-    "sl": 0.0978827,
-    "time": "2026-12-31 00:32:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "ca312e0a3b",
     "symbol": "BANANA",
     "direction": "long",
@@ -2470,10 +2430,10 @@
     "tp3": 0.12507195788140024,
     "sl": 0.107961,
     "time": "2026-12-31 08:02:13",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2510,10 +2470,10 @@
     "tp3": 64.05750686180019,
     "sl": 60.069747941459944,
     "time": "2026-12-31 08:32:17",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2850,26 +2810,6 @@
     "tp3": 41.59166,
     "sl": 43.221024,
     "time": "2026-12-31 09:02:27",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f2f149d941",
-    "symbol": "ENJ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02197,
-    "tp1": 0.02474234066844514,
-    "tp2": 0.027514681336890286,
-    "tp3": 0.031211135561483805,
-    "sl": 0.0213109,
-    "time": "2026-12-31 09:32:05",
     "status": "open",
     "closed_at": null,
     "notified": {
