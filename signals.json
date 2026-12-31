@@ -1950,10 +1950,10 @@
     "tp3": 11.860101084047788,
     "sl": 13.133969674785664,
     "time": "2026-12-31 15:03:28",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2050,11 +2050,11 @@
     "tp3": 4.475311689738175,
     "sl": 4.887006493078547,
     "time": "2026-12-31 15:03:28",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2590,26 +2590,6 @@
     "tp3": 135.74238179483385,
     "sl": 147.72528546154984,
     "time": "2026-12-31 16:03:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b6d55f6c62",
-    "symbol": "FLUID",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.372,
-    "tp1": 1.455600415453645,
-    "tp2": 1.5392008309072902,
-    "tp3": 1.6506680515121501,
-    "sl": 1.33084,
-    "time": "2026-12-31 16:32:17",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -3174,26 +3154,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e19070827e",
-    "symbol": "ZAMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.03998,
-    "tp1": 0.042128103421915135,
-    "tp2": 0.04427620684383026,
-    "tp3": 0.0471403447397171,
-    "sl": 0.0387806,
-    "time": "2026-12-31 17:31:56",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
