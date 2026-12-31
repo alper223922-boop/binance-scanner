@@ -1980,26 +1980,6 @@
     }
   },
   {
-    "id": "de5b8eeee9",
-    "symbol": "UKOIL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 87.0,
-    "tp1": 86.13,
-    "tp2": 85.26,
-    "tp3": 84.39,
-    "sl": 87.696,
-    "time": "2026-12-31 01:32:12",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "fbe9d59eb5",
     "symbol": "FARTCOIN",
     "direction": "long",
@@ -2720,26 +2700,6 @@
     }
   },
   {
-    "id": "df5b82a13b",
-    "symbol": "ENJ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.01976,
-    "tp1": 0.021918210583844272,
-    "tp2": 0.024076421167688544,
-    "tp3": 0.026954035279480912,
-    "sl": 0.0191672,
-    "time": "2026-12-31 03:02:18",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "729b905999",
     "symbol": "NVIDIA",
     "direction": "short",
@@ -2894,26 +2854,6 @@
     "closed_at": null,
     "notified": {
       "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "a95b1c7ae2",
-    "symbol": "RED",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.11509,
-    "tp1": 0.12770413999098165,
-    "tp2": 0.1403182799819633,
-    "tp3": 0.1571371333032722,
-    "sl": 0.1116373,
-    "time": "2026-12-31 03:32:00",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3130,10 +3070,10 @@
     "tp3": 0.21443370660248057,
     "sl": 0.299524,
     "time": "2026-12-31 04:02:22",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3250,10 +3190,10 @@
     "tp3": 2.663671398307776,
     "sl": 2.8018985805076673,
     "time": "2026-12-31 04:32:16",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
