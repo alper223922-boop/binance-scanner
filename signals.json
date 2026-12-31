@@ -1280,26 +1280,6 @@
     }
   },
   {
-    "id": "f223e7628f",
-    "symbol": "SKYAI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.01761,
-    "tp1": 0.014472133347530218,
-    "tp2": 0.011334266695060435,
-    "tp3": 0.007150444491767393,
-    "sl": 0.0181383,
-    "time": "2026-12-30 23:32:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6019210712",
     "symbol": "ENA",
     "direction": "long",
@@ -1770,10 +1750,10 @@
     "tp3": 0.26576525864506845,
     "sl": 0.383366,
     "time": "2026-12-31 01:03:21",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2900,26 +2880,6 @@
     }
   },
   {
-    "id": "50f26e45ca",
-    "symbol": "PROVE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1232,
-    "tp1": 0.1316766812481171,
-    "tp2": 0.14015336249623417,
-    "tp3": 0.1514556041603903,
-    "sl": 0.119504,
-    "time": "2026-12-31 04:02:09",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "501b90f95a",
     "symbol": "ICNT",
     "direction": "short",
@@ -3089,26 +3049,6 @@
     "tp2": 1.8233945887354261,
     "tp3": 2.0253243145590436,
     "sl": 1.444475,
-    "time": "2026-12-31 05:01:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "658ea52086",
-    "symbol": "HOME",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.012533,
-    "tp1": 0.014821845455858167,
-    "tp2": 0.017110690911716336,
-    "tp3": 0.020162484852860558,
-    "sl": 0.011906350000000001,
     "time": "2026-12-31 05:01:50",
     "status": "open",
     "closed_at": null,
