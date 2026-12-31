@@ -210,11 +210,11 @@
     "tp3": 2.821505127607678,
     "sl": 2.328148461717697,
     "time": "2026-12-30 12:01:52",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -275,46 +275,6 @@
     "notified": {
       "tp1": true,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cd9e8abaa6",
-    "symbol": "CYPHSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 19.461,
-    "tp1": 20.349451256141464,
-    "tp2": 21.23790251228293,
-    "tp3": 22.422504187138216,
-    "sl": 18.87717,
-    "time": "2026-12-30 15:29:04",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c4c1e2b3c3",
-    "symbol": "SKHYSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 118.01,
-    "tp1": 116.82990000000001,
-    "tp2": 115.6498,
-    "tp3": 114.29803151340585,
-    "sl": 119.12359054597825,
-    "time": "2026-12-30 15:29:14",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3410,10 +3370,10 @@
     "tp3": 6.531982059753522,
     "sl": 6.040605382073943,
     "time": "2026-12-31 03:02:18",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
