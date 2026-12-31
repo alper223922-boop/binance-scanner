@@ -420,26 +420,6 @@
     }
   },
   {
-    "id": "bdf163fb29",
-    "symbol": "MUBARAK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02731,
-    "tp1": 0.027942736485764508,
-    "tp2": 0.02857547297152901,
-    "tp3": 0.02941912161921502,
-    "sl": 0.026677263514235494,
-    "time": "2026-12-30 23:31:54",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6019210712",
     "symbol": "ENA",
     "direction": "long",
@@ -2190,10 +2170,10 @@
     "tp3": 0.135395333544255,
     "sl": 0.095545,
     "time": "2026-12-31 06:32:12",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3750,26 +3730,6 @@
     "tp3": 8.088108607147444,
     "sl": 7.538067417855768,
     "time": "2026-12-31 11:02:22",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "86b7ae9c9c",
-    "symbol": "RIVER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.4847,
-    "tp1": 1.4082902493080645,
-    "tp2": 1.3318804986161288,
-    "tp3": 1.2300008310268815,
-    "sl": 1.5292409999999999,
-    "time": "2026-12-31 11:02:41",
     "status": "open",
     "closed_at": null,
     "notified": {
