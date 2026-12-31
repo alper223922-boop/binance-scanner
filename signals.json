@@ -1580,26 +1580,6 @@
     }
   },
   {
-    "id": "ce69aaef68",
-    "symbol": "SUI",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.5455,
-    "tp1": 0.5364900563647312,
-    "tp2": 0.5274801127294625,
-    "tp3": 0.5154668545491042,
-    "sl": 0.5545099436352687,
-    "time": "2026-12-30 18:02:51",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4366e2804c",
     "symbol": "SAMSUNGSTOCK",
     "direction": "short",
@@ -1770,10 +1750,10 @@
     "tp3": 0.007119114093131462,
     "sl": 0.006467665772060561,
     "time": "2026-12-30 18:32:22",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3309,26 +3289,6 @@
     "tp2": 0.030631797616598646,
     "tp3": 0.03133299602766441,
     "sl": 0.029054101191700675,
-    "time": "2026-12-30 23:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "199671e012",
-    "symbol": "ENJ",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02098,
-    "tp1": 0.023035578170294602,
-    "tp2": 0.025091156340589206,
-    "tp3": 0.027831927234315344,
-    "sl": 0.0203506,
     "time": "2026-12-30 23:02:15",
     "status": "open",
     "closed_at": null,
