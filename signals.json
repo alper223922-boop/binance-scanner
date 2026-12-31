@@ -400,46 +400,6 @@
     }
   },
   {
-    "id": "3176abbee4",
-    "symbol": "HK50",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 22541.72,
-    "tp1": 22767.1372,
-    "tp2": 22992.5544,
-    "tp3": 23217.9716,
-    "sl": 22361.38624,
-    "time": "2026-12-30 16:32:19",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "284f1240f0",
-    "symbol": "ZHIPUSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 45.28,
-    "tp1": 43.975940282373095,
-    "tp2": 42.67188056474619,
-    "tp3": 40.933134274576986,
-    "sl": 46.58405971762691,
-    "time": "2026-12-30 16:32:33",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "34cbc6264b",
     "symbol": "DRAM",
     "direction": "short",
@@ -934,26 +894,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e00f69a529",
-    "symbol": "RIVER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1.6133,
-    "tp1": 1.7706731960563094,
-    "tp2": 1.9280463921126185,
-    "tp3": 2.1378773201876977,
-    "sl": 1.532635,
-    "time": "2026-12-30 20:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3330,26 +3270,6 @@
     "tp3": 74.2224,
     "sl": 80.23518499539529,
     "time": "2026-12-31 03:24:05",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7fd38be0ab",
-    "symbol": "ACU",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.11427,
-    "tp1": 0.12504488803834962,
-    "tp2": 0.13581977607669923,
-    "tp3": 0.1501862934611654,
-    "sl": 0.1108419,
-    "time": "2026-12-31 03:32:00",
     "status": "open",
     "closed_at": null,
     "notified": {
