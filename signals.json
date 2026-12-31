@@ -1090,10 +1090,10 @@
     "tp3": 0.4158347218585555,
     "sl": 0.39641958344243333,
     "time": "2026-12-31 01:02:31",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2890,26 +2890,6 @@
     "tp3": 0.10325232044432098,
     "sl": 0.1111533038667037,
     "time": "2026-12-31 07:02:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1a924bf3ac",
-    "symbol": "PROVE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1185,
-    "tp1": 0.12782438733213672,
-    "tp2": 0.13714877466427344,
-    "tp3": 0.1495812911071224,
-    "sl": 0.11494499999999999,
-    "time": "2026-12-31 07:31:52",
     "status": "open",
     "closed_at": null,
     "notified": {
