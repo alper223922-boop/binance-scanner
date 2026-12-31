@@ -2030,10 +2030,10 @@
     "tp3": 1126.968110085859,
     "sl": 975.626,
     "time": "2026-12-31 16:32:17",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3429,26 +3429,6 @@
     "tp2": 0.20516198860407603,
     "tp3": 0.1984699810067934,
     "sl": 0.220219005697962,
-    "time": "2026-12-31 19:32:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b182e8c3d8",
-    "symbol": "MSTRSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 63.29,
-    "tp1": 61.84973485484194,
-    "tp2": 60.40946970968389,
-    "tp3": 58.489116182806484,
-    "sl": 64.73026514515806,
     "time": "2026-12-31 19:32:32",
     "status": "open",
     "closed_at": null,
