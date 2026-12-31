@@ -2510,10 +2510,10 @@
     "tp3": 1.5054447611834771,
     "sl": 1.3943665716449567,
     "time": "2026-12-30 22:32:32",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2640,26 +2640,6 @@
     }
   },
   {
-    "id": "185c5c0a70",
-    "symbol": "SHIB",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.021e-06,
-    "tp1": 2.9816904471996164e-06,
-    "tp2": 2.942380894399233e-06,
-    "tp3": 2.889968157332055e-06,
-    "sl": 3.0603095528003835e-06,
-    "time": "2026-12-30 22:33:09",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6a2d14580f",
     "symbol": "PAXG",
     "direction": "short",
@@ -2669,26 +2649,6 @@
     "tp2": 3447.64,
     "tp3": 3412.46,
     "sl": 3546.144,
-    "time": "2026-12-30 22:33:09",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5e67233fdf",
-    "symbol": "HBAR",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04497,
-    "tp1": 0.04422518568211399,
-    "tp2": 0.04348037136422798,
-    "tp3": 0.042487285607046635,
-    "sl": 0.045714814317886016,
     "time": "2026-12-30 22:33:09",
     "status": "open",
     "closed_at": null,
