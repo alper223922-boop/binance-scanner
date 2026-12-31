@@ -890,11 +890,11 @@
     "tp3": 81.81205246378387,
     "sl": 86.46338426086484,
     "time": "2026-12-31 08:32:39",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -910,11 +910,11 @@
     "tp3": 12.922356292093902,
     "sl": 14.505293112371831,
     "time": "2026-12-31 08:32:39",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3250,26 +3250,6 @@
     "tp3": 0.045593176923600084,
     "sl": 0.0374711,
     "time": "2026-12-31 18:31:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e3907a327e",
-    "symbol": "RIVER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.1549,
-    "tp1": 1.061875872808507,
-    "tp2": 0.9688517456170136,
-    "tp3": 0.8448195760283559,
-    "sl": 1.1895470000000001,
-    "time": "2026-12-31 18:32:33",
     "status": "open",
     "closed_at": null,
     "notified": {
