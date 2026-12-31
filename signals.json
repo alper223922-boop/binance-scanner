@@ -1,25 +1,5 @@
 [
   {
-    "id": "a5ef2156de",
-    "symbol": "KORU",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 5.955,
-    "tp1": 5.694594940278079,
-    "tp2": 5.434189880556157,
-    "tp3": 5.086983134260262,
-    "sl": 6.215405059721921,
-    "time": "2026-12-30 04:01:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "bfa7b32c3e",
     "symbol": "MUU",
     "direction": "short",
@@ -240,26 +220,6 @@
     }
   },
   {
-    "id": "05bd68fd80",
-    "symbol": "SILVER",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 41.39,
-    "tp1": 40.5622,
-    "tp2": 39.7344,
-    "tp3": 38.9066,
-    "sl": 42.09740775558205,
-    "time": "2026-12-30 14:01:45",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "206ef96ee3",
     "symbol": "SOXL",
     "direction": "short",
@@ -330,11 +290,11 @@
     "tp3": 0.09019648009161861,
     "sl": 0.0693785,
     "time": "2026-12-30 16:01:51",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -435,86 +395,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0aabbf18d0",
-    "symbol": "MRNASTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 258.05,
-    "tp1": 262.1000576553806,
-    "tp2": 266.1501153107612,
-    "tp3": 271.550192184602,
-    "sl": 253.99994234461943,
-    "time": "2026-12-30 16:01:59",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9147bb860d",
-    "symbol": "NGAS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 2.75,
-    "tp1": 2.7068840452044594,
-    "tp2": 2.6637680904089187,
-    "tp3": 2.606280150681531,
-    "sl": 2.7931159547955406,
-    "time": "2026-12-30 16:02:26",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4302ec0ce3",
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 124.72,
-    "tp1": 123.47279999999999,
-    "tp2": 122.2256,
-    "tp3": 120.9784,
-    "sl": 125.71776,
-    "time": "2026-12-30 16:02:26",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cfc47a289b",
-    "symbol": "TQQQ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 52.71,
-    "tp1": 52.06192860427335,
-    "tp2": 51.413857208546695,
-    "tp3": 50.54976201424449,
-    "sl": 53.358071395726654,
-    "time": "2026-12-30 16:02:26",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -935,26 +815,6 @@
     "notified": {
       "tp1": true,
       "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e6f250a7bd",
-    "symbol": "SKHYNIXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 826.73,
-    "tp1": 817.7288120668302,
-    "tp2": 808.7276241336604,
-    "tp3": 796.7260402227672,
-    "sl": 835.7311879331698,
-    "time": "2026-12-30 19:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
       "tp3": false,
       "sl": false
     }
@@ -2650,10 +2510,10 @@
     "tp3": 0.07404789791394496,
     "sl": 0.0655616306258165,
     "time": "2026-12-31 02:02:22",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
