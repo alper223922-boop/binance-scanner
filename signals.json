@@ -900,26 +900,6 @@
     }
   },
   {
-    "id": "5fbc6206ef",
-    "symbol": "QNT",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 114.22,
-    "tp1": 110.11408539410996,
-    "tp2": 106.00817078821993,
-    "tp3": 100.53361798036656,
-    "sl": 118.32591460589003,
-    "time": "2027-01-01 03:02:13",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "0d7964a339",
     "symbol": "SKHYNIXSTOCK",
     "direction": "short",
@@ -2490,10 +2470,10 @@
     "tp3": 0.0784103880156187,
     "sl": 0.104854,
     "time": "2027-01-01 08:32:37",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2880,26 +2860,6 @@
     }
   },
   {
-    "id": "138c49b646",
-    "symbol": "MAGMA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.12,
-    "tp1": 2.2625194705589498,
-    "tp2": 1.4050389411178994,
-    "tp3": 0.26173156852983226,
-    "sl": 3.2136,
-    "time": "2027-01-01 10:02:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "24d990cace",
     "symbol": "QQQSTOCK",
     "direction": "short",
@@ -3069,26 +3029,6 @@
     "tp2": 0.2765719902634786,
     "tp3": 0.28441998377246436,
     "sl": 0.25891400486826066,
-    "time": "2027-01-01 11:32:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c9d7dce1cc",
-    "symbol": "C98",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.008384,
-    "tp1": 0.009257660385850507,
-    "tp2": 0.010131320771701011,
-    "tp3": 0.011296201286168352,
-    "sl": 0.008132480000000001,
     "time": "2027-01-01 11:32:15",
     "status": "open",
     "closed_at": null,
@@ -3669,26 +3609,6 @@
     "tp2": 0.23857401243393905,
     "tp3": 0.2440233540565651,
     "sl": 0.22631299378303046,
-    "time": "2027-01-01 13:31:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "385b229ebf",
-    "symbol": "BICO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.010092,
-    "tp1": 0.010983480088677033,
-    "tp2": 0.011874960177354066,
-    "tp3": 0.013063600295590111,
-    "sl": 0.009789240000000001,
     "time": "2027-01-01 13:31:58",
     "status": "open",
     "closed_at": null,
