@@ -440,46 +440,6 @@
     }
   },
   {
-    "id": "b38fbdfe75",
-    "symbol": "US30",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 49805.93,
-    "tp1": 49307.8707,
-    "tp2": 48809.8114,
-    "tp3": 48311.7521,
-    "sl": 50204.377440000004,
-    "time": "2026-12-31 14:32:25",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4c503e6d6d",
-    "symbol": "ALABSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 195.45,
-    "tp1": 193.1827568575896,
-    "tp2": 190.91551371517923,
-    "tp3": 187.89252285863205,
-    "sl": 197.71724314241038,
-    "time": "2026-12-31 14:32:25",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "dfcf60a2e3",
     "symbol": "HYPE",
     "direction": "long",
@@ -2369,26 +2329,6 @@
     "tp2": 53.80711578803633,
     "tp3": 52.96519298006054,
     "sl": 55.70144210598184,
-    "time": "2026-12-31 19:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "cbca0683eb",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 128.37,
-    "tp1": 127.08345483131555,
-    "tp2": 125.79690966263111,
-    "tp3": 124.08151610438517,
-    "sl": 129.65654516868446,
     "time": "2026-12-31 19:02:41",
     "status": "open",
     "closed_at": null,
