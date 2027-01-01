@@ -2210,10 +2210,10 @@
     "tp3": 1.5453054071029486,
     "sl": 1.2639099999999999,
     "time": "2027-01-01 07:01:59",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2629,26 +2629,6 @@
     "tp2": 0.1060948245649595,
     "tp3": 0.10303804094159916,
     "sl": 0.11297258771752025,
-    "time": "2027-01-01 08:32:37",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "536346a733",
-    "symbol": "INJ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 4.988,
-    "tp1": 4.905324576163773,
-    "tp2": 4.822649152327546,
-    "tp3": 4.712415253879243,
-    "sl": 5.070675423836228,
     "time": "2027-01-01 08:32:37",
     "status": "open",
     "closed_at": null,
@@ -3190,30 +3170,10 @@
     "tp3": 0.009367039790019075,
     "sl": 0.010950960000000001,
     "time": "2027-01-01 10:32:01",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8f169e9857",
-    "symbol": "AERO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4029,
-    "tp1": 0.3942377117946576,
-    "tp2": 0.3855754235893152,
-    "tp3": 0.374025705982192,
-    "sl": 0.41156228820534235,
-    "time": "2027-01-01 10:32:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
