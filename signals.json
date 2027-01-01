@@ -1630,10 +1630,10 @@
     "tp3": 3.5373058986261687e-06,
     "sl": 3.7819582304121496e-06,
     "time": "2027-01-01 05:32:16",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3060,26 +3060,6 @@
     }
   },
   {
-    "id": "1603f79d06",
-    "symbol": "ENA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.12913,
-    "tp1": 0.13193394154650237,
-    "tp2": 0.13473788309300472,
-    "tp3": 0.13847647182167455,
-    "sl": 0.12632605845349762,
-    "time": "2027-01-01 12:02:04",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4e6ca71b1f",
     "symbol": "US",
     "direction": "long",
@@ -3430,26 +3410,6 @@
     "tp3": 105.46252665386159,
     "sl": 122.00824200384152,
     "time": "2027-01-01 14:01:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "64f10fac67",
-    "symbol": "JUP",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.2011,
-    "tp1": 0.20504097432556967,
-    "tp2": 0.2089819486511393,
-    "tp3": 0.2142365810852322,
-    "sl": 0.19715902567443033,
-    "time": "2027-01-01 14:02:00",
     "status": "open",
     "closed_at": null,
     "notified": {
