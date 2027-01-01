@@ -1,65 +1,5 @@
 [
   {
-    "id": "4fe085b34c",
-    "symbol": "RIVER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 1.1219,
-    "tp1": 1.2727090963389858,
-    "tp2": 1.4235181926779719,
-    "tp3": 1.6245969877966195,
-    "sl": 1.065805,
-    "time": "2026-12-31 19:01:45",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "96873a54df",
-    "symbol": "DRAM",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 37.14,
-    "tp1": 36.34783202644742,
-    "tp2": 35.555664052894834,
-    "tp3": 34.49944008815806,
-    "sl": 37.93216797355258,
-    "time": "2026-12-31 19:02:00",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "037416f531",
-    "symbol": "MUSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 680.33,
-    "tp1": 664.4470712734756,
-    "tp2": 648.564142546951,
-    "tp3": 627.3869042449182,
-    "sl": 696.2129287265245,
-    "time": "2026-12-31 19:02:00",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "9a06dd6ed8",
     "symbol": "SKYAI",
     "direction": "short",
@@ -680,66 +620,6 @@
     }
   },
   {
-    "id": "4b26485e9a",
-    "symbol": "XPL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.02505,
-    "tp1": 0.025630114708621053,
-    "tp2": 0.026210229417242104,
-    "tp3": 0.026983715695403507,
-    "sl": 0.024469885291378946,
-    "time": "2027-01-01 07:01:59",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "79ccd83e46",
-    "symbol": "MUU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 10.72,
-    "tp1": 10.54027383937349,
-    "tp2": 10.36054767874698,
-    "tp3": 10.120912797911636,
-    "sl": 10.89972616062651,
-    "time": "2027-01-01 07:02:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "619fce1880",
-    "symbol": "ICP",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.422,
-    "tp1": 1.3985792504189116,
-    "tp2": 1.3751585008378233,
-    "tp3": 1.3439308347297056,
-    "sl": 1.4454207495810882,
-    "time": "2027-01-01 07:02:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "ab30f0e0e0",
     "symbol": "USDC",
     "direction": "long",
@@ -890,10 +770,10 @@
     "tp3": 92.906,
     "sl": 89.47840000000001,
     "time": "2027-01-01 08:02:01",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1840,26 +1720,6 @@
     }
   },
   {
-    "id": "8cee6a5251",
-    "symbol": "DOT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.5406,
-    "tp1": 0.5482057751439332,
-    "tp2": 0.5558115502878664,
-    "tp3": 0.5659525838131108,
-    "sl": 0.5329942248560667,
-    "time": "2027-01-01 13:02:03",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "84f62d5b54",
     "symbol": "XPD",
     "direction": "long",
@@ -2075,26 +1935,6 @@
     "notified": {
       "tp1": true,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d0c0f698a7",
-    "symbol": "QNT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 117.15,
-    "tp1": 119.1097508539604,
-    "tp2": 121.06950170792081,
-    "tp3": 123.68250284653467,
-    "sl": 115.1902491460396,
-    "time": "2027-01-01 15:01:59",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
