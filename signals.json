@@ -3230,11 +3230,11 @@
     "tp3": 0.0031162195219137092,
     "sl": 0.00248126,
     "time": "2027-01-01 12:23:57",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3589,26 +3589,6 @@
     "tp2": 0.2089819486511393,
     "tp3": 0.2142365810852322,
     "sl": 0.19715902567443033,
-    "time": "2027-01-01 14:02:00",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "7383dfac25",
-    "symbol": "QNT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 118.19,
-    "tp1": 119.95780821757667,
-    "tp2": 121.72561643515333,
-    "tp3": 124.08269405858888,
-    "sl": 116.42219178242333,
     "time": "2027-01-01 14:02:00",
     "status": "open",
     "closed_at": null,
