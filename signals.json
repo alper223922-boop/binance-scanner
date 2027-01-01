@@ -1,25 +1,5 @@
 [
   {
-    "id": "72b8bf4e66",
-    "symbol": "COPPER",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 5.961,
-    "tp1": 6.158769546186844,
-    "tp2": 6.356539092373688,
-    "tp3": 6.620231820622813,
-    "sl": 5.763230453813157,
-    "time": "2026-12-31 13:01:42",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6dae9283a7",
     "symbol": "NEAR",
     "direction": "long",
@@ -2130,11 +2110,11 @@
     "tp3": 1.5453054071029486,
     "sl": 1.2639099999999999,
     "time": "2027-01-01 07:01:59",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -3529,26 +3509,6 @@
     "tp2": 0.002892931713148226,
     "tp3": 0.0031162195219137092,
     "sl": 0.00248126,
-    "time": "2027-01-01 12:23:57",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "02b4dab4dd",
-    "symbol": "BICO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.010332,
-    "tp1": 0.011115747854596313,
-    "tp2": 0.011899495709192626,
-    "tp3": 0.012944492848654378,
-    "sl": 0.01002204,
     "time": "2027-01-01 12:23:57",
     "status": "open",
     "closed_at": null,
