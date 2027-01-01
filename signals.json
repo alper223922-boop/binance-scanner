@@ -2820,26 +2820,6 @@
     }
   },
   {
-    "id": "3c82937e28",
-    "symbol": "MINA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04001,
-    "tp1": 0.03805964889337938,
-    "tp2": 0.03610929778675876,
-    "tp3": 0.03350882964459794,
-    "sl": 0.0412103,
-    "time": "2027-01-01 10:02:10",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "24d990cace",
     "symbol": "QQQSTOCK",
     "direction": "short",
@@ -2950,10 +2930,10 @@
     "tp3": 0.13559496333405124,
     "sl": 0.12676151099978464,
     "time": "2027-01-01 11:02:12",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
