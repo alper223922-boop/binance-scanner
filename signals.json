@@ -640,46 +640,6 @@
     }
   },
   {
-    "id": "2819c988e2",
-    "symbol": "ZEC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1018.15,
-    "tp1": 1048.9723590394988,
-    "tp2": 1079.7947180789977,
-    "tp3": 1120.8911967983292,
-    "sl": 987.6055,
-    "time": "2027-01-01 06:31:48",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f75b85ef9b",
-    "symbol": "DOGE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.04634,
-    "tp1": 0.0457625444872281,
-    "tp2": 0.0451850889744562,
-    "tp3": 0.044415148290760334,
-    "sl": 0.0469174555127719,
-    "time": "2027-01-01 06:32:20",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b424f1acad",
     "symbol": "AVAX",
     "direction": "short",
@@ -1690,10 +1650,10 @@
     "tp3": 0.09099482342939402,
     "sl": 0.09799555297118179,
     "time": "2027-01-01 11:32:44",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2095,26 +2055,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "986a0a5b10",
-    "symbol": "POPCAT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.03171,
-    "tp1": 0.03322428124721978,
-    "tp2": 0.034738562494439566,
-    "tp3": 0.03675760415739927,
-    "sl": 0.030758700000000003,
-    "time": "2027-01-01 15:01:59",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
