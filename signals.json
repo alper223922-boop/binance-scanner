@@ -740,26 +740,6 @@
     }
   },
   {
-    "id": "13bcb59061",
-    "symbol": "WLD",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.2278,
-    "tp1": 0.21327052929482032,
-    "tp2": 0.1987410585896406,
-    "tp3": 0.17936843098273436,
-    "sl": 0.23919,
-    "time": "2026-12-31 20:01:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "23c5831390",
     "symbol": "SKYAI",
     "direction": "short",
@@ -1770,11 +1750,11 @@
     "tp3": 0.2636621001403463,
     "sl": 0.24213136995789608,
     "time": "2027-01-01 02:31:59",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2289,26 +2269,6 @@
     "tp2": 0.724540735746061,
     "tp3": 0.7131012262434351,
     "sl": 0.7502796321269695,
-    "time": "2027-01-01 03:32:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "088923a46b",
-    "symbol": "VIRTUAL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2827,
-    "tp1": 0.27638804924864163,
-    "tp2": 0.27007609849728326,
-    "tp3": 0.2616601641621388,
-    "sl": 0.2890119507513584,
     "time": "2027-01-01 03:32:41",
     "status": "open",
     "closed_at": null,
@@ -2980,26 +2940,6 @@
     }
   },
   {
-    "id": "cc7875e6bc",
-    "symbol": "FARTCOIN",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.06002,
-    "tp1": 0.058272750344227964,
-    "tp2": 0.05652550068845593,
-    "tp3": 0.05419583448075988,
-    "sl": 0.06176724965577203,
-    "time": "2027-01-01 05:02:25",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "5638964645",
     "symbol": "INTCSTOCK",
     "direction": "short",
@@ -3269,26 +3209,6 @@
     "tp2": 1.2887822783044964,
     "tp3": 0.14495713050749393,
     "sl": 3.0946556,
-    "time": "2027-01-01 06:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "88634f9c8c",
-    "symbol": "TRUMPOFFICIAL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.7416,
-    "tp1": 0.727809559316072,
-    "tp2": 0.7140191186321442,
-    "tp3": 0.6956318643869069,
-    "sl": 0.755390440683928,
     "time": "2027-01-01 06:02:15",
     "status": "open",
     "closed_at": null,
