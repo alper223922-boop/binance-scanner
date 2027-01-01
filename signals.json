@@ -780,26 +780,6 @@
     }
   },
   {
-    "id": "08317df89f",
-    "symbol": "USOIL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 80.8,
-    "tp1": 81.608,
-    "tp2": 82.416,
-    "tp3": 83.224,
-    "sl": 80.1536,
-    "time": "2027-01-01 10:01:51",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "c5cfa78397",
     "symbol": "SOL",
     "direction": "long",
@@ -3030,10 +3010,10 @@
     "tp3": 94.11110000000001,
     "sl": 90.63904000000001,
     "time": "2027-01-01 20:17:55",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
