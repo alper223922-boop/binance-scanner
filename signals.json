@@ -780,106 +780,6 @@
     }
   },
   {
-    "id": "a9afc8a4ed",
-    "symbol": "UNI",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 4.842,
-    "tp1": 4.92938130246571,
-    "tp2": 5.016762604931419,
-    "tp3": 5.133271008219031,
-    "sl": 4.75461869753429,
-    "time": "2027-01-01 03:02:19",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "f42c58d316",
-    "symbol": "BTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 49312.7,
-    "tp1": 48707.53321031359,
-    "tp2": 48102.36642062718,
-    "tp3": 47295.47736771197,
-    "sl": 49917.866789686406,
-    "time": "2027-01-01 03:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "1cac599aa0",
-    "symbol": "US30",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 49430.54,
-    "tp1": 48936.2346,
-    "tp2": 48441.9292,
-    "tp3": 47947.6238,
-    "sl": 49825.98432,
-    "time": "2027-01-01 03:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "bbd2eac06e",
-    "symbol": "PROVE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1063,
-    "tp1": 0.10019220798311392,
-    "tp2": 0.09408441596622784,
-    "tp3": 0.08594069327704638,
-    "sl": 0.109489,
-    "time": "2027-01-01 03:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "bf9a510dbb",
-    "symbol": "SAMSUNGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 129.9,
-    "tp1": 128.601,
-    "tp2": 127.302,
-    "tp3": 126.003,
-    "sl": 130.9392,
-    "time": "2027-01-01 03:02:41",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b5007d6f0d",
     "symbol": "SQQQ",
     "direction": "long",
@@ -2050,10 +1950,10 @@
     "tp3": 0.17958031514608042,
     "sl": 0.31260499999999997,
     "time": "2027-01-01 07:32:17",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3329,26 +3229,6 @@
     "tp2": 0.23857401243393905,
     "tp3": 0.2440233540565651,
     "sl": 0.22631299378303046,
-    "time": "2027-01-01 13:31:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "bf43189fd9",
-    "symbol": "ATOM",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.966,
-    "tp1": 0.9822789241333052,
-    "tp2": 0.9985578482666103,
-    "tp3": 1.0202630804443507,
-    "sl": 0.9497210758666947,
     "time": "2027-01-01 13:31:58",
     "status": "open",
     "closed_at": null,
