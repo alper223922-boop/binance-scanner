@@ -1070,11 +1070,11 @@
     "tp3": 74.237033273588,
     "sl": 68.97979001792359,
     "time": "2027-01-01 03:32:07",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2100,26 +2100,6 @@
     }
   },
   {
-    "id": "9f1a682c62",
-    "symbol": "RENDER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.992,
-    "tp1": 0.9751541843498504,
-    "tp2": 0.9583083686997008,
-    "tp3": 0.935847281166168,
-    "sl": 1.0088458156501496,
-    "time": "2027-01-01 07:02:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "79ccd83e46",
     "symbol": "MUU",
     "direction": "short",
@@ -2430,26 +2410,6 @@
     "tp3": 0.7101938053593347,
     "sl": 0.7705218583921997,
     "time": "2027-01-01 08:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "03636597d3",
-    "symbol": "BANANA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 4.843,
-    "tp1": 5.4653082830957995,
-    "tp2": 6.087616566191598,
-    "tp3": 6.917360943652664,
-    "sl": 4.69771,
-    "time": "2027-01-01 08:32:02",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -3180,26 +3140,6 @@
     }
   },
   {
-    "id": "68dbbee147",
-    "symbol": "AVAX",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 5.618,
-    "tp1": 5.553167047525394,
-    "tp2": 5.488334095050787,
-    "tp3": 5.401890158417977,
-    "sl": 5.682832952474607,
-    "time": "2027-01-01 11:32:44",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "f779a057ec",
     "symbol": "HBAR",
     "direction": "short",
@@ -3390,10 +3330,10 @@
     "tp3": 0.07583501566472907,
     "sl": 0.0662413,
     "time": "2027-01-01 12:02:04",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
