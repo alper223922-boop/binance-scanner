@@ -1000,26 +1000,6 @@
     }
   },
   {
-    "id": "3125431a15",
-    "symbol": "AERO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.3912,
-    "tp1": 0.3805641487521496,
-    "tp2": 0.36992829750429923,
-    "tp3": 0.3557471625071654,
-    "sl": 0.4018358512478504,
-    "time": "2027-01-01 02:02:06",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "bc61a05c36",
     "symbol": "INIT",
     "direction": "long",
@@ -3690,10 +3670,10 @@
     "tp3": 0.013173689690571398,
     "sl": 0.0105342,
     "time": "2027-01-01 10:01:51",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
