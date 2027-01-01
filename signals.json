@@ -2060,26 +2060,6 @@
     }
   },
   {
-    "id": "d92690780a",
-    "symbol": "TURBO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0005321,
-    "tp1": 0.0005713353167905535,
-    "tp2": 0.0006105706335811071,
-    "tp3": 0.0006628843893018452,
-    "sl": 0.000516137,
-    "time": "2026-12-31 17:31:56",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "6217efa412",
     "symbol": "ZHIPUSTOCK",
     "direction": "short",
@@ -3830,11 +3810,11 @@
     "tp3": 0.010691203899534138,
     "sl": 0.0077115000000000005,
     "time": "2026-12-31 23:02:11",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
