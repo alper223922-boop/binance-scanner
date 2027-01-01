@@ -600,106 +600,6 @@
     }
   },
   {
-    "id": "ab30f0e0e0",
-    "symbol": "USDC",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.00054,
-    "tp1": 1.0105454,
-    "tp2": 1.0205508,
-    "tp3": 1.0305562,
-    "sl": 0.99253568,
-    "time": "2027-01-01 07:31:44",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d6bd37ab75",
-    "symbol": "MSFTSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 457.9,
-    "tp1": 453.32099999999997,
-    "tp2": 448.74199999999996,
-    "tp3": 444.16299999999995,
-    "sl": 461.5632,
-    "time": "2027-01-01 07:32:17",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "4f13f2c981",
-    "symbol": "LUNC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 3.365e-05,
-    "tp1": 3.3103340294958754e-05,
-    "tp2": 3.255668058991751e-05,
-    "tp3": 3.1827800983195845e-05,
-    "sl": 3.419665970504124e-05,
-    "time": "2027-01-01 07:32:17",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "02669b4e5c",
-    "symbol": "MRVLSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 156.25,
-    "tp1": 154.6875,
-    "tp2": 153.125,
-    "tp3": 151.5625,
-    "sl": 157.5,
-    "time": "2027-01-01 07:32:17",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "083027e95c",
-    "symbol": "WLD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2412,
-    "tp1": 0.2349577398937397,
-    "tp2": 0.22871547978747941,
-    "tp3": 0.22039246631246567,
-    "sl": 0.2474422601062603,
-    "time": "2027-01-01 07:32:17",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "e239e0b15e",
     "symbol": "WLD",
     "direction": "short",
@@ -1910,11 +1810,11 @@
     "tp3": 0.13570448978374758,
     "sl": 0.12327065306487572,
     "time": "2027-01-01 15:01:59",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
