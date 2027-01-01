@@ -1760,26 +1760,6 @@
     }
   },
   {
-    "id": "19c2e6556f",
-    "symbol": "OP",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06513,
-    "tp1": 0.06626437325465874,
-    "tp2": 0.06739874650931749,
-    "tp3": 0.06891124418219581,
-    "sl": 0.06399562674534125,
-    "time": "2027-01-01 12:02:04",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "348dbb19c5",
     "symbol": "TESLA",
     "direction": "long",
@@ -1940,26 +1920,6 @@
     }
   },
   {
-    "id": "cc6185d5ad",
-    "symbol": "APT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.332,
-    "tp1": 0.33736831965372044,
-    "tp2": 0.34273663930744086,
-    "tp3": 0.34989439884573476,
-    "sl": 0.3266316803462796,
-    "time": "2027-01-01 13:02:03",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4eccf8eaec",
     "symbol": "LIT",
     "direction": "long",
@@ -2010,10 +1970,10 @@
     "tp3": 0.3127729271831243,
     "sl": 0.3351681218450627,
     "time": "2027-01-01 13:02:19",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2309,26 +2269,6 @@
     "tp2": 58.96976682919495,
     "tp3": 57.90294471532493,
     "sl": 61.37011658540252,
-    "time": "2027-01-01 15:02:24",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d98a96863a",
-    "symbol": "PIEVERSE",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 4.1904,
-    "tp1": 4.061247710668917,
-    "tp2": 3.9320954213378347,
-    "tp3": 3.759892368896391,
-    "sl": 4.316112,
     "time": "2027-01-01 15:02:24",
     "status": "open",
     "closed_at": null,
