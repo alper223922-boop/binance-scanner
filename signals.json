@@ -520,146 +520,6 @@
     }
   },
   {
-    "id": "39e1806808",
-    "symbol": "FLUID",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 1.299,
-    "tp1": 1.3918773883650002,
-    "tp2": 1.4847547767300007,
-    "tp3": 1.608591294550001,
-    "sl": 1.26003,
-    "time": "2026-12-31 18:31:58",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "808f91733d",
-    "symbol": "ZAMA",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.03863,
-    "tp1": 0.040718953077080025,
-    "tp2": 0.04280790615416005,
-    "tp3": 0.045593176923600084,
-    "sl": 0.0374711,
-    "time": "2026-12-31 18:31:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5f272e6710",
-    "symbol": "RENDER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.985,
-    "tp1": 0.9633153117588246,
-    "tp2": 0.9416306235176491,
-    "tp3": 0.9127177058627486,
-    "sl": 1.0066846882411753,
-    "time": "2026-12-31 18:32:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "dd1601022d",
-    "symbol": "MUU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 10.64,
-    "tp1": 10.381351459107334,
-    "tp2": 10.122702918214667,
-    "tp3": 9.777838197024444,
-    "sl": 10.898648540892667,
-    "time": "2026-12-31 18:32:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5b4b890a81",
-    "symbol": "BCH",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 183.11,
-    "tp1": 179.86411013591177,
-    "tp2": 176.61822027182356,
-    "tp3": 172.2903671197059,
-    "sl": 186.35588986408825,
-    "time": "2026-12-31 18:32:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "fd564a9dfb",
-    "symbol": "SOL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 59.18,
-    "tp1": 57.987693631909536,
-    "tp2": 56.795387263819066,
-    "tp3": 55.20564543969844,
-    "sl": 60.37230636809046,
-    "time": "2026-12-31 18:32:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "9f38c69a71",
-    "symbol": "ADA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1238,
-    "tp1": 0.12131065044327864,
-    "tp2": 0.11882130088655728,
-    "tp3": 0.11550216814426213,
-    "sl": 0.12628934955672136,
-    "time": "2026-12-31 18:32:33",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4fe085b34c",
     "symbol": "RIVER",
     "direction": "long",
@@ -969,26 +829,6 @@
     "tp2": 0.1034709626541128,
     "tp3": 0.101138271090188,
     "sl": 0.10871951867294359,
-    "time": "2026-12-31 19:32:32",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "441bf50a76",
-    "symbol": "LDO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2152,
-    "tp1": 0.21018099430203802,
-    "tp2": 0.20516198860407603,
-    "tp3": 0.1984699810067934,
-    "sl": 0.220219005697962,
     "time": "2026-12-31 19:32:32",
     "status": "open",
     "closed_at": null,
@@ -3470,10 +3310,10 @@
     "tp3": 2.7417503809971744,
     "sl": 2.4794748857008475,
     "time": "2027-01-01 05:31:57",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
