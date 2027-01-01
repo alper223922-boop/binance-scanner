@@ -1,25 +1,5 @@
 [
   {
-    "id": "0c59884e52",
-    "symbol": "HBAR",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.04314,
-    "tp1": 0.041465543567841844,
-    "tp2": 0.03979108713568368,
-    "tp3": 0.03755847855947281,
-    "sl": 0.04481445643215815,
-    "time": "2026-12-31 18:01:55",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "4fe085b34c",
     "symbol": "RIVER",
     "direction": "long",
@@ -660,86 +640,6 @@
     }
   },
   {
-    "id": "6208932ea7",
-    "symbol": "SILVER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 42.37,
-    "tp1": 42.793699999999994,
-    "tp2": 43.2174,
-    "tp3": 43.641099999999994,
-    "sl": 42.01966284402477,
-    "time": "2027-01-01 06:01:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "700685653f",
-    "symbol": "S",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02427,
-    "tp1": 0.023718481352584597,
-    "tp2": 0.023166962705169193,
-    "tp3": 0.02243160450861532,
-    "sl": 0.024821518647415403,
-    "time": "2027-01-01 06:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d357f08b8a",
-    "symbol": "CRWVSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 51.62,
-    "tp1": 51.041202305336846,
-    "tp2": 50.4624046106737,
-    "tp3": 49.69067435112283,
-    "sl": 52.19879769466315,
-    "time": "2027-01-01 06:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "92bf69122a",
-    "symbol": "EVAA",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.4099,
-    "tp1": 0.4014328092139383,
-    "tp2": 0.39296561842787664,
-    "tp3": 0.3816760307131278,
-    "sl": 0.41836719078606166,
-    "time": "2027-01-01 06:02:15",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "2819c988e2",
     "symbol": "ZEC",
     "direction": "long",
@@ -970,11 +870,11 @@
     "tp3": 0.22039246631246567,
     "sl": 0.2474422601062603,
     "time": "2027-01-01 07:32:17",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
