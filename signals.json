@@ -2340,26 +2340,6 @@
     }
   },
   {
-    "id": "364a6f1da2",
-    "symbol": "PI",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.06113,
-    "tp1": 0.0624182600352083,
-    "tp2": 0.06370652007041659,
-    "tp3": 0.065424200117361,
-    "sl": 0.059841739964791696,
-    "time": "2027-01-01 16:31:47",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "7996b2623a",
     "symbol": "ENJ",
     "direction": "short",
@@ -3190,10 +3170,10 @@
     "tp3": 135.17553743843604,
     "sl": 123.89733876846918,
     "time": "2027-01-01 19:31:39",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
