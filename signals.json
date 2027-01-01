@@ -1750,10 +1750,10 @@
     "tp3": 0.013315098512709404,
     "sl": 0.01763257,
     "time": "2026-12-31 17:32:18",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2030,26 +2030,6 @@
     "tp3": 0.045593176923600084,
     "sl": 0.0374711,
     "time": "2026-12-31 18:31:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "98a0386bfa",
-    "symbol": "XPL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.02399,
-    "tp1": 0.023311075714152606,
-    "tp2": 0.02263215142830521,
-    "tp3": 0.02172691904717535,
-    "sl": 0.024668924285847396,
-    "time": "2026-12-31 18:32:33",
     "status": "open",
     "closed_at": null,
     "notified": {
