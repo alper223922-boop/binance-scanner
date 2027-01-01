@@ -1,25 +1,5 @@
 [
   {
-    "id": "0e297d39d1",
-    "symbol": "PEPE",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 3.7321e-06,
-    "tp1": 3.596914586722896e-06,
-    "tp2": 3.4617291734457927e-06,
-    "tp3": 3.2814819557429878e-06,
-    "sl": 3.867285413277103e-06,
-    "time": "2026-12-31 20:01:58",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "fb2832fcb0",
     "symbol": "UNI",
     "direction": "long",
@@ -614,106 +594,6 @@
     "closed_at": null,
     "notified": {
       "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b92c3ad9d9",
-    "symbol": "SPCXSTOCK",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 153.59,
-    "tp1": 155.1259,
-    "tp2": 156.6618,
-    "tp3": 158.1977,
-    "sl": 152.36128,
-    "time": "2027-01-01 08:02:01",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "87374bad0c",
-    "symbol": "UKOIL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 90.2,
-    "tp1": 91.102,
-    "tp2": 92.004,
-    "tp3": 92.906,
-    "sl": 89.47840000000001,
-    "time": "2027-01-01 08:02:01",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "593e1a2b76",
-    "symbol": "PUMPFUN",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.003594,
-    "tp1": 0.0037019327753725294,
-    "tp2": 0.003809865550745059,
-    "tp3": 0.003953775917908431,
-    "sl": 0.00348618,
-    "time": "2027-01-01 08:02:01",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "64d4c423fe",
-    "symbol": "VIRTUAL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.2894,
-    "tp1": 0.2839754984641204,
-    "tp2": 0.2785509969282408,
-    "tp3": 0.2713183282137347,
-    "sl": 0.2948245015358796,
-    "time": "2027-01-01 08:02:28",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "8872623148",
-    "symbol": "TRUMPOFFICIAL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.7566,
-    "tp1": 0.7426781416078004,
-    "tp2": 0.7287562832156009,
-    "tp3": 0.7101938053593347,
-    "sl": 0.7705218583921997,
-    "time": "2027-01-01 08:02:28",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2950,10 +2830,10 @@
     "tp3": 6.574098709108624,
     "sl": 4.63563,
     "time": "2027-01-01 18:01:59",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
