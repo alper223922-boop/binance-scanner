@@ -2020,26 +2020,6 @@
     }
   },
   {
-    "id": "43986b8c51",
-    "symbol": "JELLYJELLY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.03699,
-    "tp1": 0.03927861263442724,
-    "tp2": 0.04156722526885448,
-    "tp3": 0.04461870878142413,
-    "sl": 0.035880300000000004,
-    "time": "2027-01-02 10:31:50",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "3982d0216b",
     "symbol": "USOIL",
     "direction": "long",
@@ -2530,10 +2510,10 @@
     "tp3": 0.10020166325077849,
     "sl": 0.11091150102476645,
     "time": "2027-01-02 11:32:15",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
