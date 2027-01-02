@@ -70,10 +70,10 @@
     "tp3": 265.11760000000004,
     "sl": 284.74246965629237,
     "time": "2027-01-01 09:15:20",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -695,26 +695,6 @@
     "notified": {
       "tp1": true,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "63bb0ad259",
-    "symbol": "SOXL",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 33.22,
-    "tp1": 32.772428219149184,
-    "tp2": 32.32485643829837,
-    "tp3": 31.728094063830614,
-    "sl": 33.667571780850814,
-    "time": "2027-01-01 22:02:11",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1690,10 +1670,10 @@
     "tp3": 45.822249766803836,
     "sl": 43.28432506995885,
     "time": "2027-01-02 00:31:40",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
