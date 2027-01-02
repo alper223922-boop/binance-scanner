@@ -220,26 +220,6 @@
     }
   },
   {
-    "id": "cf215933aa",
-    "symbol": "MAGMA",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 3.39652,
-    "tp1": 4.999852007659626,
-    "tp2": 6.6031840153192505,
-    "tp3": 8.740960025532084,
-    "sl": 3.226694,
-    "time": "2027-01-01 21:01:35",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "bceb6a7fe4",
     "symbol": "PEPE",
     "direction": "short",
@@ -275,66 +255,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0a03e122c8",
-    "symbol": "QQQSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 660.74,
-    "tp1": 654.1326,
-    "tp2": 647.5252,
-    "tp3": 640.9178,
-    "sl": 666.02592,
-    "time": "2027-01-01 22:35:09",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "e81f93dd75",
-    "symbol": "SPY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 721.78,
-    "tp1": 714.5622,
-    "tp2": 707.3444,
-    "tp3": 700.1265999999999,
-    "sl": 727.5542399999999,
-    "time": "2027-01-01 22:35:09",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "405a46af27",
-    "symbol": "ONDO",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1357,
-    "tp1": 0.13270573624373425,
-    "tp2": 0.1297114724874685,
-    "tp3": 0.12571912081244754,
-    "sl": 0.13869426375626573,
-    "time": "2027-01-01 22:35:09",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2694,26 +2614,6 @@
     "closed_at": null,
     "notified": {
       "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "52b5f3e93c",
-    "symbol": "INIT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.1971,
-    "tp1": 0.2027750111187947,
-    "tp2": 0.2084500222375894,
-    "tp3": 0.2160167037293157,
-    "sl": 0.1914249888812053,
-    "time": "2027-01-02 08:22:12",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
