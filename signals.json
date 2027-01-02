@@ -800,26 +800,6 @@
     }
   },
   {
-    "id": "ad5bbda8f6",
-    "symbol": "UKOIL",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 89.91,
-    "tp1": 91.70819999999999,
-    "tp2": 93.5064,
-    "tp3": 95.3046,
-    "sl": 88.60665666567766,
-    "time": "2027-01-01 17:01:35",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "8e2f9d3dfc",
     "symbol": "SOXL",
     "direction": "short",
@@ -1120,26 +1100,6 @@
     }
   },
   {
-    "id": "799bb273ad",
-    "symbol": "SILVER",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 42.36,
-    "tp1": 42.7836,
-    "tp2": 43.2072,
-    "tp3": 43.6308,
-    "sl": 42.021119999999996,
-    "time": "2027-01-01 18:31:43",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "477f66dac2",
     "symbol": "S",
     "direction": "short",
@@ -1254,26 +1214,6 @@
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b281376c2c",
-    "symbol": "POWER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.09571,
-    "tp1": 0.08793886445316805,
-    "tp2": 0.08016772890633611,
-    "tp3": 0.06980621484389352,
-    "sl": 0.0985813,
-    "time": "2027-01-01 21:02:11",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
       "tp2": false,
       "tp3": false,
       "sl": false
