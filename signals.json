@@ -2500,26 +2500,6 @@
     }
   },
   {
-    "id": "7dddfbca83",
-    "symbol": "WLD",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.213,
-    "tp1": 0.20732459470555367,
-    "tp2": 0.20164918941110732,
-    "tp3": 0.19408198235184554,
-    "sl": 0.21867540529444632,
-    "time": "2027-01-02 08:22:26",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "89edf7621c",
     "symbol": "DRAM",
     "direction": "short",
@@ -2690,10 +2670,10 @@
     "tp3": 0.17794907584689068,
     "sl": 0.10678,
     "time": "2027-01-02 10:01:35",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3049,26 +3029,6 @@
     "tp2": 0.40781059380749674,
     "tp3": 0.3968176563458279,
     "sl": 0.43254470309625165,
-    "time": "2027-01-02 10:32:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "450455b9d4",
-    "symbol": "BLESS",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.008539,
-    "tp1": 0.008147123690235552,
-    "tp2": 0.007755247380471104,
-    "tp3": 0.007232745634118507,
-    "sl": 0.00879517,
     "time": "2027-01-02 10:32:23",
     "status": "open",
     "closed_at": null,
