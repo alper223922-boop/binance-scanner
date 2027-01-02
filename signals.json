@@ -1,45 +1,5 @@
 [
   {
-    "id": "5148d21934",
-    "symbol": "KORU",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 5.864,
-    "tp1": 5.624404445912541,
-    "tp2": 5.384808891825081,
-    "tp3": 5.065348153041802,
-    "sl": 6.103595554087459,
-    "time": "2027-01-01 06:01:51",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "0067042706",
-    "symbol": "TESLA",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 393.36,
-    "tp1": 385.4928,
-    "tp2": 377.6256,
-    "tp3": 369.7584,
-    "sl": 398.3522715436546,
-    "time": "2027-01-01 06:01:51",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "b424f1acad",
     "symbol": "AVAX",
     "direction": "short",
@@ -335,26 +295,6 @@
     "notified": {
       "tp1": true,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "97ebc419fc",
-    "symbol": "EWY",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 124.27,
-    "tp1": 123.0273,
-    "tp2": 121.7846,
-    "tp3": 120.5419,
-    "sl": 125.26415999999999,
-    "time": "2027-01-01 18:02:15",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1830,10 +1770,10 @@
     "tp3": 9.655420204114389,
     "sl": 10.350373938765683,
     "time": "2027-01-02 00:32:15",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2210,10 +2150,10 @@
     "tp3": 80.78761608202628,
     "sl": 84.33971517539212,
     "time": "2027-01-02 01:02:07",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
