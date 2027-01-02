@@ -1,45 +1,5 @@
 [
   {
-    "id": "5980e058a6",
-    "symbol": "NAS100",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 27255.0,
-    "tp1": 26709.9,
-    "tp2": 26164.8,
-    "tp3": 25619.7,
-    "sl": 27485.321085074458,
-    "time": "2027-01-01 05:01:44",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "eb78c29c49",
-    "symbol": "ARB",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 0.09358,
-    "tp1": 0.08944308083682989,
-    "tp2": 0.08530616167365979,
-    "tp3": 0.07979026945609964,
-    "sl": 0.0977169191631701,
-    "time": "2027-01-01 05:01:44",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "5148d21934",
     "symbol": "KORU",
     "direction": "short",
@@ -295,66 +255,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5a3808eee9",
-    "symbol": "ANTHROPIC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 142.73,
-    "tp1": 141.3027,
-    "tp2": 139.87539999999998,
-    "tp3": 138.44809999999998,
-    "sl": 144.00296270220312,
-    "time": "2027-01-01 17:02:11",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "89d16cd166",
-    "symbol": "SKHYSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 116.21,
-    "tp1": 115.0479,
-    "tp2": 113.88579999999999,
-    "tp3": 112.7237,
-    "sl": 117.13968,
-    "time": "2027-01-01 17:02:11",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "c712421f13",
-    "symbol": "RIVER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 1.184,
-    "tp1": 1.114791600147668,
-    "tp2": 1.0455832002953362,
-    "tp3": 0.9533053338255603,
-    "sl": 1.21952,
-    "time": "2027-01-01 17:02:11",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
