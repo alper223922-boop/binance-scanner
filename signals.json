@@ -260,26 +260,6 @@
     }
   },
   {
-    "id": "d916148aca",
-    "symbol": "SOL",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 58.71,
-    "tp1": 60.40977132860737,
-    "tp2": 62.109542657214746,
-    "tp3": 64.37590442869124,
-    "sl": 57.01022867139263,
-    "time": "2027-01-01 23:13:51",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "d5b6a890e4",
     "symbol": "AAVE",
     "direction": "long",
@@ -610,10 +590,10 @@
     "tp3": 0.022651702340760402,
     "sl": 0.025340489297771877,
     "time": "2027-01-02 03:31:44",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2630,10 +2610,10 @@
     "tp3": 0.082434641387441,
     "sl": 0.09682,
     "time": "2027-01-02 12:02:14",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2890,10 +2870,10 @@
     "tp3": 85.67695589631509,
     "sl": 92.60991323110548,
     "time": "2027-01-02 12:32:29",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3270,10 +3250,10 @@
     "tp3": 45.97777940377533,
     "sl": 48.2426661788674,
     "time": "2027-01-02 13:32:26",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3389,26 +3369,6 @@
     "tp2": 0.08342016339981217,
     "tp3": 0.09262693899968696,
     "sl": 0.0675217,
-    "time": "2027-01-02 14:01:52",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5d11e56412",
-    "symbol": "JELLYJELLY",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.03558,
-    "tp1": 0.037885280638264705,
-    "tp2": 0.04019056127652941,
-    "tp3": 0.04326426879421568,
-    "sl": 0.0345126,
     "time": "2027-01-02 14:01:52",
     "status": "open",
     "closed_at": null,
