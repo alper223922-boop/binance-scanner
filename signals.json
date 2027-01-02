@@ -680,26 +680,6 @@
     }
   },
   {
-    "id": "d3e942cc89",
-    "symbol": "TRX",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.28655,
-    "tp1": 0.28941550000000005,
-    "tp2": 0.292281,
-    "tp3": 0.29514650000000003,
-    "sl": 0.2842576,
-    "time": "2027-01-01 16:02:23",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "102373f027",
     "symbol": "TSMSTOCK",
     "direction": "short",
@@ -1970,11 +1950,11 @@
     "tp3": 97.3641809152625,
     "sl": 92.61374572542124,
     "time": "2027-01-01 23:31:56",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
