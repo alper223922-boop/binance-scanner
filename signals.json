@@ -1,65 +1,5 @@
 [
   {
-    "id": "2c2174ba30",
-    "symbol": "SPCXSTOCK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 153.17,
-    "tp1": 150.1066,
-    "tp2": 147.04319999999998,
-    "tp3": 143.17621663925547,
-    "sl": 156.16813500822335,
-    "time": "2027-01-01 01:01:53",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6135623509",
-    "symbol": "LTC",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 39.94,
-    "tp1": 38.7599048444682,
-    "tp2": 37.5798096889364,
-    "tp3": 36.006349481560676,
-    "sl": 41.12009515553179,
-    "time": "2027-01-01 01:10:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5497661a2e",
-    "symbol": "LINK",
-    "direction": "short",
-    "timeframe": "Hour4",
-    "entry": 7.397,
-    "tp1": 7.134516361237414,
-    "tp2": 6.872032722474827,
-    "tp3": 6.522054537458047,
-    "sl": 7.659483638762587,
-    "time": "2027-01-01 01:10:15",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "275ef79acb",
     "symbol": "ZEC",
     "direction": "long",
@@ -530,46 +470,6 @@
     "tp3": 6825.246,
     "sl": 7318.9872,
     "time": "2027-01-01 13:01:46",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "84f62d5b54",
-    "symbol": "XPD",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 948.0,
-    "tp1": 957.48,
-    "tp2": 966.96,
-    "tp3": 976.44,
-    "sl": 940.416,
-    "time": "2027-01-01 13:02:03",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "febc5b4eef",
-    "symbol": "PGSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 172.19,
-    "tp1": 170.4681,
-    "tp2": 168.7462,
-    "tp3": 167.0243,
-    "sl": 173.56752,
-    "time": "2027-01-01 13:02:19",
     "status": "open",
     "closed_at": null,
     "notified": {
