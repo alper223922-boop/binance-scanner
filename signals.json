@@ -260,26 +260,6 @@
     }
   },
   {
-    "id": "3c69ec9a24",
-    "symbol": "INTCSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 55.56,
-    "tp1": 55.004400000000004,
-    "tp2": 54.448800000000006,
-    "tp3": 53.8932,
-    "sl": 56.00448,
-    "time": "2027-01-01 17:32:09",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "de2e88b531",
     "symbol": "TAO",
     "direction": "short",
@@ -355,26 +335,6 @@
     "notified": {
       "tp1": true,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "b97b633c87",
-    "symbol": "SKHYNIXSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 826.81,
-    "tp1": 818.5418999999999,
-    "tp2": 810.2737999999999,
-    "tp3": 802.0056999999999,
-    "sl": 833.4244799999999,
-    "time": "2027-01-01 18:02:15",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -890,11 +850,11 @@
     "tp3": 12.633129703433257,
     "sl": 13.591061088970022,
     "time": "2027-01-01 22:02:11",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -950,10 +910,10 @@
     "tp3": 640.9178,
     "sl": 666.02592,
     "time": "2027-01-01 22:35:09",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1250,11 +1210,11 @@
     "tp3": 89.25786678899408,
     "sl": 84.33363996330178,
     "time": "2027-01-01 23:31:56",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1450,11 +1410,11 @@
     "tp3": 5.354417305698278,
     "sl": 5.672374808290517,
     "time": "2027-01-01 23:32:29",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
