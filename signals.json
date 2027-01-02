@@ -420,26 +420,6 @@
     }
   },
   {
-    "id": "324a626ee6",
-    "symbol": "SNXX",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 13.37,
-    "tp1": 13.148938911029976,
-    "tp2": 12.927877822059953,
-    "tp3": 12.633129703433257,
-    "sl": 13.591061088970022,
-    "time": "2027-01-01 22:02:11",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "414e79ceb3",
     "symbol": "XPL",
     "direction": "short",
@@ -740,26 +720,6 @@
     }
   },
   {
-    "id": "ba4c9c21b4",
-    "symbol": "UKOIL",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 93.71,
-    "tp1": 94.80625427457875,
-    "tp2": 95.9025085491575,
-    "tp3": 97.3641809152625,
-    "sl": 92.61374572542124,
-    "time": "2027-01-01 23:31:56",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "092ff84126",
     "symbol": "USOIL",
     "direction": "long",
@@ -970,11 +930,11 @@
     "tp3": 91.20199987986922,
     "sl": 83.24340003603923,
     "time": "2027-01-02 00:01:48",
-    "status": "tp1",
+    "status": "tp2",
     "closed_at": null,
     "notified": {
       "tp1": true,
-      "tp2": false,
+      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -1870,10 +1830,10 @@
     "tp3": 101.5374,
     "sl": 94.12130093896111,
     "time": "2027-01-02 03:02:02",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2570,10 +2530,10 @@
     "tp3": 52.4867,
     "sl": 54.54288,
     "time": "2027-01-02 06:01:50",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3289,26 +3249,6 @@
     "tp2": 0.20295134788808872,
     "tp3": 0.17105224648014788,
     "sl": 0.258324,
-    "time": "2027-01-02 09:32:07",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "116e0d6183",
-    "symbol": "ENJ",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.0193,
-    "tp1": 0.018327166245274955,
-    "tp2": 0.017354332490549913,
-    "tp3": 0.016057220817583186,
-    "sl": 0.019879,
     "time": "2027-01-02 09:32:07",
     "status": "open",
     "closed_at": null,
