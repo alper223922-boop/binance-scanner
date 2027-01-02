@@ -520,26 +520,6 @@
     }
   },
   {
-    "id": "58799c7b39",
-    "symbol": "PUMPFUN",
-    "direction": "long",
-    "timeframe": "Hour4",
-    "entry": 0.003682,
-    "tp1": 0.0039020721626926193,
-    "tp2": 0.004122144325385238,
-    "tp3": 0.004415573875642064,
-    "sl": 0.0034979,
-    "time": "2027-01-01 12:01:44",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "98c4023375",
     "symbol": "TESLA",
     "direction": "long",
@@ -690,26 +670,6 @@
     "tp3": 167.0243,
     "sl": 173.56752,
     "time": "2027-01-01 13:02:19",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "5a8c3a7b61",
-    "symbol": "BICO",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.00921,
-    "tp1": 0.010185981505007765,
-    "tp2": 0.01116196301001553,
-    "tp3": 0.012463271683359216,
-    "sl": 0.0089337,
-    "time": "2027-01-01 14:02:00",
     "status": "open",
     "closed_at": null,
     "notified": {
@@ -2250,10 +2210,10 @@
     "tp3": 0.008108957408748535,
     "sl": 0.00969951,
     "time": "2027-01-01 22:02:11",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -2329,26 +2289,6 @@
     "tp2": 129.02451892805783,
     "tp3": 134.36753154676305,
     "sl": 117.3797,
-    "time": "2027-01-01 22:34:52",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "6e85b774d0",
-    "symbol": "HYPE",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 71.137,
-    "tp1": 72.38744867001368,
-    "tp2": 73.63789734002737,
-    "tp3": 75.30516223337894,
-    "sl": 69.88655132998632,
     "time": "2027-01-01 22:34:52",
     "status": "open",
     "closed_at": null,
