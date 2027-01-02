@@ -420,26 +420,6 @@
     }
   },
   {
-    "id": "f0b49e7b9f",
-    "symbol": "MUSTOCK",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 679.32,
-    "tp1": 672.5268000000001,
-    "tp2": 665.7336,
-    "tp3": 658.9404000000001,
-    "sl": 684.7545600000001,
-    "time": "2027-01-01 21:02:11",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "1da6138355",
     "symbol": "BTW",
     "direction": "short",
@@ -1830,10 +1810,10 @@
     "tp3": 0.000650448793592674,
     "sl": 0.0007304653619221977,
     "time": "2027-01-02 00:32:15",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
