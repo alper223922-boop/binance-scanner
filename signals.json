@@ -460,46 +460,6 @@
     }
   },
   {
-    "id": "f4969e954f",
-    "symbol": "WIF",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.1089,
-    "tp1": 0.1058729632904073,
-    "tp2": 0.10284592658081458,
-    "tp3": 0.09880987763469097,
-    "sl": 0.1119270367095927,
-    "time": "2027-01-02 02:31:57",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d3da4cc714",
-    "symbol": "POWER",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 0.10239,
-    "tp1": 0.0957497059378379,
-    "tp2": 0.0891094118756758,
-    "tp3": 0.08025568645945966,
-    "sl": 0.10546169999999999,
-    "time": "2027-01-02 02:31:57",
-    "status": "tp1",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
     "id": "24175756d4",
     "symbol": "UKOIL",
     "direction": "long",
@@ -2649,26 +2609,6 @@
     "tp2": 7040.124,
     "tp3": 6968.286,
     "sl": 7241.2704,
-    "time": "2027-01-02 12:02:14",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "2f88f47d40",
-    "symbol": "LTC",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 38.47,
-    "tp1": 37.91962403331623,
-    "tp2": 37.36924806663247,
-    "tp3": 36.63541344438745,
-    "sl": 39.020375966683766,
     "time": "2027-01-02 12:02:14",
     "status": "open",
     "closed_at": null,
