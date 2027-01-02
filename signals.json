@@ -1170,10 +1170,10 @@
     "tp3": 6.741021956624511,
     "sl": 7.301293413012647,
     "time": "2027-01-01 23:32:29",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -1215,26 +1215,6 @@
     "notified": {
       "tp1": false,
       "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "d410dc8df2",
-    "symbol": "KORU",
-    "direction": "short",
-    "timeframe": "Min60",
-    "entry": 5.599,
-    "tp1": 5.525625191709484,
-    "tp2": 5.452250383418967,
-    "tp3": 5.354417305698278,
-    "sl": 5.672374808290517,
-    "time": "2027-01-01 23:32:29",
-    "status": "tp2",
-    "closed_at": null,
-    "notified": {
-      "tp1": true,
-      "tp2": true,
       "tp3": false,
       "sl": false
     }
@@ -2450,10 +2430,10 @@
     "tp3": 123.28699999999999,
     "sl": 128.11679999999998,
     "time": "2027-01-02 04:01:48",
-    "status": "open",
+    "status": "tp1",
     "closed_at": null,
     "notified": {
-      "tp1": false,
+      "tp1": true,
       "tp2": false,
       "tp3": false,
       "sl": false
@@ -3010,26 +2990,6 @@
     "tp3": 29.552479538183483,
     "sl": 31.993256138544954,
     "time": "2027-01-02 07:01:47",
-    "status": "open",
-    "closed_at": null,
-    "notified": {
-      "tp1": false,
-      "tp2": false,
-      "tp3": false,
-      "sl": false
-    }
-  },
-  {
-    "id": "bb20256903",
-    "symbol": "AVNT",
-    "direction": "long",
-    "timeframe": "Min60",
-    "entry": 0.0565,
-    "tp1": 0.060094261001129384,
-    "tp2": 0.06368852200225876,
-    "tp3": 0.0684808700037646,
-    "sl": 0.054805,
-    "time": "2027-01-02 07:31:43",
     "status": "open",
     "closed_at": null,
     "notified": {
